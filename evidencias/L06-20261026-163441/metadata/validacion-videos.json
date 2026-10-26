@@ -1,0 +1,142 @@
+[
+  {
+    "video": "videos/01-publico-visitante.webm",
+    "bytes": 2403193,
+    "ok": true,
+    "duracion_s": 21.9,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante-emergente-reporte-html.webm",
+    "bytes": 3368,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante.webm",
+    "bytes": 4735419,
+    "ok": true,
+    "duracion_s": 46.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-estudiante.webm",
+    "bytes": 810121,
+    "ok": true,
+    "duracion_s": 12.4,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador-emergente-reporte-html.webm",
+    "bytes": 87350,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador.webm",
+    "bytes": 1820761,
+    "ok": true,
+    "duracion_s": 16.5,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/04-admin-admin.webm",
+    "bytes": 1772096,
+    "ok": true,
+    "duracion_s": 16,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-admin.webm",
+    "bytes": 479888,
+    "ok": true,
+    "duracion_s": 18.7,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-menor.webm",
+    "bytes": 1661787,
+    "ok": true,
+    "duracion_s": 17.5,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-anonimo.webm",
+    "bytes": 942134,
+    "ok": true,
+    "duracion_s": 16,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-estudiante2.webm",
+    "bytes": 1880536,
+    "ok": true,
+    "duracion_s": 16.1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-escritorio.webm",
+    "bytes": 1763910,
+    "ok": true,
+    "duracion_s": 23,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-movil.webm",
+    "bytes": 2257766,
+    "ok": true,
+    "duracion_s": 37.6,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-tableta.webm",
+    "bytes": 1192468,
+    "ok": true,
+    "duracion_s": 38.6,
+    "ancho": 768,
+    "alto": 1024,
+    "avanza_s": 0.7,
+    "error": null
+  }
+]

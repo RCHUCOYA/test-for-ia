@@ -1,0 +1,1134 @@
+{
+  "config": {
+    "argv": [
+      "/Users/rafael/.cache/amautaia-tools/node-v24.22.1-darwin-arm64/bin/node",
+      "/private/tmp/amauta-fe-visual/e2e/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.visual.config.ts"
+    ],
+    "configFile": "/private/tmp/amauta-fe-visual/e2e/playwright.visual.config.ts",
+    "rootDir": "/private/tmp/amauta-fe-visual/e2e/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/metadata/playwright-principal",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/private/tmp/amauta-fe-visual/e2e/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "campana.spec.ts"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/reportes/playwright-principal.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/reportes/playwright-html-principal"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "campana.spec.ts",
+      "file": "campana.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Campaña visual L06",
+          "file": "campana.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "01 Público: portada, navegación, rutas protegidas y formularios de acceso",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 22992,
+                      "error": {
+                        "message": "Error: 01-publico: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441",
+                        "stack": "Error: 01-publico: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:145:7",
+                        "location": {
+                          "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                          "column": 13,
+                          "line": 259
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mrecorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                            "column": 13,
+                            "line": 259
+                          },
+                          "message": "Error: 01-publico: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n\n   at recorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:145:7"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n══ 01-publico · Visitante sin sesión ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Abrir la portada\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 2. Recorrer la portada hasta «Cómo funciona»\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 3. CTA «Explorar carreras» sin sesión\n"
+                        },
+                        {
+                          "text": "  [00:16 | vídeo 00:16] 4. Ruta privada sin sesión\n"
+                        },
+                        {
+                          "text": "    ✘ FAIL: host tras la redirección\n"
+                        },
+                        {
+                          "text": "  [00:17 | vídeo 00:17] 5. Rutas de prueba cerradas en producción\n"
+                        },
+                        {
+                          "text": "  [00:17 | vídeo 00:17] 6. Aviso de términos sin enlace falso\n"
+                        },
+                        {
+                          "text": "  [00:18 | vídeo 00:18] 7. Inicio de sesión con credenciales incorrectas\n"
+                        },
+                        {
+                          "text": "  [00:19 | vídeo 00:19] 8. Registro con contraseñas distintas\n"
+                        },
+                        {
+                          "text": "  ⇒ 01-publico: PASS 7 · FAIL 1 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Abrir la portada",
+                          "duration": 12113
+                        },
+                        {
+                          "title": "2. Recorrer la portada hasta «Cómo funciona»",
+                          "duration": 2075
+                        },
+                        {
+                          "title": "3. CTA «Explorar carreras» sin sesión",
+                          "duration": 1298
+                        },
+                        {
+                          "title": "4. Ruta privada sin sesión",
+                          "duration": 455,
+                          "error": {
+                            "message": "Error: host tras la redirección\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7m127.0.0.1\u001b[27m:3300\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mlocalhost\u001b[27m:3300\"\u001b[39m",
+                            "stack": "Error: host tras la redirección\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7m127.0.0.1\u001b[27m:3300\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mlocalhost\u001b[27m:3300\"\u001b[39m\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:107:70\n    at /private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:163:17\n    at Escenario.paso (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:162:7)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:103:7",
+                            "location": {
+                              "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                              "column": 70,
+                              "line": 107
+                            },
+                            "snippet": "  105 |         await page.waitForURL(/\\/sign-in/);\n  106 |         await expect(page.getByLabel(\"Correo electrónico\")).toBeVisible();\n> 107 |         expect(new URL(page.url()).host, \"host tras la redirección\").toBe(\"127.0.0.1:3300\");\n      |                                                                      ^\n  108 |       });\n  109 |       e.grupo();\n  110 |       await S(\"Rutas de prueba cerradas en producción\", \"GET /test-supabase y /test-integration\", \"Ambas responden 404\", async () => {"
+                          }
+                        },
+                        {
+                          "title": "5. Rutas de prueba cerradas en producción",
+                          "duration": 433
+                        },
+                        {
+                          "title": "6. Aviso de términos sin enlace falso",
+                          "duration": 486
+                        },
+                        {
+                          "title": "7. Inicio de sesión con credenciales incorrectas",
+                          "duration": 1264
+                        },
+                        {
+                          "title": "8. Registro con contraseñas distintas",
+                          "duration": 2544
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:35:02.266Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 01-publico-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMS1wdWJsaWNvLXZpc2l0YW50ZS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDEtcHVibGljby12aXNpdGFudGUuemlwIn0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/metadata/playwright-principal/campana-Campaña-visual-L06-7ec0c-das-y-formularios-de-acceso/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                        "column": 13,
+                        "line": 259
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-409f931b86354a97580b",
+              "file": "campana.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "02 Estudiante: registro, consentimiento, cuestionario, resultados y asistentes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 46974,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 02-estudiante · Estudiante de 5.º de secundaria (sintético) ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Registro por la interfaz\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Onboarding de tres pasos\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 3. Panel del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 4. Consentimiento informado\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 5. Autoguardado del cuestionario\n"
+                        },
+                        {
+                          "text": "  [00:22 | vídeo 00:22] 6. Completar y enviar el cuestionario\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:31] 7. Resultados vocacionales\n"
+                        },
+                        {
+                          "text": "  [00:34 | vídeo 00:34] 8. Descargar el reporte PDF\n"
+                        },
+                        {
+                          "text": "  [00:35 | vídeo 00:35] 9. Versión accesible (HTML) del reporte\n"
+                        },
+                        {
+                          "text": "  [00:36 | vídeo 00:36] 10. Detalle de una carrera y opinión\n"
+                        },
+                        {
+                          "text": "  [00:38 | vídeo 00:38] 11. Ruta de crecimiento\n"
+                        },
+                        {
+                          "text": "  [00:39 | vídeo 00:39] 12. Catálogo y búsqueda de carreras\n"
+                        },
+                        {
+                          "text": "  [00:40 | vídeo 00:40] 13. Orientador IA sin proveedor configurado\n"
+                        },
+                        {
+                          "text": "  [00:43] 14. Calidad de las respuestas del Orientador IA → NOT_RUN: Requiere proveedor de IA real (OPENAI_API_KEY vacío en E2E); la campaña no consume créditos de IA.\n"
+                        },
+                        {
+                          "text": "  [00:43] 15. Explorador de carreras con RAG real → NOT_RUN: Requiere embeddings y LLM reales; cubierto de forma determinista por tests/ai/test_rag_adversarial.py del backend.\n"
+                        },
+                        {
+                          "text": "  [00:43 | vídeo 00:43] 16. Preferencias de notificaciones\n"
+                        },
+                        {
+                          "text": "  [00:44 | vídeo 00:44] 17. Configuración de la cuenta\n"
+                        },
+                        {
+                          "text": "  [00:45 | vídeo 00:45] 18. Código de estudiante para orientadores\n"
+                        },
+                        {
+                          "text": "  ⇒ 02-estudiante: PASS 16 · FAIL 0 · BLOCKED 0 · NOT_RUN 2\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Registro por la interfaz",
+                          "duration": 2645
+                        },
+                        {
+                          "title": "2. Onboarding de tres pasos",
+                          "duration": 5890
+                        },
+                        {
+                          "title": "3. Panel del estudiante",
+                          "duration": 4
+                        },
+                        {
+                          "title": "4. Consentimiento informado",
+                          "duration": 1326
+                        },
+                        {
+                          "title": "5. Autoguardado del cuestionario",
+                          "duration": 12054
+                        },
+                        {
+                          "title": "6. Completar y enviar el cuestionario",
+                          "duration": 8973
+                        },
+                        {
+                          "title": "7. Resultados vocacionales",
+                          "duration": 2928
+                        },
+                        {
+                          "title": "8. Descargar el reporte PDF",
+                          "duration": 422
+                        },
+                        {
+                          "title": "9. Versión accesible (HTML) del reporte",
+                          "duration": 1423
+                        },
+                        {
+                          "title": "10. Detalle de una carrera y opinión",
+                          "duration": 1680
+                        },
+                        {
+                          "title": "11. Ruta de crecimiento",
+                          "duration": 820
+                        },
+                        {
+                          "title": "12. Catálogo y búsqueda de carreras",
+                          "duration": 1580
+                        },
+                        {
+                          "title": "13. Orientador IA sin proveedor configurado",
+                          "duration": 2641
+                        },
+                        {
+                          "title": "16. Preferencias de notificaciones",
+                          "duration": 708
+                        },
+                        {
+                          "title": "17. Configuración de la cuenta",
+                          "duration": 692
+                        },
+                        {
+                          "title": "18. Código de estudiante para orientadores",
+                          "duration": 452
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:35:27.500Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 02-estudiante-estudiante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMi1lc3R1ZGlhbnRlLWVzdHVkaWFudGUud2VibSIsInRyYXphIjoidHJhY2VzLzAyLWVzdHVkaWFudGUtZXN0dWRpYW50ZS56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-d0d0da9883f7184c19bd",
+              "file": "campana.spec.ts",
+              "line": 149,
+              "column": 7
+            },
+            {
+              "title": "03 Orientador: solicitud, aprobación, reporte, exportación y revocación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16572,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 03-orientador · Orientador con autorización del estudiante ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del orientador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Lista vacía de estudiantes\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 3. Código con formato inválido\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:03] 4. Solicitar acceso con el código real\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 5. Solicitud duplicada\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 6. Reporte cerrado sin aprobación\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 7. El estudiante aprueba la solicitud\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 8. Ver el reporte del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 9. Descargar el PDF del orientador\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 10. Versión HTML para orientador\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 11. Exportar analítica en CSV\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 12. El estudiante retira el acceso\n"
+                        },
+                        {
+                          "text": "  [00:15 | vídeo 00:15] 13. El orientador pierde el acceso\n"
+                        },
+                        {
+                          "text": "  ⇒ 03-orientador: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del orientador",
+                          "duration": 2302
+                        },
+                        {
+                          "title": "2. Lista vacía de estudiantes",
+                          "duration": 440
+                        },
+                        {
+                          "title": "3. Código con formato inválido",
+                          "duration": 830
+                        },
+                        {
+                          "title": "4. Solicitar acceso con el código real",
+                          "duration": 823
+                        },
+                        {
+                          "title": "5. Solicitud duplicada",
+                          "duration": 826
+                        },
+                        {
+                          "title": "6. Reporte cerrado sin aprobación",
+                          "duration": 10
+                        },
+                        {
+                          "title": "7. El estudiante aprueba la solicitud",
+                          "duration": 3746
+                        },
+                        {
+                          "title": "8. Ver el reporte del estudiante",
+                          "duration": 886
+                        },
+                        {
+                          "title": "9. Descargar el PDF del orientador",
+                          "duration": 418
+                        },
+                        {
+                          "title": "10. Versión HTML para orientador",
+                          "duration": 1431
+                        },
+                        {
+                          "title": "11. Exportar analítica en CSV",
+                          "duration": 1721
+                        },
+                        {
+                          "title": "12. El estudiante retira el acceso",
+                          "duration": 861
+                        },
+                        {
+                          "title": "13. El orientador pierde el acceso",
+                          "duration": 455
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:36:14.766Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 03-orientador-orientador",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMy1vcmllbnRhZG9yLW9yaWVudGFkb3Iud2VibSIsInRyYXphIjoidHJhY2VzLzAzLW9yaWVudGFkb3Itb3JpZW50YWRvci56aXAifQ=="
+                        },
+                        {
+                          "name": "evidencia 03-orientador-estudiante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMy1vcmllbnRhZG9yLWVzdHVkaWFudGUud2VibSIsInRyYXphIjoidHJhY2VzLzAzLW9yaWVudGFkb3ItZXN0dWRpYW50ZS56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-72c509fdefe8026ca626",
+              "file": "campana.spec.ts",
+              "line": 268,
+              "column": 7
+            },
+            {
+              "title": "04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15620,
+                      "error": {
+                        "message": "Error: 04-admin: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441",
+                        "stack": "Error: 04-admin: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:461:7",
+                        "location": {
+                          "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                          "column": 13,
+                          "line": 259
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mrecorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                            "column": 13,
+                            "line": 259
+                          },
+                          "message": "Error: 04-admin: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n\n   at recorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:461:7"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n══ 04-admin · Administrador institucional ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Panel de administración\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 3. Registro de actividad\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 4. Auditoría exploratoria (Fairness)\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 5. Resolver el caso HIL del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 6. Catálogo de carreras: diálogo «Nueva carrera»\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 7. Base de conocimiento: subir material sintético\n"
+                        },
+                        {
+                          "text": "    ✘ FAIL: POST /api/v1/admin/materiales → sin respuesta legible (net::ERR_FAILED); mensaje visible: «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch».\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 8. Sección Métricas\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 9. Sección Opiniones\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 10. Sección Preguntas frecuentes\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 11. Sección Configuración\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 12. Sección Plantillas de correo\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 13. Sección Representantes\n"
+                        },
+                        {
+                          "text": "  ⇒ 04-admin: PASS 12 · FAIL 1 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del administrador",
+                          "duration": 2199
+                        },
+                        {
+                          "title": "2. Panel de administración",
+                          "duration": 732
+                        },
+                        {
+                          "title": "3. Registro de actividad",
+                          "duration": 428
+                        },
+                        {
+                          "title": "4. Auditoría exploratoria (Fairness)",
+                          "duration": 1309
+                        },
+                        {
+                          "title": "5. Resolver el caso HIL del estudiante",
+                          "duration": 2140
+                        },
+                        {
+                          "title": "6. Catálogo de carreras: diálogo «Nueva carrera»",
+                          "duration": 2150
+                        },
+                        {
+                          "title": "7. Base de conocimiento: subir material sintético",
+                          "duration": 1735,
+                          "error": {
+                            "message": "Error: POST /api/v1/admin/materiales → sin respuesta legible (net::ERR_FAILED); mensaje visible: «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch».\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mundefined\u001b[39m",
+                            "stack": "Error: POST /api/v1/admin/materiales → sin respuesta legible (net::ERR_FAILED); mensaje visible: «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch».\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mundefined\u001b[39m\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:449:42\n    at /private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:163:17\n    at Escenario.paso (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:162:7)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:427:7",
+                            "location": {
+                              "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                              "column": 42,
+                              "line": 449
+                            },
+                            "snippet": "  447 |         const visible = mensajes.map((m) => m.replace(/\\s+/g, \" \").trim()).filter(Boolean).join(\" | \").slice(0, 300);\n  448 |         const resumen = `POST ${new URL(peticion.url()).pathname} → ${respuesta ? `HTTP ${respuesta.status()}` : `sin respuesta legible (${fallo ?? \"bloqueada\"})`}; mensaje visible: «${visible || \"ninguno\"}».`;\n> 449 |         expect(respuesta?.ok(), resumen).toBe(true);\n      |                                          ^\n  450 |         await expect(page.getByText(`Material sintético QA ${credenciales().run}`).first()).toBeVisible();\n  451 |         return resumen;\n  452 |       });"
+                          }
+                        },
+                        {
+                          "title": "8. Sección Métricas",
+                          "duration": 587
+                        },
+                        {
+                          "title": "9. Sección Opiniones",
+                          "duration": 583
+                        },
+                        {
+                          "title": "10. Sección Preguntas frecuentes",
+                          "duration": 591
+                        },
+                        {
+                          "title": "11. Sección Configuración",
+                          "duration": 595
+                        },
+                        {
+                          "title": "12. Sección Plantillas de correo",
+                          "duration": 592
+                        },
+                        {
+                          "title": "13. Sección Representantes",
+                          "duration": 587
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:36:31.344Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 04-admin-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNC1hZG1pbi1hZG1pbi53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDQtYWRtaW4tYWRtaW4uemlwIn0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/metadata/playwright-principal/campana-Campaña-visual-L06-1d7b1-logo-y-base-de-conocimiento/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                        "column": 13,
+                        "line": 259
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-e154d6727f49fed338c3",
+              "file": "campana.spec.ts",
+              "line": 366,
+              "column": 7
+            },
+            {
+              "title": "05 Representante legal: bloqueo del menor y verificación institucional",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada «representante» (GUARDIAN_CONSENT_REQUIRED=true)",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 466,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:36:47.421Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada «representante» (GUARDIAN_CONSENT_REQUIRED=true)",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 466,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b7e3b3164de78b49e3f1",
+              "file": "campana.spec.ts",
+              "line": 465,
+              "column": 7
+            },
+            {
+              "title": "06 Seguridad: roles, IDOR, CSRF, XSS reflejado en perfil y ciclo de sesión",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15535,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 06-seguridad · Controles de acceso y sesión ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. API sin sesión\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 2. Cookie de sesión inválida\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 3. Registro con nombre que contiene HTML\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 4. Estudiante intenta entrar a áreas restringidas\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 5. Estudiante llama a la API de administración\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 6. IDOR sobre resultados de otro estudiante\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 7. Petición con efectos sin token CSRF\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:11] 8. El token no es accesible desde JavaScript\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:11] 9. Cierre de sesión desde el menú de cuenta\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 10. Reutilizar la cookie tras cerrar sesión\n"
+                        },
+                        {
+                          "text": "  ⇒ 06-seguridad: PASS 10 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. API sin sesión",
+                          "duration": 516
+                        },
+                        {
+                          "title": "2. Cookie de sesión inválida",
+                          "duration": 444
+                        },
+                        {
+                          "title": "3. Registro con nombre que contiene HTML",
+                          "duration": 9229
+                        },
+                        {
+                          "title": "4. Estudiante intenta entrar a áreas restringidas",
+                          "duration": 892
+                        },
+                        {
+                          "title": "5. Estudiante llama a la API de administración",
+                          "duration": 8
+                        },
+                        {
+                          "title": "6. IDOR sobre resultados de otro estudiante",
+                          "duration": 11
+                        },
+                        {
+                          "title": "7. Petición con efectos sin token CSRF",
+                          "duration": 4
+                        },
+                        {
+                          "title": "8. El token no es accesible desde JavaScript",
+                          "duration": 4
+                        },
+                        {
+                          "title": "9. Cierre de sesión desde el menú de cuenta",
+                          "duration": 1302
+                        },
+                        {
+                          "title": "10. Reutilizar la cookie tras cerrar sesión",
+                          "duration": 480
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:36:47.751Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 06-seguridad-anonimo",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNi1zZWd1cmlkYWQtYW5vbmltby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDYtc2VndXJpZGFkLWFub25pbW8uemlwIn0="
+                        },
+                        {
+                          "name": "evidencia 06-seguridad-estudiante2",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNi1zZWd1cmlkYWQtZXN0dWRpYW50ZTIud2VibSIsInRyYXphIjoidHJhY2VzLzA2LXNlZ3VyaWRhZC1lc3R1ZGlhbnRlMi56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b1e13802dde98f08b782",
+              "file": "campana.spec.ts",
+              "line": 525,
+              "column": 7
+            },
+            {
+              "title": "07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 38167,
+                      "error": {
+                        "message": "Error: 07-responsive-a11y: 2 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441",
+                        "stack": "Error: 07-responsive-a11y: 2 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:737:7",
+                        "location": {
+                          "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                          "column": 13,
+                          "line": 259
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mrecorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                            "column": 13,
+                            "line": 259
+                          },
+                          "message": "Error: 07-responsive-a11y: 2 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441\n\n   at recorder.ts:259\n\n  257 |     console.log(`  ⇒ ${this.id}: PASS ${conteo(\"PASS\")} · FAIL ${conteo(\"FAIL\")} · BLOCKED ${conteo(\"BLOCKED\")} · NOT_RUN ${conteo(\"NOT_RUN\")}`);\n  258 |     if (conteo(\"FAIL\")) {\n> 259 |       throw new Error(`${this.id}: ${conteo(\"FAIL\")} paso(s) FAIL; evidencia en ${RUN_DIR}`);\n      |             ^\n  260 |     }\n  261 |   }\n  262 | }\n    at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:259:13)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:737:7"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n══ 07-responsive-a11y · Dispositivos y accesibilidad automática ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Portada en móvil\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 2. Menú de navegación móvil\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 3. Inicio de sesión en móvil\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 4. Menú lateral móvil del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:06 | vídeo 00:06] 5. Resultados en móvil\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 6. Portada en tableta\n"
+                        },
+                        {
+                          "text": "    ✘ FAIL: desborde horizontal de 11px en /; elementos fuera del viewport: a.group.inline-flex.items-center.gap-1 (right=779px, «Administración»)\n"
+                        },
+                        {
+                          "text": "  [00:16 | vídeo 00:16] 7. Inicio de sesión en tableta\n"
+                        },
+                        {
+                          "text": "  [00:16 | vídeo 00:16] 8. Navegación con teclado en /sign-in\n"
+                        },
+                        {
+                          "text": "  [00:19 | vídeo 00:18] 9. axe-core: portada\n"
+                        },
+                        {
+                          "text": "  [00:28 | vídeo 00:28] 10. axe-core: inicio de sesión\n"
+                        },
+                        {
+                          "text": "  [00:29 | vídeo 00:29] 11. axe-core: registro\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:31] 12. axe-core (móvil): panel del estudiante\n"
+                        },
+                        {
+                          "text": "    ✘ FAIL: violaciones serias/críticas en panel del estudiante (móvil)\n"
+                        },
+                        {
+                          "text": "  [00:32 | vídeo 00:32] 13. axe-core (móvil): catálogo de carreras\n"
+                        },
+                        {
+                          "text": "  [00:34 | vídeo 00:34] 14. axe-core (móvil): orientadores\n"
+                        },
+                        {
+                          "text": "  ⇒ 07-responsive-a11y: PASS 12 · FAIL 2 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Portada en móvil",
+                          "duration": 625
+                        },
+                        {
+                          "title": "2. Menú de navegación móvil",
+                          "duration": 1556
+                        },
+                        {
+                          "title": "3. Inicio de sesión en móvil",
+                          "duration": 2377
+                        },
+                        {
+                          "title": "4. Menú lateral móvil del estudiante",
+                          "duration": 1583
+                        },
+                        {
+                          "title": "5. Resultados en móvil",
+                          "duration": 847
+                        },
+                        {
+                          "title": "6. Portada en tableta",
+                          "duration": 8517,
+                          "error": {
+                            "message": "Error: desborde horizontal de 11px en /; elementos fuera del viewport: a.group.inline-flex.items-center.gap-1 (right=779px, «Administración»)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m11\u001b[39m",
+                            "stack": "Error: desborde horizontal de 11px en /; elementos fuera del viewport: a.group.inline-flex.items-center.gap-1 (right=779px, «Administración»)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m11\u001b[39m\n    at sinDesborde (/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:628:119)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:681:9\n    at /private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:163:17\n    at Escenario.paso (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:162:7)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:678:7",
+                            "location": {
+                              "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                              "column": 119,
+                              "line": 628
+                            },
+                            "snippet": "  626 |         const d = await desbordeHorizontal(p);\n  627 |         const culpables = d > 1 ? await elementosDesbordados(p) : [];\n> 628 |         expect(d, `desborde horizontal de ${d}px en ${ruta}; elementos fuera del viewport: ${culpables.join(\" | \")}`).toBeLessThanOrEqual(1);\n      |                                                                                                                       ^\n  629 |       };\n  630 |       const axeSinGraves = async (p: Page, vista: string) => {\n  631 |         const r = await axe(p);"
+                          }
+                        },
+                        {
+                          "title": "7. Inicio de sesión en tableta",
+                          "duration": 549
+                        },
+                        {
+                          "title": "8. Navegación con teclado en /sign-in",
+                          "duration": 2158
+                        },
+                        {
+                          "title": "9. axe-core: portada",
+                          "duration": 9346
+                        },
+                        {
+                          "title": "10. axe-core: inicio de sesión",
+                          "duration": 1361
+                        },
+                        {
+                          "title": "11. axe-core: registro",
+                          "duration": 1360
+                        },
+                        {
+                          "title": "12. axe-core (móvil): panel del estudiante",
+                          "duration": 1517,
+                          "error": {
+                            "message": "Error: violaciones serias/críticas en panel del estudiante (móvil)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"color-contrast (serious, 2 nodo/s: .gap-3.flex.items-center:nth-child(1) > .line-through [#94a3b8 sobre #ffffff, 2.56:1]; .gap-3.flex.items-center:nth-child(2) > .line-through [#94a3b8 sobre #ffffff, 2.56:1])\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                            "stack": "Error: violaciones serias/críticas en panel del estudiante (móvil)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"color-contrast (serious, 2 nodo/s: .gap-3.flex.items-center:nth-child(1) > .line-through [#94a3b8 sobre #ffffff, 2.56:1]; .gap-3.flex.items-center:nth-child(2) > .line-through [#94a3b8 sobre #ffffff, 2.56:1])\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at axeSinGraves (/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:632:69)\n    at /private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:163:17\n    at Escenario.paso (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:162:7)\n    at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:729:11",
+                            "location": {
+                              "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                              "column": 69,
+                              "line": 632
+                            },
+                            "snippet": "  630 |       const axeSinGraves = async (p: Page, vista: string) => {\n  631 |         const r = await axe(p);\n> 632 |         expect(r.graves, `violaciones serias/críticas en ${vista}`).toEqual([]);\n      |                                                                     ^\n  633 |         return `axe (WCAG 2.0–2.2 A/AA) en ${vista}: 0 serias/críticas; menores: ${r.menores.length ? r.menores.join(\", \") : \"ninguna\"}.`;\n  634 |       };\n  635 |"
+                          }
+                        },
+                        {
+                          "title": "13. axe-core (móvil): catálogo de carreras",
+                          "duration": 1934
+                        },
+                        {
+                          "title": "14. axe-core (móvil): orientadores",
+                          "duration": 1483
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:37:03.289Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 07-responsive-a11y-movil",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktbW92aWwud2VibSIsInRyYXphIjoidHJhY2VzLzA3LXJlc3BvbnNpdmUtYTExeS1tb3ZpbC56aXAifQ=="
+                        },
+                        {
+                          "name": "evidencia 07-responsive-a11y-tableta",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktdGFibGV0YS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDctcmVzcG9uc2l2ZS1hMTF5LXRhYmxldGEuemlwIn0="
+                        },
+                        {
+                          "name": "evidencia 07-responsive-a11y-escritorio",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktZXNjcml0b3Jpby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDctcmVzcG9uc2l2ZS1hMTF5LWVzY3JpdG9yaW8uemlwIn0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-163441/metadata/playwright-principal/campana-Campaña-visual-L06-07810--tableta-teclado-y-axe-core/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts",
+                        "column": 13,
+                        "line": 259
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-8a4da5fd7ae3f04ea679",
+              "file": "campana.spec.ts",
+              "line": 611,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-26T21:34:59.503Z",
+    "duration": 162096.551,
+    "expected": 3,
+    "skipped": 1,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

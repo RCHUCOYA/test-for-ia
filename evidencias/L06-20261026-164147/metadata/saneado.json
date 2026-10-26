@@ -1,0 +1,8 @@
+{
+  "valores_secretos_detectados": 19,
+  "archivos_redactados": 11,
+  "apariciones_restantes": 0,
+  "metodo": "Se recolectan los valores reales de contraseña sintética, cookie amauta_session, CSRF, access_token y Bearer en todos los archivos de texto y entradas de ZIP (trazas y reporte HTML embebido); se sustituyen por [REDACTADO] y se vuelve a buscar cada valor.",
+  "archivos_con_restos": [],
+  "reverificado": "2026-10-26T16:47:53-05:00"
+}

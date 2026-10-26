@@ -1,0 +1,100 @@
+{
+  "bugs": [
+    {
+      "id": "BUG-L06-001",
+      "titulo": "La redirección del middleware cambia el host a localhost (127.0.0.1:3300 → localhost:3300)",
+      "estado": "PENDIENTE DE REVISIÓN",
+      "severidad": "Media (potencialmente Alta en despliegue: no se ha verificado detrás del proxy real)",
+      "tipo": "Defecto del producto (frontend, middleware de Next.js)",
+      "escenario": "01-publico",
+      "paso": "4. Ruta privada sin sesión",
+      "video": "videos/01-publico-visitante.webm",
+      "marca": "00:16",
+      "evidencias": ["screenshots/01-publico/04-FALLO-ruta-privada-sin-sesion.png", "logs/verificacion-host-redireccion.txt", "logs/01-publico-visitante.jsonl", "traces/01-publico-visitante.zip"],
+      "reproducir": "Sin sesión, abrir http://127.0.0.1:3300/dashboard (o `curl -sI http://127.0.0.1:3300/dashboard`).",
+      "esperado": "307 a http://127.0.0.1:3300/sign-in (middleware.ts/redirectTo declara conservar Host y X-Forwarded-Host).",
+      "observado": "307 a http://localhost:3300/sign-in, también con X-Forwarded-Host. En la portada, los prefetch RSC de rutas protegidas (/carreras, /evaluacion) siguen esa redirección y la CSP los bloquea: 2 errores de consola por carga («Connecting to 'http://localhost:3300/sign-in' violates ... connect-src»).",
+      "causa": "No verificada. El Location que emite redirectTo no llega al cliente; hipótesis: Next.js 15.5 reescribe la URL de redirección del middleware con su origen interno. Se requiere prueba unitaria del middleware y revisión con el proxy del despliegue.",
+      "recomendacion": "Emitir una redirección relativa (Location: /sign-in) o construirla desde req.nextUrl.clone() y verificar con curl detrás del proxy; añadir prueba E2E que compruebe el host tras redirigir."
+    },
+    {
+      "id": "BUG-L06-002",
+      "titulo": "Subir material a la base de conocimiento falla siempre: POST /api/v1/admin/materiales responde 500 (TypeError)",
+      "estado": "PENDIENTE DE REVISIÓN",
+      "severidad": "Alta (la ingesta del corpus desde la interfaz de administración no funciona)",
+      "tipo": "Defecto del producto (backend) + mensaje de error inadecuado (frontend)",
+      "escenario": "04-admin",
+      "paso": "7. Base de conocimiento: subir material sintético",
+      "video": "videos/04-admin-admin.webm",
+      "marca": "00:09",
+      "evidencias": ["screenshots/04-admin/07-FALLO-base-de-conocimiento-subir-material-sintetico.png", "logs/04-admin-admin.jsonl", "logs/consola-principal.log", "traces/04-admin-admin.zip"],
+      "reproducir": "Como admin, /admin/knowledge-base → título + archivo .txt sintético → «Subir material».",
+      "esperado": "HTTP 2xx y el documento aparece en «Documentos cargados» (o un error comprensible en español).",
+      "observado": "Backend: TypeError «KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'» (app/routers/admin.py:98). La respuesta 500 sale sin cabeceras CORS y el navegador la bloquea (net::ERR_FAILED). La interfaz muestra «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch»: en inglés, técnico e inexacto (lib/api.ts no reintenta POST). El recuadro del mensaje no tiene role=alert ni aria-live.",
+      "causa": "Verificada en el código: admin.py llama a create_document sin file_bytes (tampoco llama a ensure_not_duplicate), a diferencia de app/routers/knowledge_base.py:66. Presente desde el commit inicial 1c69ba3; no es regresión de L05. Ninguna prueba cubre /admin/materiales.",
+      "recomendacion": "Pasar file_bytes (y comprobar duplicados) como en /kb; prueba de integración del endpoint; traducir y precisar el mensaje del cliente y anunciarlo con role=alert. No se corrigió en L06 (campaña solo de diagnóstico)."
+    },
+    {
+      "id": "BUG-L06-003",
+      "titulo": "Desbordamiento horizontal de 11 px en la portada a 768 px (pie de página)",
+      "estado": "PENDIENTE DE REVISIÓN",
+      "severidad": "Baja",
+      "tipo": "Defecto visual responsive (frontend)",
+      "escenario": "07-responsive-a11y",
+      "paso": "6. Portada en tableta",
+      "video": "videos/07-responsive-a11y-tableta.webm",
+      "marca": "00:07",
+      "evidencias": ["screenshots/07-responsive-a11y/06-FALLO-portada-en-tableta.png", "traces/07-responsive-a11y-tableta.zip"],
+      "reproducir": "Abrir / con viewport 768×1024 y desplazarse al pie.",
+      "esperado": "scrollWidth ≤ ancho del viewport (sin desplazamiento horizontal).",
+      "observado": "scrollWidth supera el viewport en 11 px; el elemento que sobresale es el enlace «Administración» (right = 779 px) de la columna «Más» del pie (components/layout/footer.tsx, cuadrícula sm:grid-cols-4). En la misma vista, la barra superior se ve apretada (el logotipo «AmautaIA» queda pegado a «Inicio»).",
+      "causa": "Probable: cuatro columnas de enlaces con gap-8 dentro de md:grid-cols-[2fr_3fr] a 768 px. No verificada con DevTools.",
+      "recomendacion": "Revisar el punto de corte del pie y de la navegación entre 640 y 1024 px; añadir 768 px al barrido automático de desbordamiento."
+    },
+    {
+      "id": "BUG-L06-004",
+      "titulo": "Contraste insuficiente (2,56:1) en las tareas completadas del panel del estudiante",
+      "estado": "PENDIENTE DE REVISIÓN",
+      "severidad": "Media (WCAG 2.2 AA, criterio 1.4.3)",
+      "tipo": "Accesibilidad (frontend)",
+      "escenario": "07-responsive-a11y",
+      "paso": "12. axe-core (móvil): panel del estudiante",
+      "video": "videos/07-responsive-a11y-movil.webm",
+      "marca": "00:31",
+      "evidencias": ["screenshots/07-responsive-a11y/12-FALLO-axe-core-movil-panel-del-estudiante.png", "traces/07-responsive-a11y-movil.zip"],
+      "reproducir": "Estudiante con evaluación completada → /dashboard a 390 px → axe-core (wcag2a/aa, 21a/aa, 22aa).",
+      "esperado": "0 violaciones serias o críticas.",
+      "observado": "color-contrast (serious) en 2 nodos «.line-through»: #94a3b8 sobre #ffffff, 2,56:1 (mínimo 4,5:1). Origen: app/(dashboard)/dashboard/page.tsx:168 (text-slate-400 line-through en elementos completados).",
+      "causa": "Verificada en el código: estilo text-slate-400 para ítems hechos. La auditoría PR-07 no cubrió el estado «con tareas completadas».",
+      "recomendacion": "Usar un tono con ≥ 4,5:1 (p. ej., slate-600) manteniendo el tachado y un indicador no cromático; incluir este estado en la auditoría axe."
+    }
+  ],
+  "observaciones": [
+    {"id": "OBS-L06-01", "texto": "Chat del Orientador IA sin clave de proveedor: el backend lanza ValueError no controlado (500 sin CORS) en app/services/ai/providers/openai_provider.py:52; la interfaz lo gestiona con «No se pudo completar el mensaje.». Conviene responder 503 controlado. Configuración de E2E, no de producción."},
+    {"id": "OBS-L06-02", "texto": "El CTA «Explorar carreras» de la portada lleva a /sign-in porque /carreras exige sesión, y no conserva el destino para volver tras iniciar sesión. Decidir si el catálogo debe ser público o si el CTA debe indicarlo."},
+    {"id": "OBS-L06-03", "texto": "El pie público enlaza a /admin y /orientador. Están protegidos (verificado en 06), pero son entradas innecesarias para visitantes."},
+    {"id": "OBS-L06-04", "texto": "Los vídeos de las pestañas emergentes del reporte HTML (pasos 02-9 y 03-10) se grabaron aparte y se asignaron por hora de creación (metadata/videos-emergentes.json); el recorder ya los nombra automáticamente."}
+  ],
+  "limitaciones": [
+    "Campaña de diagnóstico con datos sintéticos sobre servidores aislados (8010/3300) y bases recreadas; no equivale a un piloto ni a una validación científica del instrumento ni de las recomendaciones.",
+    "Sin proveedor de IA real: la calidad de respuesta del Orientador IA y del Explorador RAG quedó NOT_RUN (sin coste de créditos).",
+    "axe-core detecta solo una parte de los criterios WCAG; no sustituye la revisión manual con lector de pantalla (docs/evidencias/GUION_ACCESIBILIDAD_MANUAL.md).",
+    "La marca de vídeo es aproximada (±1 s): el vídeo empieza al crear el contexto y la primera imagen llega al abrir la página (desfase medido en metadata/escenarios.jsonl).",
+    "Una sola ejecución por escenario (retries 0); no mide la intermitencia.",
+    "No se verificó el comportamiento detrás del proxy del despliegue (BUG-L06-001) ni con datos o volumen reales."
+  ],
+  "conclusiones": [
+    "Los flujos centrales del estudiante (registro, consentimiento, cuestionario con autoguardado, resultados, PDF y HTML accesible), del orientador (solicitud, aprobación, reporte, exportación y revocación) y del representante legal funcionaron en esta ejecución.",
+    "Los controles de seguridad observados (roles en interfaz y API, IDOR, CSRF, cookie HttpOnly, revocación al cerrar sesión y escape de HTML) se comportaron como se esperaba.",
+    "Se registraron 4 defectos reproducibles del producto (BUG-L06-001 a 004); el más grave es la ingesta de material desde la administración, inoperante desde el commit inicial.",
+    "Los resultados describen el comportamiento técnico observado; no constituyen validez del modelo vocacional y el piloto con estudiantes sigue bloqueado."
+  ],
+  "acciones_l07": [
+    "BUG-L06-002 (Alta): corregir POST /admin/materiales (pasar file_bytes y comprobar duplicados como /kb), añadir prueba de integración y mensaje de error en español con role=alert.",
+    "BUG-L06-001: reproducir con prueba unitaria del middleware y con el proxy del despliegue; usar redirección relativa y añadir la comprobación de host al E2E.",
+    "BUG-L06-004: corregir el contraste de los ítems completados e incluir ese estado en a11y.spec.ts.",
+    "BUG-L06-003: ajustar el pie y la barra de navegación a 768 px y añadir 768 px al barrido de desbordamiento.",
+    "OBS-L06-01: responder 503 controlado cuando falte la configuración del proveedor de IA.",
+    "Repetir esta campaña tras las correcciones (e2e/visual/run-visual.sh) y comparar resultados.json."
+  ]
+}

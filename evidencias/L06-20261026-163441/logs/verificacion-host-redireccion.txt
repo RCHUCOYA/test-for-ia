@@ -1,0 +1,18 @@
+Verificación independiente de BUG-L06-001 (26/10/2026 ~16:31 America/Lima)
+Build de prueba del frontend (commit af4e818, copia /tmp/amautaia-e2e-frontend.*) servido con:
+  node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3311   (puerto temporal; detenido después)
+
+$ curl -sI http://127.0.0.1:3311/dashboard
+HTTP/1.1 307 Temporary Redirect
+location: http://localhost:3311/sign-in
+
+$ curl -sI -H "X-Forwarded-Host: 127.0.0.1:3311" http://127.0.0.1:3311/dashboard
+HTTP/1.1 307 Temporary Redirect
+location: http://localhost:3311/sign-in
+
+$ curl -sI -H "RSC: 1" -H "Next-Router-Prefetch: 1" http://127.0.0.1:3311/carreras
+HTTP/1.1 307 Temporary Redirect
+location: http://localhost:3311/sign-in
+
+Conclusión: el host de la redirección no se conserva ni con la cabecera Host ni con X-Forwarded-Host,
+aunque middleware.ts (redirectTo) declara conservarlos. Causa interna de Next.js NO verificada.

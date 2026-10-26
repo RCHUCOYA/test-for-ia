@@ -1,0 +1,967 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 001, 001_initial_schema — Migración inicial completa de AmautaIA
+INFO  [alembic.runtime.migration] Running upgrade 001 -> 002, add guest role and counselor authorizations
+INFO  [alembic.runtime.migration] Running upgrade 002 -> 003, Add student profiles for onboarding
+INFO  [alembic.runtime.migration] Running upgrade 003 -> 004, Add password_hash column to users for simple auth
+INFO  [alembic.runtime.migration] Running upgrade 004 -> 005, Reconcile Supabase operational contract and authorization schema.
+INFO  [alembic.runtime.migration] Running upgrade 005 -> 006, Add missing enum values required by operational contract.
+INFO  [alembic.runtime.migration] Running upgrade 006 -> 007, Harden RLS policies and active_* views security behavior.
+INFO  [alembic.runtime.migration] Running upgrade 007 -> 008, Add dual assistant sessions and longitudinal vocational profile.
+INFO  [alembic.runtime.migration] Running upgrade 008 -> 009, Separate affinity importance, ideal score and tolerance.
+INFO  [alembic.runtime.migration] Running upgrade 009 -> 010, Record questionnaire version per evaluation.
+INFO  [alembic.runtime.migration] Running upgrade 010 -> 011, Store original KB file hash.
+INFO  [alembic.runtime.migration] Running upgrade 011 -> 012, Create operational tables and soft-delete columns missing on a fresh install.
+INFO  [alembic.runtime.migration] Running upgrade 012 -> 013, Add dimension score revision history.
+INFO  [alembic.runtime.migration] Running upgrade 013 -> 014, Persist fairness audit runs and human-in-the-loop cases.
+INFO  [alembic.runtime.migration] Running upgrade 014 -> 015, At most one pending or approved authorization per counselor-student pair.
+INFO  [alembic.runtime.migration] Running upgrade 015 -> 016, Guardian (legal representative) consent records for minor students.
+[seed] Iniciando seeds AmautaIA...
+[seed] ✓ 10 dimensiones insertadas/existentes.
+[seed] ✓ 12 categorías insertadas/existentes.
+[seed] ✓ 64 skills insertadas/existentes.
+[seed] ✓ 20 universidades/institutos insertados/existentes.
+[seed] ✓ Carreras: 36 insertadas, 0 ya existían.
+[seed] ✓ QuestionnaireVersion v1 + 40 preguntas insertadas/existentes.
+[seed] ✓ Todos los seeds completados.
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 8.7s
+   Linting and checking validity of types ...
+
+./app/(dashboard)/carreras/[id]/page.tsx
+101:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/(dashboard)/carreras/page.tsx
+162:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/page.tsx
+140:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+257:13  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/home/hero-section.tsx
+57:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/40) ...
+   Generating static pages (10/40) 
+   Generating static pages (20/40) 
+   Generating static pages (30/40) 
+ ✓ Generating static pages (40/40)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    6.62 kB         236 kB
+├ ○ /_not-found                            145 B         103 kB
+├ ○ /admin                               9.76 kB         136 kB
+├ ○ /admin/actividad                     7.82 kB         151 kB
+├ ○ /admin/auditoria                     15.1 kB         178 kB
+├ ○ /admin/carreras                      13.2 kB         188 kB
+├ ○ /admin/configuracion                 5.24 kB         180 kB
+├ ○ /admin/faqs                          6.39 kB         181 kB
+├ ○ /admin/feedback                      5.04 kB         180 kB
+├ ○ /admin/knowledge-base                  13 kB         173 kB
+├ ○ /admin/metricas                      11.2 kB         137 kB
+├ ○ /admin/plantillas-email              6.79 kB         185 kB
+├ ○ /admin/representantes                1.95 kB         108 kB
+├ ○ /analytics                             145 B         103 kB
+├ ○ /billing                               145 B         103 kB
+├ ○ /carreras                            4.45 kB         123 kB
+├ ƒ /carreras/[id]                       7.25 kB         133 kB
+├ ○ /chat                                  170 B         107 kB
+├ ○ /consentimiento                      1.83 kB         108 kB
+├ ○ /dashboard                            7.9 kB         137 kB
+├ ○ /evaluacion                          6.87 kB         122 kB
+├ ○ /explorar-carreras                     162 B         506 kB
+├ ○ /home                                19.7 kB         186 kB
+├ ○ /home/billing                          145 B         103 kB
+├ ○ /home/settings                         145 B         103 kB
+├ ○ /mi-ruta                             3.88 kB         136 kB
+├ ○ /notificaciones/preferencias          9.8 kB         143 kB
+├ ○ /onboarding                          10.7 kB         179 kB
+├ ○ /orientador                          7.73 kB         175 kB
+├ ○ /orientador-ia                         162 B         506 kB
+├ ○ /orientador/estudiantes              10.7 kB         157 kB
+├ ƒ /orientador/estudiantes/[studentId]  10.3 kB         143 kB
+├ ○ /orientadores                        5.17 kB         120 kB
+├ ○ /panel                               7.08 kB         136 kB
+├ ○ /resultados                          6.46 kB         128 kB
+├ ○ /settings                            7.78 kB         179 kB
+├ ○ /sign-in                             6.19 kB         123 kB
+├ ○ /sign-up                             5.82 kB         123 kB
+├ ○ /test-integration                    2.52 kB         125 kB
+└ ○ /test-supabase                       62.1 kB         174 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/6e98edbe-7cd702f9dd5b5c57.js  54.2 kB
+  ├ chunks/9664-381aef270acaa069.js        47 kB
+  └ other shared chunks (total)          2.05 kB
+
+
+ƒ Middleware                             32.7 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[WebServer] INFO:     Started server process [88011]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] 16:42:05 | INFO     | main:lifespan:85 - ✅ Conexión a base de datos establecida correctamente
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+
+Running 7 tests using 1 worker
+
+
+══ 01-publico · Visitante sin sesión ══
+  [00:00 | vídeo 00:00] 1. Abrir la portada
+[WebServer] 16:42:07 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 16:42:16 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:11 | vídeo 00:11] 2. Recorrer la portada hasta «Cómo funciona»
+  [00:14 | vídeo 00:14] 3. CTA «Explorar carreras» sin sesión
+[WebServer] 16:42:21 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:15 | vídeo 00:15] 4. Ruta privada sin sesión
+    ✘ FAIL: host tras la redirección
+  [00:16 | vídeo 00:16] 5. Rutas de prueba cerradas en producción
+  [00:16 | vídeo 00:16] 6. Aviso de términos sin enlace falso
+  [00:17 | vídeo 00:17] 7. Inicio de sesión con credenciales incorrectas
+[WebServer] 16:42:25 | WARNING  | app.services.simple_auth_service:login_user:149 - ❌ Intento de login fallido (cuenta inexistente)
+[WebServer] 16:42:25 | WARNING  | app.routers.auth:login:139 - ❌ Error en login: Email o contraseña incorrectos
+  [00:18 | vídeo 00:18] 8. Registro con contraseñas distintas
+  ⇒ 01-publico: PASS 7 · FAIL 1 · BLOCKED 0 · NOT_RUN 0
+  ✘  1 visual/campana.spec.ts:61:7 › Campaña visual L06 › 01 Público: portada, navegación, rutas protegidas y formularios de acceso (22.2s)
+
+══ 02-estudiante · Estudiante de 5.º de secundaria (sintético) ══
+  [00:00 | vídeo 00:00] 1. Registro por la interfaz
+[WebServer] 16:42:32 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 49eebf1f-4dcb-4307-b673-bed0f57c2a53 registrado
+[WebServer] 16:42:33 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:33 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:33 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:02 | vídeo 00:02] 2. Onboarding de tres pasos
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:08 | vídeo 00:08] 3. Panel del estudiante
+  [00:09 | vídeo 00:09] 4. Consentimiento informado
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:42:39 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 16:42:39 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 16:42:39 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 16:42:39 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:40 | INFO     | app.services.auth_service:accept_consent:80 - ✅ Consentimiento aceptado por usuario 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:40 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:10 | vídeo 00:10] 5. Autoguardado del cuestionario
+[WebServer] 16:42:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:50 | INFO     | app.routers.evaluaciones:save_partial_answers:214 - ✅ Evaluación 8350434f-72ea-4aed-9fd5-19b1b3f073c8 cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 16:42:52 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 16:42:52 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:42:52 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 16:42:52 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:42:52 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:22 | vídeo 00:22] 6. Completar y enviar el cuestionario
+[WebServer] 16:43:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:31 | vídeo 00:31] 7. Resultados vocacionales
+[WebServer] 16:43:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:34 | vídeo 00:34] 8. Descargar el reporte PDF
+[WebServer] 16:43:04 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:34 | vídeo 00:34] 9. Versión accesible (HTML) del reporte
+[WebServer] 16:43:05 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:36 | vídeo 00:36] 10. Detalle de una carrera y opinión
+[WebServer] 16:43:06 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:37 | vídeo 00:37] 11. Ruta de crecimiento
+[WebServer] 16:43:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:38 | vídeo 00:38] 12. Catálogo y búsqueda de carreras
+[WebServer] 16:43:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:40 | vídeo 00:40] 13. Orientador IA sin proveedor configurado
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] ERROR:    Exception in ASGI application
+[WebServer]   + Exception Group Traceback (most recent call last):
+[WebServer]   |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+[WebServer]   |     async with anyio.create_task_group() as tg:
+[WebServer]   |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 847, in __aexit__
+[WebServer]   |     raise BaseExceptionGroup(
+[WebServer]   | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+[WebServer]   +-+---------------- 1 ----------------
+[WebServer]     | Traceback (most recent call last):
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+[WebServer]     |     result = await app(  # type: ignore[func-returns-value]
+[WebServer]     |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+[WebServer]     |     return await self.app(scope, receive, send)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+[WebServer]     |     await super().__call__(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+[WebServer]     |     await self.middleware_stack(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+[WebServer]     |     await self.app(scope, receive, _send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     |     response = await self.dispatch_func(request, call_next)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/main.py", line 258, in security_headers_middleware
+[WebServer]     |     response = await call_next(request)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     |     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     |     response = await self.dispatch_func(request, call_next)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/middleware.py", line 128, in dispatch
+[WebServer]     |     return await call_next(request)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     |     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 91, in __call__
+[WebServer]     |     await self.simple_response(scope, receive, send, request_headers=headers)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+[WebServer]     |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     |     await app(scope, receive, sender)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+[WebServer]     |     await self.middleware_stack(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+[WebServer]     |     await route.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+[WebServer]     |     await self.original_router.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+[WebServer]     |     await included_router._handle_selected(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+[WebServer]     |     await original_route.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+[WebServer]     |     await effective_context.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+[WebServer]     |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     |     await app(scope, receive, sender)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+[WebServer]     |     response = await f(request)
+[WebServer]     |                ^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+[WebServer]     |     raw_response = await run_endpoint_function(
+[WebServer]     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 372, in run_endpoint_function
+[WebServer]     |     return await dependant.call(**values)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/extension.py", line 734, in async_wrapper
+[WebServer]     |     response = await func(*args, **kwargs)  # type: ignore
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/routers/chat.py", line 172, in send_message
+[WebServer]     |     response = await service.send_message(
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/chat_service.py", line 80, in send_message
+[WebServer]     |     service = VocationalGuidanceService(self.db)
+[WebServer]     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/vocational_guidance_service.py", line 186, in __init__
+[WebServer]     |     self._llm = get_provider().get_chat_model()
+[WebServer]     |                 ^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/ai/providers/factory.py", line 49, in get_provider
+[WebServer]     |     return OpenAIProvider()
+[WebServer]     |            ^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/ai/providers/openai_provider.py", line 52, in __init__
+[WebServer]     |     raise ValueError(
+[WebServer]     | ValueError: OPENAI_API_KEY es requerido cuando LLM_PROVIDER=openai. Configura una API key válida en variables de entorno.
+[WebServer]     +------------------------------------
+[WebServer] 
+[WebServer] The above exception was the direct cause of the following exception:
+[WebServer] 
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+[WebServer]     result = await app(  # type: ignore[func-returns-value]
+[WebServer]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+[WebServer]     return await self.app(scope, receive, send)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+[WebServer]     await super().__call__(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+[WebServer]     await self.middleware_stack(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+[WebServer]     await self.app(scope, receive, _send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     response = await self.dispatch_func(request, call_next)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/main.py", line 258, in security_headers_middleware
+[WebServer]     response = await call_next(request)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     response = await self.dispatch_func(request, call_next)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/middleware.py", line 128, in dispatch
+[WebServer]     return await call_next(request)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 91, in __call__
+[WebServer]     await self.simple_response(scope, receive, send, request_headers=headers)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+[WebServer]     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     await app(scope, receive, sender)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+[WebServer]     await self.middleware_stack(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+[WebServer]     await route.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+[WebServer]     await self.original_router.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+[WebServer]     await included_router._handle_selected(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+[WebServer]     await original_route.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+[WebServer]     await effective_context.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+[WebServer]     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     await app(scope, receive, sender)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+[WebServer]     response = await f(request)
+[WebServer]                ^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+[WebServer]     raw_response = await run_endpoint_function(
+[WebServer]                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 372, in run_endpoint_function
+[WebServer]     return await dependant.call(**values)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/extension.py", line 734, in async_wrapper
+[WebServer]     response = await func(*args, **kwargs)  # type: ignore
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/routers/chat.py", line 172, in send_message
+[WebServer]     response = await service.send_message(
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/chat_service.py", line 80, in send_message
+[WebServer]     service = VocationalGuidanceService(self.db)
+[WebServer]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/vocational_guidance_service.py", line 186, in __init__
+[WebServer]     self._llm = get_provider().get_chat_model()
+[WebServer]                 ^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/ai/providers/factory.py", line 49, in get_provider
+[WebServer]     return OpenAIProvider()
+[WebServer]            ^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/services/ai/providers/openai_provider.py", line 52, in __init__
+[WebServer]     raise ValueError(
+[WebServer] ValueError: OPENAI_API_KEY es requerido cuando LLM_PROVIDER=openai. Configura una API key válida en variables de entorno.
+  [00:42] 14. Calidad de las respuestas del Orientador IA → NOT_RUN: Requiere proveedor de IA real (OPENAI_API_KEY vacío en E2E); la campaña no consume créditos de IA.
+  [00:42] 15. Explorador de carreras con RAG real → NOT_RUN: Requiere embeddings y LLM reales; cubierto de forma determinista por tests/ai/test_rag_adversarial.py del backend.
+  [00:42 | vídeo 00:42] 16. Preferencias de notificaciones
+[WebServer] 16:43:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:43 | vídeo 00:43] 17. Configuración de la cuenta
+[WebServer] 16:43:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:44 | vídeo 00:44] 18. Código de estudiante para orientadores
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:14 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  ⇒ 02-estudiante: PASS 16 · FAIL 0 · BLOCKED 0 · NOT_RUN 2
+  ✓  2 visual/campana.spec.ts:149:7 › Campaña visual L06 › 02 Estudiante: registro, consentimiento, cuestionario, resultados y asistentes (46.3s)
+
+══ 03-orientador · Orientador con autorización del estudiante ══
+  [00:00 | vídeo 00:00] 1. Alta y acceso del orientador
+[WebServer] 16:43:17 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario f51c22a1-8be4-4d3a-8782-f8140591f121 registrado
+[WebServer] 16:43:18 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:18 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:43:18 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+  [00:02 | vídeo 00:02] 2. Lista vacía de estudiantes
+[WebServer] 16:43:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:02 | vídeo 00:02] 3. Código con formato inválido
+  [00:03 | vídeo 00:03] 4. Solicitar acceso con el código real
+[WebServer] 16:43:20 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:20 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:04 | vídeo 00:04] 5. Solicitud duplicada
+[WebServer] 16:43:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:05 | vídeo 00:05] 6. Reporte cerrado sin aprobación
+[WebServer] 16:43:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:05 | vídeo 00:05] 7. El estudiante aprueba la solicitud
+[WebServer] 16:43:23 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:23 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:08 | vídeo 00:08] 8. Ver el reporte del estudiante
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:09 | vídeo 00:09] 9. Descargar el PDF del orientador
+[WebServer] 16:43:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:09 | vídeo 00:09] 10. Versión HTML para orientador
+[WebServer] 16:43:26 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:11 | vídeo 00:11] 11. Exportar analítica en CSV
+[WebServer] 16:43:28 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:28 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:28 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:28 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:28 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:43:28 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  [00:12 | vídeo 00:12] 12. El estudiante retira el acceso
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:43:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:13 | vídeo 00:13] 13. El orientador pierde el acceso
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+[WebServer] 16:43:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: f51c22a1-8be4-4d3a-8782-f8140591f121
+  ⇒ 03-orientador: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  3 visual/campana.spec.ts:268:7 › Campaña visual L06 › 03 Orientador: solicitud, aprobación, reporte, exportación y revocación (15.3s)
+
+══ 04-admin · Administrador institucional ══
+  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador
+[WebServer] 16:43:32 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 96daa26a-1315-45d5-bd54-1d786a54fd36 registrado
+[WebServer] 16:43:34 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 16:43:34 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 16:43:34 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:43:34 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+  [00:02 | vídeo 00:02] 2. Panel de administración
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 16:43:34 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 16:43:34 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 16:43:34 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+  [00:03 | vídeo 00:03] 3. Registro de actividad
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:03 | vídeo 00:03] 4. Auditoría exploratoria (Fairness)
+[WebServer] 16:43:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:04 | vídeo 00:04] 5. Resolver el caso HIL del estudiante
+[WebServer] 16:43:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:07 | vídeo 00:07] 6. Catálogo de carreras: diálogo «Nueva carrera»
+[WebServer] 16:43:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:09 | vídeo 00:09] 7. Base de conocimiento: subir material sintético
+[WebServer] 16:43:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:42 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:42 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] ERROR:    Exception in ASGI application
+[WebServer]   + Exception Group Traceback (most recent call last):
+[WebServer]   |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+[WebServer]   |     async with anyio.create_task_group() as tg:
+[WebServer]   |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 847, in __aexit__
+[WebServer]   |     raise BaseExceptionGroup(
+[WebServer]   | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+[WebServer]   +-+---------------- 1 ----------------
+[WebServer]     | Traceback (most recent call last):
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+[WebServer]     |     result = await app(  # type: ignore[func-returns-value]
+[WebServer]     |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+[WebServer]     |     return await self.app(scope, receive, send)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+[WebServer]     |     await super().__call__(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+[WebServer]     |     await self.middleware_stack(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+[WebServer]     |     await self.app(scope, receive, _send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     |     response = await self.dispatch_func(request, call_next)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/main.py", line 258, in security_headers_middleware
+[WebServer]     |     response = await call_next(request)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     |     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     |     response = await self.dispatch_func(request, call_next)
+[WebServer]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/middleware.py", line 128, in dispatch
+[WebServer]     |     return await call_next(request)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     |     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 91, in __call__
+[WebServer]     |     await self.simple_response(scope, receive, send, request_headers=headers)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+[WebServer]     |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     |     await app(scope, receive, sender)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+[WebServer]     |     await self.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+[WebServer]     |     await self.middleware_stack(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+[WebServer]     |     await route.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+[WebServer]     |     await self.original_router.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+[WebServer]     |     await included_router._handle_selected(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+[WebServer]     |     await original_route.handle(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+[WebServer]     |     await effective_context.app(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+[WebServer]     |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     |     raise exc
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     |     await app(scope, receive, sender)
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+[WebServer]     |     response = await f(request)
+[WebServer]     |                ^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+[WebServer]     |     raw_response = await run_endpoint_function(
+[WebServer]     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 372, in run_endpoint_function
+[WebServer]     |     return await dependant.call(**values)
+[WebServer]     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     |   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/routers/admin.py", line 98, in upload_material
+[WebServer]     |     doc = await kb_service.create_document(
+[WebServer]     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]     | TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+[WebServer]     +------------------------------------
+[WebServer] 
+[WebServer] The above exception was the direct cause of the following exception:
+[WebServer] 
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+[WebServer]     result = await app(  # type: ignore[func-returns-value]
+[WebServer]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+[WebServer]     return await self.app(scope, receive, send)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+[WebServer]     await super().__call__(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+[WebServer]     await self.middleware_stack(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+[WebServer]     await self.app(scope, receive, _send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     response = await self.dispatch_func(request, call_next)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/main.py", line 258, in security_headers_middleware
+[WebServer]     response = await call_next(request)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+[WebServer]     response = await self.dispatch_func(request, call_next)
+[WebServer]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/slowapi/middleware.py", line 128, in dispatch
+[WebServer]     return await call_next(request)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+[WebServer]     raise app_exc from app_exc.__cause__ or app_exc.__context__
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+[WebServer]     await self.app(scope, receive_or_disconnect, send_no_error)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 91, in __call__
+[WebServer]     await self.simple_response(scope, receive, send, request_headers=headers)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+[WebServer]     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     await app(scope, receive, sender)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+[WebServer]     await self.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+[WebServer]     await self.middleware_stack(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+[WebServer]     await route.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+[WebServer]     await self.original_router.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+[WebServer]     await included_router._handle_selected(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+[WebServer]     await original_route.handle(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+[WebServer]     await effective_context.app(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+[WebServer]     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+[WebServer]     raise exc
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+[WebServer]     await app(scope, receive, sender)
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+[WebServer]     response = await f(request)
+[WebServer]                ^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+[WebServer]     raw_response = await run_endpoint_function(
+[WebServer]                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 372, in run_endpoint_function
+[WebServer]     return await dependant.call(**values)
+[WebServer]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "/Users/rafael/Downloads/PT2 1/Amauta/backend/app/routers/admin.py", line 98, in upload_material
+[WebServer]     doc = await kb_service.create_document(
+[WebServer]                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer] TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+    ✘ FAIL: POST /api/v1/admin/materiales → sin respuesta legible (net::ERR_FAILED); mensaje visible: «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch».
+  [00:11 | vídeo 00:11] 8. Sección Métricas
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:11 | vídeo 00:11] 9. Sección Opiniones
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:12 | vídeo 00:12] 10. Sección Preguntas frecuentes
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:12 | vídeo 00:12] 11. Sección Configuración
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:13 | vídeo 00:13] 12. Sección Plantillas de correo
+[WebServer] 16:43:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  [00:14 | vídeo 00:14] 13. Sección Representantes
+[WebServer] 16:43:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+[WebServer] 16:43:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 96daa26a-1315-45d5-bd54-1d786a54fd36
+  ⇒ 04-admin: PASS 12 · FAIL 1 · BLOCKED 0 · NOT_RUN 0
+  ✘  4 visual/campana.spec.ts:366:7 › Campaña visual L06 › 04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento (15.4s)
+  -  5 visual/campana.spec.ts:465:7 › Campaña visual L06 › 05 Representante legal: bloqueo del menor y verificación institucional
+
+══ 06-seguridad · Controles de acceso y sesión ══
+  [00:00 | vídeo 00:00] 1. API sin sesión
+  [00:01 | vídeo 00:01] 2. Cookie de sesión inválida
+[WebServer] 16:43:49 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 16:43:49 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 16:43:49 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 16:43:49 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+  [00:01 | vídeo 00:01] 3. Registro con nombre que contiene HTML
+[WebServer] 16:43:51 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 34ccdd0c-60e0-42fb-8700-903ee03af9d7 registrado
+[WebServer] 16:43:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:57 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+  [00:10 | vídeo 00:10] 4. Estudiante intenta entrar a áreas restringidas
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:58 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+  [00:11 | vídeo 00:11] 5. Estudiante llama a la API de administración
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+  [00:11 | vídeo 00:11] 6. IDOR sobre resultados de otro estudiante
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:43:59 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+  [00:11 | vídeo 00:11] 7. Petición con efectos sin token CSRF
+  [00:11 | vídeo 00:11] 8. El token no es accesible desde JavaScript
+  [00:12 | vídeo 00:11] 9. Cierre de sesión desde el menú de cuenta
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+[WebServer] 16:44:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 34ccdd0c-60e0-42fb-8700-903ee03af9d7
+  [00:13 | vídeo 00:13] 10. Reutilizar la cookie tras cerrar sesión
+  ⇒ 06-seguridad: PASS 10 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  6 visual/campana.spec.ts:525:7 › Campaña visual L06 › 06 Seguridad: roles, IDOR, CSRF, XSS reflejado en perfil y ciclo de sesión (15.4s)
+
+══ 07-responsive-a11y · Dispositivos y accesibilidad automática ══
+  [00:00 | vídeo 00:00] 1. Portada en móvil
+[WebServer] 16:44:03 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:01 | vídeo 00:00] 2. Menú de navegación móvil
+  [00:02 | vídeo 00:02] 3. Inicio de sesión en móvil
+[WebServer] 16:44:07 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:07 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:05 | vídeo 00:05] 4. Menú lateral móvil del estudiante
+  [00:06 | vídeo 00:06] 5. Resultados en móvil
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:07 | vídeo 00:07] 6. Portada en tableta
+[WebServer] 16:44:11 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+    ✘ FAIL: desborde horizontal de 11px en /; elementos fuera del viewport: a.group.inline-flex.items-center.gap-1 (right=779px, «Administración»)
+  [00:16 | vídeo 00:15] 7. Inicio de sesión en tableta
+  [00:16 | vídeo 00:16] 8. Navegación con teclado en /sign-in
+  [00:18 | vídeo 00:18] 9. axe-core: portada
+[WebServer] 16:44:22 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+    ✘ FAIL: violaciones serias/críticas en portada
+  [00:28 | vídeo 00:28] 10. axe-core: inicio de sesión
+  [00:29 | vídeo 00:29] 11. axe-core: registro
+  [00:31 | vídeo 00:31] 12. axe-core (móvil): panel del estudiante
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:34 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+    ✘ FAIL: violaciones serias/críticas en panel del estudiante (móvil)
+  [00:32 | vídeo 00:32] 13. axe-core (móvil): catálogo de carreras
+[WebServer] 16:44:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  [00:34 | vídeo 00:34] 14. axe-core (móvil): orientadores
+[WebServer] 16:44:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+[WebServer] 16:44:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 49eebf1f-4dcb-4307-b673-bed0f57c2a53
+  ⇒ 07-responsive-a11y: PASS 11 · FAIL 3 · BLOCKED 0 · NOT_RUN 0
+  ✘  7 visual/campana.spec.ts:611:7 › Campaña visual L06 › 07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core (38.1s)
+
+
+  1) visual/campana.spec.ts:61:7 › Campaña visual L06 › 01 Público: portada, navegación, rutas protegidas y formularios de acceso › 4. Ruta privada sin sesión 
+
+    Error: 01-publico: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147
+
+       at recorder.ts:278
+
+      276 |     console.log(`  ⇒ ${this.id}: PASS ${conteo("PASS")} · FAIL ${conteo("FAIL")} · BLOCKED ${conteo("BLOCKED")} · NOT_RUN ${conteo("NOT_RUN")}`);
+      277 |     if (conteo("FAIL")) {
+    > 278 |       throw new Error(`${this.id}: ${conteo("FAIL")} paso(s) FAIL; evidencia en ${RUN_DIR}`);
+          |             ^
+      279 |     }
+      280 |   }
+      281 | }
+        at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:278:13)
+        at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:145:7
+
+    Error Context: ../../../../Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/metadata/playwright-principal/campana-Campaña-visual-L06-7ec0c-das-y-formularios-de-acceso/error-context.md
+
+  2) visual/campana.spec.ts:366:7 › Campaña visual L06 › 04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento › 7. Base de conocimiento: subir material sintético 
+
+    Error: 04-admin: 1 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147
+
+       at recorder.ts:278
+
+      276 |     console.log(`  ⇒ ${this.id}: PASS ${conteo("PASS")} · FAIL ${conteo("FAIL")} · BLOCKED ${conteo("BLOCKED")} · NOT_RUN ${conteo("NOT_RUN")}`);
+      277 |     if (conteo("FAIL")) {
+    > 278 |       throw new Error(`${this.id}: ${conteo("FAIL")} paso(s) FAIL; evidencia en ${RUN_DIR}`);
+          |             ^
+      279 |     }
+      280 |   }
+      281 | }
+        at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:278:13)
+        at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:461:7
+
+    Error Context: ../../../../Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/metadata/playwright-principal/campana-Campaña-visual-L06-1d7b1-logo-y-base-de-conocimiento/error-context.md
+
+  3) visual/campana.spec.ts:611:7 › Campaña visual L06 › 07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core 
+
+    Error: 07-responsive-a11y: 3 paso(s) FAIL; evidencia en /Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147
+
+       at recorder.ts:278
+
+      276 |     console.log(`  ⇒ ${this.id}: PASS ${conteo("PASS")} · FAIL ${conteo("FAIL")} · BLOCKED ${conteo("BLOCKED")} · NOT_RUN ${conteo("NOT_RUN")}`);
+      277 |     if (conteo("FAIL")) {
+    > 278 |       throw new Error(`${this.id}: ${conteo("FAIL")} paso(s) FAIL; evidencia en ${RUN_DIR}`);
+          |             ^
+      279 |     }
+      280 |   }
+      281 | }
+        at Escenario.cerrar (/private/tmp/amauta-fe-visual/e2e/visual/recorder.ts:278:13)
+        at /private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts:737:7
+
+    Error Context: ../../../../Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/metadata/playwright-principal/campana-Campaña-visual-L06-07810--tableta-teclado-y-axe-core/error-context.md
+
+  3 failed
+    visual/campana.spec.ts:61:7 › Campaña visual L06 › 01 Público: portada, navegación, rutas protegidas y formularios de acceso 
+    visual/campana.spec.ts:366:7 › Campaña visual L06 › 04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento 
+    visual/campana.spec.ts:611:7 › Campaña visual L06 › 07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core 
+  1 skipped
+  3 passed (2.6m)

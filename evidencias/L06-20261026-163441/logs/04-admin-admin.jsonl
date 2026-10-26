@@ -1,0 +1,3 @@
+{"fecha":"2026-10-26T21:36:42.116Z","escenario":"04-admin","actor":"admin","tipo":"consola.error","texto":"Access to fetch at 'http://127.0.0.1:8010/api/v1/admin/materiales' from origin 'http://127.0.0.1:3300' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."}
+{"fecha":"2026-10-26T21:36:42.117Z","escenario":"04-admin","actor":"admin","tipo":"peticion_fallida","metodo":"POST","url":"http://127.0.0.1:8010/api/v1/admin/materiales","error":"net::ERR_FAILED"}
+{"fecha":"2026-10-26T21:36:42.118Z","escenario":"04-admin","actor":"admin","tipo":"consola.error","texto":"Failed to load resource: net::ERR_FAILED"}

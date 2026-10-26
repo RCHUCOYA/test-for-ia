@@ -1,0 +1,7 @@
+{
+  "nota": "Pestañas emergentes (reporte HTML accesible) grabadas por Playwright como vídeos aparte. Asignadas por hora de creación del archivo frente al inicio del paso; el recorder posterior las nombra automáticamente.",
+  "asignaciones": [
+    {"video": "videos/02-estudiante-estudiante-emergente-reporte-html.webm", "archivo_original": "page@21110f3b0a6ac8b508c8ae18c4f85f78.webm", "creado": "2026-10-26T16:36:04-05:00", "escenario": "02-estudiante", "paso": 9, "inicio_paso": "16:36:02"},
+    {"video": "videos/03-orientador-orientador-emergente-reporte-html.webm", "archivo_original": "page@3572ad82490cf5c48440fd81a0f29715.webm", "creado": "2026-10-26T16:36:26-05:00", "escenario": "03-orientador", "paso": 10, "inicio_paso": "16:36:25"}
+  ]
+}

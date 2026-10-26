@@ -1,0 +1,12 @@
+{
+  "run_id": "L06-20261026-163441",
+  "inicio": "2026-10-26T21:34:41Z",
+  "frontend_commit": "af4e818",
+  "frontend_rama": "prep/visual-qa-l06",
+  "backend_commit": "75a9e7a",
+  "node": "v24.22.1",
+  "playwright": "1.63.0",
+  "headless": "0",
+  "slowmo_ms": "400",
+  "so": "Darwin 27.0.0"
+}

@@ -1,0 +1,2 @@
+{"fecha":"2026-10-26T21:43:21.766Z","escenario":"03-orientador","actor":"orientador","tipo":"http","estado":422,"metodo":"POST","url":"http://127.0.0.1:8010/api/v1/autorizaciones/solicitar/49eebf1f-4dcb-4307-b673-bed0f57c2a53"}
+{"fecha":"2026-10-26T21:43:21.766Z","escenario":"03-orientador","actor":"orientador","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"}

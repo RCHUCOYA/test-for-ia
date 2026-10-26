@@ -1,0 +1,537 @@
+{
+  "config": {
+    "argv": [
+      "/Users/rafael/.cache/amautaia-tools/node-v24.22.1-darwin-arm64/bin/node",
+      "/private/tmp/amauta-fe-visual/e2e/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.visual.config.ts"
+    ],
+    "configFile": "/private/tmp/amauta-fe-visual/e2e/playwright.visual.config.ts",
+    "rootDir": "/private/tmp/amauta-fe-visual/e2e/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/metadata/playwright-representante",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/private/tmp/amauta-fe-visual/e2e/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "campana.spec.ts"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/reportes/playwright-representante.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L06-20261026-164147/reportes/playwright-html-representante"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "campana.spec.ts",
+      "file": "campana.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Campaña visual L06",
+          "file": "campana.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "01 Público: portada, navegación, rutas protegidas y formularios de acceso",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 62,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:01.893Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 62,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-409f931b86354a97580b",
+              "file": "campana.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "02 Estudiante: registro, consentimiento, cuestionario, resultados y asistentes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 150,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:02.191Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 150,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-d0d0da9883f7184c19bd",
+              "file": "campana.spec.ts",
+              "line": 149,
+              "column": 7
+            },
+            {
+              "title": "03 Orientador: solicitud, aprobación, reporte, exportación y revocación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 269,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:02.198Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 269,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-72c509fdefe8026ca626",
+              "file": "campana.spec.ts",
+              "line": 268,
+              "column": 7
+            },
+            {
+              "title": "04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 367,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:02.200Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 367,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-e154d6727f49fed338c3",
+              "file": "campana.spec.ts",
+              "line": 366,
+              "column": 7
+            },
+            {
+              "title": "05 Representante legal: bloqueo del menor y verificación institucional",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17260,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 05-representante · Estudiante menor con representante (modo institucional) ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Registro y onboarding del menor\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 2. Consentimiento exige representante\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 3. Declarar al representante\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 4. El cuestionario sigue bloqueado\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 5. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 6. Verificación requiere método\n"
+                        },
+                        {
+                          "text": "  [00:15 | vídeo 00:14] 7. Registrar la verificación institucional\n"
+                        },
+                        {
+                          "text": "  [00:16 | vídeo 00:16] 8. El menor accede al cuestionario\n"
+                        },
+                        {
+                          "text": "  ⇒ 05-representante: PASS 8 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Registro y onboarding del menor",
+                          "duration": 8497
+                        },
+                        {
+                          "title": "2. Consentimiento exige representante",
+                          "duration": 1286
+                        },
+                        {
+                          "title": "3. Declarar al representante",
+                          "duration": 1651
+                        },
+                        {
+                          "title": "4. El cuestionario sigue bloqueado",
+                          "duration": 443
+                        },
+                        {
+                          "title": "5. Alta y acceso del administrador",
+                          "duration": 2165
+                        },
+                        {
+                          "title": "6. Verificación requiere método",
+                          "duration": 445
+                        },
+                        {
+                          "title": "7. Registrar la verificación institucional",
+                          "duration": 834
+                        },
+                        {
+                          "title": "8. El menor accede al cuestionario",
+                          "duration": 445
+                        }
+                      ],
+                      "startTime": "2026-10-26T21:45:02.203Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 05-representante-menor",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNS1yZXByZXNlbnRhbnRlLW1lbm9yLndlYm0iLCJ0cmF6YSI6InRyYWNlcy8wNS1yZXByZXNlbnRhbnRlLW1lbm9yLnppcCJ9"
+                        },
+                        {
+                          "name": "evidencia 05-representante-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNS1yZXByZXNlbnRhbnRlLWFkbWluLndlYm0iLCJ0cmF6YSI6InRyYWNlcy8wNS1yZXByZXNlbnRhbnRlLWFkbWluLnppcCJ9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b7e3b3164de78b49e3f1",
+              "file": "campana.spec.ts",
+              "line": 465,
+              "column": 7
+            },
+            {
+              "title": "06 Seguridad: roles, IDOR, CSRF, XSS reflejado en perfil y ciclo de sesión",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 526,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:19.469Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 526,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b1e13802dde98f08b782",
+              "file": "campana.spec.ts",
+              "line": 525,
+              "column": 7
+            },
+            {
+              "title": "07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada principal",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                        "line": 612,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-26T21:45:19.475Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada principal",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-visual/e2e/visual/campana.spec.ts",
+                            "line": 612,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-8a4da5fd7ae3f04ea679",
+              "file": "campana.spec.ts",
+              "line": 611,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-26T21:44:59.166Z",
+    "duration": 20426.189000000002,
+    "expected": 1,
+    "skipped": 6,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

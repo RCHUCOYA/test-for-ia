@@ -1,0 +1,9 @@
+{
+  "metodo": "Fotogramas extraídos del vídeo con Chromium (<video>.currentTime) en el instante t_video_ms + duracion_ms − 0,2 s del paso y comparados con lo que el paso debía mostrar.",
+  "comprobaciones": [
+    {"fotograma": "04-admin-10.8s-error-subida.png", "paso": "04-admin #7 (inicio 00:09.279, duración 1.724 s)", "esperado_en_imagen": "Formulario con archivo seleccionado y recuadro «Could not reach any API endpoint…»", "coincide": true},
+    {"fotograma": "07-escritorio-27.5s-portada-axe.png", "paso": "07 #9 axe-core: portada (inicio 00:18.711, duración 9.348 s)", "esperado_en_imagen": "Portada en escritorio 1366×768", "coincide": true},
+    {"fotograma": "07-escritorio-1.0s-pantalla-espera.png", "paso": "antes del primer paso del actor escritorio", "esperado_en_imagen": "Pantalla de espera del actor (el vídeo empieza al crear el contexto)", "coincide": true}
+  ],
+  "duraciones": "12/12 actores con |vídeo − vida del contexto| ≤ 2 s (reportes/resultados.json, validacion)."
+}
