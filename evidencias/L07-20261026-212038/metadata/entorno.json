@@ -1,0 +1,12 @@
+{
+  "run_id": "L07-20261026-212038",
+  "inicio": "2026-10-27T02:20:38Z",
+  "frontend_commit": "1562f30",
+  "frontend_rama": "prep/l07-correcciones",
+  "backend_commit": "ccdad78",
+  "node": "v24.22.1",
+  "playwright": "1.63.0",
+  "headless": "0",
+  "slowmo_ms": "400",
+  "so": "Darwin 27.0.0"
+}

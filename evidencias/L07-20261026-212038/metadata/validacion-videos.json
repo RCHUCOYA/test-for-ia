@@ -1,0 +1,222 @@
+[
+  {
+    "video": "videos/01-publico-visitante.webm",
+    "bytes": 1353839,
+    "ok": true,
+    "duracion_s": 14.3,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante-emergente-1.webm",
+    "bytes": 90482,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante.webm",
+    "bytes": 4636139,
+    "ok": true,
+    "duracion_s": 45.9,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-estudiante.webm",
+    "bytes": 1012019,
+    "ok": true,
+    "duracion_s": 16.8,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador-emergente-1.webm",
+    "bytes": 3368,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador.webm",
+    "bytes": 1663977,
+    "ok": true,
+    "duracion_s": 15.3,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/04-admin-admin.webm",
+    "bytes": 1822852,
+    "ok": true,
+    "duracion_s": 15.7,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-admin.webm",
+    "bytes": 654555,
+    "ok": true,
+    "duracion_s": 17.2,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-menor.webm",
+    "bytes": 1655765,
+    "ok": true,
+    "duracion_s": 17.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-anonimo.webm",
+    "bytes": 948527,
+    "ok": true,
+    "duracion_s": 15.8,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-estudiante2.webm",
+    "bytes": 1828451,
+    "ok": true,
+    "duracion_s": 16,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-escritorio.webm",
+    "bytes": 1814429,
+    "ok": true,
+    "duracion_s": 24.3,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-movil.webm",
+    "bytes": 1164069,
+    "ok": true,
+    "duracion_s": 22.5,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-tableta.webm",
+    "bytes": 484447,
+    "ok": true,
+    "duracion_s": 23.8,
+    "ancho": 768,
+    "alto": 1024,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R1-bug001-visitante.webm",
+    "bytes": 1957403,
+    "ok": true,
+    "duracion_s": 17.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R2-bug002-admin.webm",
+    "bytes": 901170,
+    "ok": true,
+    "duracion_s": 8.4,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R3-bug003-visitante.webm",
+    "bytes": 4158794,
+    "ok": true,
+    "duracion_s": 34.2,
+    "ancho": 1366,
+    "alto": 1024,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R4-bug004-estudiante.webm",
+    "bytes": 2495012,
+    "ok": true,
+    "duracion_s": 34.8,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-escritorio-reducido.webm",
+    "bytes": 1387921,
+    "ok": true,
+    "duracion_s": 14.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-escritorio.webm",
+    "bytes": 1646631,
+    "ok": true,
+    "duracion_s": 17.1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-movil-reducido.webm",
+    "bytes": 710949,
+    "ok": true,
+    "duracion_s": 7.9,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-movil.webm",
+    "bytes": 945508,
+    "ok": true,
+    "duracion_s": 11.7,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  }
+]

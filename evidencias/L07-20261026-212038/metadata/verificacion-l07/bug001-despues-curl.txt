@@ -1,0 +1,30 @@
+Frontend 74bdb4a (prep/l07-correcciones) · 2026-10-26 21:03:04 -0500
+== Sin TRUST_PROXY_HEADERS
+$ curl -sI  http://127.0.0.1:3311/dashboard   # acceso por 127.0.0.1
+HTTP/1.1 307 Temporary Redirect
+location: /sign-in
+
+$ curl -sI -H Host: localhost:3311 http://127.0.0.1:3311/dashboard   # Host: localhost
+HTTP/1.1 307 Temporary Redirect
+location: http://localhost:3311/sign-in
+
+$ curl -sI -H X-Forwarded-Host: atacante.example http://127.0.0.1:3311/dashboard   # X-Forwarded-Host de un cliente arbitrario
+HTTP/1.1 307 Temporary Redirect
+location: /sign-in
+
+$ curl -sI -H RSC: 1 -H Next-Router-Prefetch: 1 http://127.0.0.1:3311/dashboard   # prefetch RSC
+HTTP/1.1 307 Temporary Redirect
+location: /sign-in
+
+$ curl -sI -H Cookie: amauta_session=[REDACTADO] http://127.0.0.1:3311/dashboard   # con cookie de sesión (no redirige al login)
+HTTP/1.1 200 OK
+
+== Con TRUST_PROXY_HEADERS=true (proxy de confianza)
+$ curl -sI -H X-Forwarded-Host: app.amautaia.example -H X-Forwarded-Proto: https http://127.0.0.1:3311/dashboard   # proxy con X-Forwarded-Host/Proto
+HTTP/1.1 307 Temporary Redirect
+location: https://app.amautaia.example/sign-in
+
+$ curl -sI -H X-Forwarded-Host: evil.example/ruta http://127.0.0.1:3311/dashboard   # X-Forwarded-Host malformado
+HTTP/1.1 307 Temporary Redirect
+location: /sign-in
+

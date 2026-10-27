@@ -1,0 +1,5 @@
+{"route":"/test-supabase","authenticated":false,"status":404}
+{"route":"/test-supabase","authenticated":true,"status":404}
+{"route":"/test-integration","authenticated":false,"status":404}
+{"route":"/test-integration","authenticated":true,"status":404}
+Producción local: inicio 200 y diagnósticos 404.

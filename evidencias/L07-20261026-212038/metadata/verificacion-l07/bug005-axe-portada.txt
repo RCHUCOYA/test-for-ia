@@ -1,0 +1,14 @@
+BUG-L06-005 · axe-core 4.11.4 (wcag2a/aa, 21a/aa, 22aa) sobre la portada de un build de producción
+(frontend prep/l07-correcciones con las correcciones en el árbol de trabajo, 26/10/2026 ~21:08).
+Método: recorrer toda la página con desplazamiento (400 px, 150 ms) para mostrar el contenido
+whileInView, esperar a que terminen las animaciones y ejecutar axe en el documento completo.
+
+Con la corrección (text-emerald-400 sobre #081f35, 8,69:1):
+  escritorio 1366x768  prefers-reduced-motion: no-preference → 0 violaciones
+  escritorio 1366x768  prefers-reduced-motion: reduce        → 0 violaciones
+  móvil 390x844        no-preference                         → 0 violaciones
+  móvil 390x844        reduce                                → 0 violaciones
+
+Prueba de mutación (color antiguo #047857 aplicado en el DOM al antetítulo):
+  las 4 combinaciones → color-contrast (serious) en .tracking-[0.2em]
+  (en L06 sin desplazamiento: detectado en 1 de 4 ejecuciones).

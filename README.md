@@ -1,8 +1,8 @@
-# test-for-ia — Campaña de QA visual L06 de AmautaIA
+# test-for-ia — Campañas de QA visual de AmautaIA (L06, L07)
 
 Evidencias de la campaña **Playwright Visual QA Recorder (L06)** del 26/10/2026 sobre AmautaIA, más el código de la herramienta que la generó. Es una campaña de **diagnóstico** con datos 100 % sintéticos: no corrige el producto, no valida científicamente el instrumento vocacional y no sustituye un piloto con estudiantes.
 
-## Resultado de la ejecución oficial (`L06-20261026-164147`)
+## L06 — diagnóstico (`L06-20261026-164147`)
 
 - Versiones probadas: frontend `af4e818`, backend `75a9e7a`; Playwright 1.63.0, Chromium visible, 1366×768, slowMo 400 ms.
 - 7 escenarios, 84 pasos: **PASS 77 · FAIL 5 · BLOCKED 0 · NOT_RUN 2**.
@@ -18,6 +18,14 @@ Evidencias de la campaña **Playwright Visual QA Recorder (L06)** del 26/10/2026
 
 NOT_RUN: calidad de respuestas del Orientador IA y del RAG real (sin proveedor de IA; no se consumieron créditos).
 
+## L07 — corrección de los defectos de L06 (`L07-20261026-212038`)
+
+- Versiones probadas: frontend `1562f30` (rama `prep/l07-correcciones`), backend `ccdad78`; Playwright 1.63.0, Chromium visible, slowMo 400 ms.
+- 12 escenarios (campaña repetida + regresiones R1–R5), 116 pasos: **PASS 114 · FAIL 0 · BLOCKED 0 · NOT_RUN 2**. Regresiones R1–R5: 32/32.
+- Vídeos 22; trazas 20; 0 secretos tras el saneado.
+- Los cinco defectos de L06 (BUG-L06-001…005) quedan corregidos; comparativo en `evidencias/L07-20261026-212038/reportes/comparativo/REPORTE_COMPARATIVO_L06_L07.{html,docx,md}`.
+- NOT_RUN: los mismos dos pasos que en L06 (sin proveedor de IA).
+
 ## Contenido
 
 | Ruta | Qué es |
@@ -28,7 +36,8 @@ NOT_RUN: calidad de respuestas del Orientador IA y del RAG real (sin proveedor d
 | `evidencias/L06-20261026-164147/{videos,traces,screenshots,logs,metadata,descargas}` | Evidencias brutas; las trazas se abren con `npx playwright show-trace <zip>` |
 | `evidencias/L06-20261026-163441/` | Primera ejecución, **descartada** por desfase de vídeo (ver su `LEEME.md`); solo metadatos e informes |
 | `evidencias/LEEME.md` | Método, estados y límites de la campaña |
-| `herramienta/e2e/` | Código del recorder (rama `prep/visual-qa-l06`, commit `4a7559c` del frontend). Depende de `e2e/playwright.config.ts` y `e2e/run-local.sh` del repositorio frontend; aquí se incluye como referencia |
+| `evidencias/L07-20261026-212038/` | Ejecución L07: misma estructura; informe `reportes/INFORME_QA_VISUAL_L07.html` y comparativo L06 → L07 en `reportes/comparativo/` |
+| `herramienta/e2e/` | Código del recorder en el commit `62dc8f3` del frontend (`prep/l07-correcciones`; L06 se grabó con `4a7559c`). Depende de `e2e/playwright.config.ts` y `e2e/run-local.sh` del repositorio frontend; aquí se incluye como referencia |
 
 ## Notas
 

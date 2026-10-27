@@ -1,0 +1,199 @@
+{
+  "base": "http://127.0.0.1:3312",
+  "tolerancia_px": 1,
+  "resultados": [
+    {
+      "ancho": 320,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 320,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 320,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 360,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 360,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 360,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 390,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 390,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 390,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 640,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 640,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 640,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 768,
+      "ruta": "/",
+      "desborde_px": 11,
+      "ok": false,
+      "culpables": [
+        "a «Administración» right=779"
+      ]
+    },
+    {
+      "ancho": 768,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 768,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 820,
+      "ruta": "/",
+      "desborde_px": 3,
+      "ok": false,
+      "culpables": [
+        "a «Administración» right=823"
+      ]
+    },
+    {
+      "ancho": 820,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 820,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1024,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1024,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1024,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1280,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1280,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1280,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1366,
+      "ruta": "/",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1366,
+      "ruta": "/sign-in",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    },
+    {
+      "ancho": 1366,
+      "ruta": "/sign-up",
+      "desborde_px": 0,
+      "ok": true,
+      "culpables": []
+    }
+  ]
+}

@@ -3,25 +3,30 @@
 # Pasada «principal» (escenarios 01–04, 06, 07) y pasada «representante» (05, GUARDIAN_CONSENT_REQUIRED).
 # Cada pasada recrea su BD de prueba con run-local.sh; nunca toca los servidores 8000/3000 del usuario.
 #
-# Uso: e2e/visual/run-visual.sh [--headless] [--slowmo MS] [--solo principal|representante]
+# Uso: e2e/visual/run-visual.sh [--headless] [--slowmo MS] [--solo principal|representante|regresiones]
+#        [--prefijo L07] [--con-regresiones]   (regresiones.spec.ts antes de la campaña)
 # Evidencias: <repo-docs>/playwright-visual/L06-YYYYMMDD-HHMMSS/{videos,traces,screenshots,logs,reportes,metadata}
 set -uo pipefail
 
 VISUAL_DIR="$(cd "$(dirname "$0")" && pwd)"
 E2E_DIR="$(cd "$VISUAL_DIR/.." && pwd)"
 SOLO=""
+PREFIJO="L06"
+REGRESIONES=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --headless) export VISUAL_HEADLESS=1 ;;
     --slowmo) shift; export VISUAL_SLOWMO="$1" ;;
     --solo) shift; SOLO="$1" ;;
+    --prefijo) shift; PREFIJO="$1" ;;
+    --con-regresiones) REGRESIONES=1 ;;
     *) echo "Opción desconocida: $1" >&2; exit 2 ;;
   esac
   shift
 done
 
 EVIDENCIAS="${VISUAL_EVIDENCE_ROOT:?Define VISUAL_EVIDENCE_ROOT (p. ej. Amauta/docs/evidencias/playwright-visual)}"
-RUN_ID="L06-$(date +%Y%m%d-%H%M%S)"
+RUN_ID="$PREFIJO-$(date +%Y%m%d-%H%M%S)"
 export VISUAL_RUN_DIR="$EVIDENCIAS/$RUN_ID"
 mkdir -p "$VISUAL_RUN_DIR"/{videos,traces,screenshots,logs,reportes,metadata,descargas}
 echo "Evidencias: $VISUAL_RUN_DIR"
@@ -42,6 +47,12 @@ echo "Evidencias: $VISUAL_RUN_DIR"
 } > "$VISUAL_RUN_DIR/metadata/entorno.json"
 
 estado=0
+if [ "$REGRESIONES" = 1 ] || [ "$SOLO" = "regresiones" ]; then
+  echo "── Pasada regresiones ──"
+  VISUAL_PASS=regresiones VISUAL_SPEC=regresiones.spec.ts E2E_DB_NAME=amauta_e2e_visual_reg_test \
+    "$E2E_DIR/run-local.sh" --config playwright.visual.config.ts 2>&1 | tee "$VISUAL_RUN_DIR/logs/consola-regresiones.log"
+  [ "${PIPESTATUS[0]}" -eq 0 ] || estado=1
+fi
 if [ -z "$SOLO" ] || [ "$SOLO" = "principal" ]; then
   echo "── Pasada principal ──"
   VISUAL_PASS=principal E2E_DB_NAME=amauta_e2e_visual_test \

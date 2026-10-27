@@ -1,0 +1,57 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 001, 001_initial_schema — Migración inicial completa de AmautaIA
+INFO  [alembic.runtime.migration] Running upgrade 001 -> 002, add guest role and counselor authorizations
+INFO  [alembic.runtime.migration] Running upgrade 002 -> 003, Add student profiles for onboarding
+INFO  [alembic.runtime.migration] Running upgrade 003 -> 004, Add password_hash column to users for simple auth
+INFO  [alembic.runtime.migration] Running upgrade 004 -> 005, Reconcile Supabase operational contract and authorization schema.
+INFO  [alembic.runtime.migration] Running upgrade 005 -> 006, Add missing enum values required by operational contract.
+INFO  [alembic.runtime.migration] Running upgrade 006 -> 007, Harden RLS policies and active_* views security behavior.
+INFO  [alembic.runtime.migration] Running upgrade 007 -> 008, Add dual assistant sessions and longitudinal vocational profile.
+INFO  [alembic.runtime.migration] Running upgrade 008 -> 009, Separate affinity importance, ideal score and tolerance.
+INFO  [alembic.runtime.migration] Running upgrade 009 -> 010, Record questionnaire version per evaluation.
+INFO  [alembic.runtime.migration] Running upgrade 010 -> 011, Store original KB file hash.
+INFO  [alembic.runtime.migration] Running upgrade 011 -> 012, Create operational tables and soft-delete columns missing on a fresh install.
+INFO  [alembic.runtime.migration] Running upgrade 012 -> 013, Add dimension score revision history.
+INFO  [alembic.runtime.migration] Running upgrade 013 -> 014, Persist fairness audit runs and human-in-the-loop cases.
+INFO  [alembic.runtime.migration] Running upgrade 014 -> 015, At most one pending or approved authorization per counselor-student pair.
+INFO  [alembic.runtime.migration] Running upgrade 015 -> 016, Guardian (legal representative) consent records for minor students.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 016 -> 015, Guardian (legal representative) consent records for minor students.
+INFO  [alembic.runtime.migration] Running downgrade 015 -> 014, At most one pending or approved authorization per counselor-student pair.
+INFO  [alembic.runtime.migration] Running downgrade 014 -> 013, Persist fairness audit runs and human-in-the-loop cases.
+INFO  [alembic.runtime.migration] Running downgrade 013 -> 012, Add dimension score revision history.
+INFO  [alembic.runtime.migration] Running downgrade 012 -> 011, Create operational tables and soft-delete columns missing on a fresh install.
+INFO  [alembic.runtime.migration] Running downgrade 011 -> 010, Store original KB file hash.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 010 -> 011, Store original KB file hash.
+INFO  [alembic.runtime.migration] Running upgrade 011 -> 012, Create operational tables and soft-delete columns missing on a fresh install.
+INFO  [alembic.runtime.migration] Running upgrade 012 -> 013, Add dimension score revision history.
+INFO  [alembic.runtime.migration] Running upgrade 013 -> 014, Persist fairness audit runs and human-in-the-loop cases.
+INFO  [alembic.runtime.migration] Running upgrade 014 -> 015, At most one pending or approved authorization per counselor-student pair.
+INFO  [alembic.runtime.migration] Running upgrade 015 -> 016, Guardian (legal representative) consent records for minor students.
+[seed] Iniciando seeds AmautaIA...
+[seed] ✓ 10 dimensiones insertadas/existentes.
+[seed] ✓ 12 categorías insertadas/existentes.
+[seed] ✓ 64 skills insertadas/existentes.
+[seed] ✓ 20 universidades/institutos insertados/existentes.
+[seed] ✓ Carreras: 36 insertadas, 0 ya existían.
+[seed] ✓ QuestionnaireVersion v1 + 40 preguntas insertadas/existentes.
+[seed] ✓ Todos los seeds completados.
+[seed] Iniciando seeds AmautaIA...
+[seed] ✓ 10 dimensiones insertadas/existentes.
+[seed] ✓ 12 categorías insertadas/existentes.
+[seed] ✓ 64 skills insertadas/existentes.
+[seed] ✓ 20 universidades/institutos insertados/existentes.
+[seed] ✓ Carreras: 0 insertadas, 36 ya existían.
+[seed] ✓ QuestionnaireVersion v1 + 40 preguntas insertadas/existentes.
+[seed] ✓ Todos los seeds completados.
+[ok] alembic upgrade head
+[ok] alembic downgrade 010
+[ok] alembic upgrade head (again)
+[ok] seeds
+[ok] seeds (idempotency)
+Reporte: /private/tmp/amauta-be-l07/reports/db_verification.json
+verify=0

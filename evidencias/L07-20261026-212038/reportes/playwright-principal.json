@@ -1,0 +1,995 @@
+{
+  "config": {
+    "argv": [
+      "/Users/rafael/.cache/amautaia-tools/node-v24.22.1-darwin-arm64/bin/node",
+      "/private/tmp/amauta-fe-l07/e2e/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.visual.config.ts"
+    ],
+    "configFile": "/private/tmp/amauta-fe-l07/e2e/playwright.visual.config.ts",
+    "rootDir": "/private/tmp/amauta-fe-l07/e2e/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L07-20261026-212038/metadata/playwright-principal",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/private/tmp/amauta-fe-l07/e2e/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "campana.spec.ts"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L07-20261026-212038/reportes/playwright-principal.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L07-20261026-212038/reportes/playwright-html-principal"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "campana.spec.ts",
+      "file": "campana.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Campaña visual L06",
+          "file": "campana.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "01 Público: portada, navegación, rutas protegidas y formularios de acceso",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14170,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 01-publico · Visitante sin sesión ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Abrir la portada\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 2. Recorrer la portada hasta «Cómo funciona»\n"
+                        },
+                        {
+                          "text": "  [00:06 | vídeo 00:06] 3. CTA «Explorar carreras» sin sesión\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 4. Ruta privada sin sesión\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 5. Rutas de prueba cerradas en producción\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 6. Aviso de términos sin enlace falso\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 7. Inicio de sesión con credenciales incorrectas\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 8. Registro con contraseñas distintas\n"
+                        },
+                        {
+                          "text": "  ⇒ 01-publico: PASS 8 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Abrir la portada",
+                          "duration": 3836
+                        },
+                        {
+                          "title": "2. Recorrer la portada hasta «Cómo funciona»",
+                          "duration": 2100
+                        },
+                        {
+                          "title": "3. CTA «Explorar carreras» sin sesión",
+                          "duration": 1301
+                        },
+                        {
+                          "title": "4. Ruta privada sin sesión",
+                          "duration": 447
+                        },
+                        {
+                          "title": "5. Rutas de prueba cerradas en producción",
+                          "duration": 425
+                        },
+                        {
+                          "title": "6. Aviso de términos sin enlace falso",
+                          "duration": 451
+                        },
+                        {
+                          "title": "7. Inicio de sesión con credenciales incorrectas",
+                          "duration": 1259
+                        },
+                        {
+                          "title": "8. Registro con contraseñas distintas",
+                          "duration": 2528
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:23:13.629Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 01-publico-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMS1wdWJsaWNvLXZpc2l0YW50ZS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDEtcHVibGljby12aXNpdGFudGUuemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-409f931b86354a97580b",
+              "file": "campana.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "02 Estudiante: registro, consentimiento, cuestionario, resultados y asistentes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 46160,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 02-estudiante · Estudiante de 5.º de secundaria (sintético) ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Registro por la interfaz\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Onboarding de tres pasos\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 3. Panel del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 4. Consentimiento informado\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 5. Autoguardado del cuestionario\n"
+                        },
+                        {
+                          "text": "  [00:22 | vídeo 00:22] 6. Completar y enviar el cuestionario\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:31] 7. Resultados vocacionales\n"
+                        },
+                        {
+                          "text": "  [00:34 | vídeo 00:34] 8. Descargar el reporte PDF\n"
+                        },
+                        {
+                          "text": "  [00:34 | vídeo 00:34] 9. Versión accesible (HTML) del reporte\n"
+                        },
+                        {
+                          "text": "  [00:36 | vídeo 00:36] 10. Detalle de una carrera y opinión\n"
+                        },
+                        {
+                          "text": "  [00:37 | vídeo 00:37] 11. Ruta de crecimiento\n"
+                        },
+                        {
+                          "text": "  [00:38 | vídeo 00:38] 12. Catálogo y búsqueda de carreras\n"
+                        },
+                        {
+                          "text": "  [00:40 | vídeo 00:40] 13. Orientador IA sin proveedor configurado\n"
+                        },
+                        {
+                          "text": "  [00:42] 14. Calidad de las respuestas del Orientador IA → NOT_RUN: Requiere proveedor de IA real (OPENAI_API_KEY vacío en E2E); la campaña no consume créditos de IA.\n"
+                        },
+                        {
+                          "text": "  [00:42] 15. Explorador de carreras con RAG real → NOT_RUN: Requiere embeddings y LLM reales; cubierto de forma determinista por tests/ai/test_rag_adversarial.py del backend.\n"
+                        },
+                        {
+                          "text": "  [00:42 | vídeo 00:42] 16. Preferencias de notificaciones\n"
+                        },
+                        {
+                          "text": "  [00:43 | vídeo 00:43] 17. Configuración de la cuenta\n"
+                        },
+                        {
+                          "text": "  [00:44 | vídeo 00:44] 18. Código de estudiante para orientadores\n"
+                        },
+                        {
+                          "text": "  ⇒ 02-estudiante: PASS 16 · FAIL 0 · BLOCKED 0 · NOT_RUN 2\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Registro por la interfaz",
+                          "duration": 2581
+                        },
+                        {
+                          "title": "2. Onboarding de tres pasos",
+                          "duration": 5925
+                        },
+                        {
+                          "title": "3. Panel del estudiante",
+                          "duration": 6
+                        },
+                        {
+                          "title": "4. Consentimiento informado",
+                          "duration": 1310
+                        },
+                        {
+                          "title": "5. Autoguardado del cuestionario",
+                          "duration": 12027
+                        },
+                        {
+                          "title": "6. Completar y enviar el cuestionario",
+                          "duration": 8960
+                        },
+                        {
+                          "title": "7. Resultados vocacionales",
+                          "duration": 2943
+                        },
+                        {
+                          "title": "8. Descargar el reporte PDF",
+                          "duration": 428
+                        },
+                        {
+                          "title": "9. Versión accesible (HTML) del reporte",
+                          "duration": 1378
+                        },
+                        {
+                          "title": "10. Detalle de una carrera y opinión",
+                          "duration": 1673
+                        },
+                        {
+                          "title": "11. Ruta de crecimiento",
+                          "duration": 834
+                        },
+                        {
+                          "title": "12. Catálogo y búsqueda de carreras",
+                          "duration": 1294
+                        },
+                        {
+                          "title": "13. Orientador IA sin proveedor configurado",
+                          "duration": 2603
+                        },
+                        {
+                          "title": "16. Preferencias de notificaciones",
+                          "duration": 693
+                        },
+                        {
+                          "title": "17. Configuración de la cuenta",
+                          "duration": 685
+                        },
+                        {
+                          "title": "18. Código de estudiante para orientadores",
+                          "duration": 444
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:23:28.103Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 02-estudiante-estudiante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMi1lc3R1ZGlhbnRlLWVzdHVkaWFudGUud2VibSIsInRyYXphIjoidHJhY2VzLzAyLWVzdHVkaWFudGUtZXN0dWRpYW50ZS56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-d0d0da9883f7184c19bd",
+              "file": "campana.spec.ts",
+              "line": 149,
+              "column": 7
+            },
+            {
+              "title": "03 Orientador: solicitud, aprobación, reporte, exportación y revocación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15371,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 03-orientador · Orientador con autorización del estudiante ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del orientador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Lista vacía de estudiantes\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 3. Código con formato inválido\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 4. Solicitar acceso con el código real\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 5. Solicitud duplicada\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 6. Reporte cerrado sin aprobación\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 7. El estudiante aprueba la solicitud\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 8. Ver el reporte del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 9. Descargar el PDF del orientador\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 10. Versión HTML para orientador\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 11. Exportar analítica en CSV\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 12. El estudiante retira el acceso\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 13. El orientador pierde el acceso\n"
+                        },
+                        {
+                          "text": "  ⇒ 03-orientador: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del orientador",
+                          "duration": 2187
+                        },
+                        {
+                          "title": "2. Lista vacía de estudiantes",
+                          "duration": 441
+                        },
+                        {
+                          "title": "3. Código con formato inválido",
+                          "duration": 829
+                        },
+                        {
+                          "title": "4. Solicitar acceso con el código real",
+                          "duration": 829
+                        },
+                        {
+                          "title": "5. Solicitud duplicada",
+                          "duration": 836
+                        },
+                        {
+                          "title": "6. Reporte cerrado sin aprobación",
+                          "duration": 9
+                        },
+                        {
+                          "title": "7. El estudiante aprueba la solicitud",
+                          "duration": 2638
+                        },
+                        {
+                          "title": "8. Ver el reporte del estudiante",
+                          "duration": 891
+                        },
+                        {
+                          "title": "9. Descargar el PDF del orientador",
+                          "duration": 419
+                        },
+                        {
+                          "title": "10. Versión HTML para orientador",
+                          "duration": 1423
+                        },
+                        {
+                          "title": "11. Exportar analítica en CSV",
+                          "duration": 1698
+                        },
+                        {
+                          "title": "12. El estudiante retira el acceso",
+                          "duration": 890
+                        },
+                        {
+                          "title": "13. El orientador pierde el acceso",
+                          "duration": 449
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:24:14.267Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 03-orientador-orientador",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMy1vcmllbnRhZG9yLW9yaWVudGFkb3Iud2VibSIsInRyYXphIjoidHJhY2VzLzAzLW9yaWVudGFkb3Itb3JpZW50YWRvci56aXAifQ=="
+                        },
+                        {
+                          "name": "evidencia 03-orientador-estudiante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wMy1vcmllbnRhZG9yLWVzdHVkaWFudGUud2VibSIsInRyYXphIjoidHJhY2VzLzAzLW9yaWVudGFkb3ItZXN0dWRpYW50ZS56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-72c509fdefe8026ca626",
+              "file": "campana.spec.ts",
+              "line": 268,
+              "column": 7
+            },
+            {
+              "title": "04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15449,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 04-admin · Administrador institucional ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Panel de administración\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 3. Registro de actividad\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 4. Auditoría exploratoria (Fairness)\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 5. Resolver el caso HIL del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 6. Catálogo de carreras: diálogo «Nueva carrera»\n"
+                        },
+                        {
+                          "text": "  [00:09 | vídeo 00:09] 7. Base de conocimiento: subir material sintético\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 8. Sección Métricas\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 9. Sección Opiniones\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 10. Sección Preguntas frecuentes\n"
+                        },
+                        {
+                          "text": "  [00:12 | vídeo 00:12] 11. Sección Configuración\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 12. Sección Plantillas de correo\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 13. Sección Representantes\n"
+                        },
+                        {
+                          "text": "  ⇒ 04-admin: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del administrador",
+                          "duration": 2189
+                        },
+                        {
+                          "title": "2. Panel de administración",
+                          "duration": 661
+                        },
+                        {
+                          "title": "3. Registro de actividad",
+                          "duration": 423
+                        },
+                        {
+                          "title": "4. Auditoría exploratoria (Fairness)",
+                          "duration": 1296
+                        },
+                        {
+                          "title": "5. Resolver el caso HIL del estudiante",
+                          "duration": 2174
+                        },
+                        {
+                          "title": "6. Catálogo de carreras: diálogo «Nueva carrera»",
+                          "duration": 2152
+                        },
+                        {
+                          "title": "7. Base de conocimiento: subir material sintético",
+                          "duration": 1717
+                        },
+                        {
+                          "title": "8. Sección Métricas",
+                          "duration": 589
+                        },
+                        {
+                          "title": "9. Sección Opiniones",
+                          "duration": 577
+                        },
+                        {
+                          "title": "10. Sección Preguntas frecuentes",
+                          "duration": 584
+                        },
+                        {
+                          "title": "11. Sección Configuración",
+                          "duration": 581
+                        },
+                        {
+                          "title": "12. Sección Plantillas de correo",
+                          "duration": 585
+                        },
+                        {
+                          "title": "13. Sección Representantes",
+                          "duration": 577
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:24:29.643Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 04-admin-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNC1hZG1pbi1hZG1pbi53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDQtYWRtaW4tYWRtaW4uemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-e154d6727f49fed338c3",
+              "file": "campana.spec.ts",
+              "line": 366,
+              "column": 7
+            },
+            {
+              "title": "05 Representante legal: bloqueo del menor y verificación institucional",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Solo en la pasada «representante» (GUARDIAN_CONSENT_REQUIRED=true)",
+                      "location": {
+                        "file": "/private/tmp/amauta-fe-l07/e2e/visual/campana.spec.ts",
+                        "line": 466,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-27T02:24:45.095Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Solo en la pasada «representante» (GUARDIAN_CONSENT_REQUIRED=true)",
+                          "location": {
+                            "file": "/private/tmp/amauta-fe-l07/e2e/visual/campana.spec.ts",
+                            "line": 466,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b7e3b3164de78b49e3f1",
+              "file": "campana.spec.ts",
+              "line": 465,
+              "column": 7
+            },
+            {
+              "title": "06 Seguridad: roles, IDOR, CSRF, XSS reflejado en perfil y ciclo de sesión",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15136,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 06-seguridad · Controles de acceso y sesión ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. API sin sesión\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 2. Cookie de sesión inválida\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 3. Registro con nombre que contiene HTML\n"
+                        },
+                        {
+                          "text": "  [00:10 | vídeo 00:10] 4. Estudiante intenta entrar a áreas restringidas\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 5. Estudiante llama a la API de administración\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 6. IDOR sobre resultados de otro estudiante\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 7. Petición con efectos sin token CSRF\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 8. El token no es accesible desde JavaScript\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 9. Cierre de sesión desde el menú de cuenta\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 10. Reutilizar la cookie tras cerrar sesión\n"
+                        },
+                        {
+                          "text": "  ⇒ 06-seguridad: PASS 10 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. API sin sesión",
+                          "duration": 489
+                        },
+                        {
+                          "title": "2. Cookie de sesión inválida",
+                          "duration": 435
+                        },
+                        {
+                          "title": "3. Registro con nombre que contiene HTML",
+                          "duration": 9218
+                        },
+                        {
+                          "title": "4. Estudiante intenta entrar a áreas restringidas",
+                          "duration": 884
+                        },
+                        {
+                          "title": "5. Estudiante llama a la API de administración",
+                          "duration": 7
+                        },
+                        {
+                          "title": "6. IDOR sobre resultados de otro estudiante",
+                          "duration": 8
+                        },
+                        {
+                          "title": "7. Petición con efectos sin token CSRF",
+                          "duration": 3
+                        },
+                        {
+                          "title": "8. El token no es accesible desde JavaScript",
+                          "duration": 3
+                        },
+                        {
+                          "title": "9. Cierre de sesión desde el menú de cuenta",
+                          "duration": 1305
+                        },
+                        {
+                          "title": "10. Reutilizar la cookie tras cerrar sesión",
+                          "duration": 432
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:24:45.099Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 06-seguridad-anonimo",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNi1zZWd1cmlkYWQtYW5vbmltby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDYtc2VndXJpZGFkLWFub25pbW8uemlwIn0="
+                        },
+                        {
+                          "name": "evidencia 06-seguridad-estudiante2",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNi1zZWd1cmlkYWQtZXN0dWRpYW50ZTIud2VibSIsInRyYXphIjoidHJhY2VzLzA2LXNlZ3VyaWRhZC1lc3R1ZGlhbnRlMi56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-b1e13802dde98f08b782",
+              "file": "campana.spec.ts",
+              "line": 525,
+              "column": 7
+            },
+            {
+              "title": "07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23319,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ 07-responsive-a11y · Dispositivos y accesibilidad automática ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Portada en móvil\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 2. Menú de navegación móvil\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 3. Inicio de sesión en móvil\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 4. Menú lateral móvil del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:06 | vídeo 00:06] 5. Resultados en móvil\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 6. Portada en tableta\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 7. Inicio de sesión en tableta\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 8. Navegación con teclado en /sign-in\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:10] 9. axe-core: portada\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 10. axe-core: inicio de sesión\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 11. axe-core: registro\n"
+                        },
+                        {
+                          "text": "  [00:16 | vídeo 00:16] 12. axe-core (móvil): panel del estudiante\n"
+                        },
+                        {
+                          "text": "  [00:17 | vídeo 00:17] 13. axe-core (móvil): catálogo de carreras\n"
+                        },
+                        {
+                          "text": "  [00:20 | vídeo 00:20] 14. axe-core (móvil): orientadores\n"
+                        },
+                        {
+                          "text": "  ⇒ 07-responsive-a11y: PASS 14 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Portada en móvil",
+                          "duration": 632
+                        },
+                        {
+                          "title": "2. Menú de navegación móvil",
+                          "duration": 1554
+                        },
+                        {
+                          "title": "3. Inicio de sesión en móvil",
+                          "duration": 2378
+                        },
+                        {
+                          "title": "4. Menú lateral móvil del estudiante",
+                          "duration": 1594
+                        },
+                        {
+                          "title": "5. Resultados en móvil",
+                          "duration": 852
+                        },
+                        {
+                          "title": "6. Portada en tableta",
+                          "duration": 604
+                        },
+                        {
+                          "title": "7. Inicio de sesión en tableta",
+                          "duration": 544
+                        },
+                        {
+                          "title": "8. Navegación con teclado en /sign-in",
+                          "duration": 2146
+                        },
+                        {
+                          "title": "9. axe-core: portada",
+                          "duration": 2098
+                        },
+                        {
+                          "title": "10. axe-core: inicio de sesión",
+                          "duration": 1347
+                        },
+                        {
+                          "title": "11. axe-core: registro",
+                          "duration": 1544
+                        },
+                        {
+                          "title": "12. axe-core (móvil): panel del estudiante",
+                          "duration": 1506
+                        },
+                        {
+                          "title": "13. axe-core (móvil): catálogo de carreras",
+                          "duration": 2084
+                        },
+                        {
+                          "title": "14. axe-core (móvil): orientadores",
+                          "duration": 1485
+                        }
+                      ],
+                      "startTime": "2026-10-27T02:25:00.238Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia 07-responsive-a11y-movil",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktbW92aWwud2VibSIsInRyYXphIjoidHJhY2VzLzA3LXJlc3BvbnNpdmUtYTExeS1tb3ZpbC56aXAifQ=="
+                        },
+                        {
+                          "name": "evidencia 07-responsive-a11y-tableta",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktdGFibGV0YS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDctcmVzcG9uc2l2ZS1hMTF5LXRhYmxldGEuemlwIn0="
+                        },
+                        {
+                          "name": "evidencia 07-responsive-a11y-escritorio",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy8wNy1yZXNwb25zaXZlLWExMXktZXNjcml0b3Jpby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvMDctcmVzcG9uc2l2ZS1hMTF5LWVzY3JpdG9yaW8uemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c75d4b4a4bfcd3e7c74-8a4da5fd7ae3f04ea679",
+              "file": "campana.spec.ts",
+              "line": 611,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T02:23:10.845Z",
+    "duration": 132937.582,
+    "expected": 6,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

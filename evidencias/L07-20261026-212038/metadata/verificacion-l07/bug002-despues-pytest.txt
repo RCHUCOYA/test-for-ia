@@ -1,0 +1,10 @@
+[32m20:54:42[0m | [33m[1mWARNING [0m | [36mapp.services.ai.rag_service[0m:[36mextract_pdf_text[0m:[36m133[0m - [33m[1mpdf_extraction_failed type=PdfStreamError[0m
+[32m20:54:42[0m | [33m[1mWARNING [0m | [36mapp.services.ai.rag_service[0m:[36m_log_background_failure[0m:[36m144[0m - [33m[1mkb_processing_failed doc_id=4edaef8f-07e4-4cbe-90e5-813c56267a19 type=DocumentProcessingException[0m
+PASSED tests/integration/test_admin_materiales.py::test_admin_uploads_material_that_is_stored_processed_and_listed
+PASSED tests/integration/test_admin_materiales.py::test_duplicate_content_is_rejected_without_a_second_document
+PASSED tests/integration/test_admin_materiales.py::test_corrupt_pdf_is_accepted_and_ends_in_error_state
+PASSED tests/integration/test_admin_materiales.py::test_invalid_files_are_rejected_with_spanish_messages[files0-422-El archivo est\xe1 vac\xedo.]
+PASSED tests/integration/test_admin_materiales.py::test_invalid_files_are_rejected_with_spanish_messages[files1-422-Tipo de archivo no soportado]
+PASSED tests/integration/test_admin_materiales.py::test_oversized_file_is_rejected
+PASSED tests/integration/test_admin_materiales.py::test_upload_requires_admin
+7 passed, 1 warning in 2.07s

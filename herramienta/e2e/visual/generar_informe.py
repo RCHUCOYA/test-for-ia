@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Informe de la campaña AMAUTAIA VISUAL QA RECORDER (L06).
+"""Informe de una campaña AMAUTAIA VISUAL QA RECORDER (L06, L07…; etapa = prefijo del run_id).
 
 Uso: <python con python-docx> e2e/visual/generar_informe.py <RUN_DIR> [--node RUTA_NODE]
 
 1. Sanea secretos sintéticos (contraseña, cookie de sesión, CSRF, JWT) en trazas, logs y reportes y
    verifica que no quede ninguna aparición.
 2. Valida trazas (ZIP íntegro con trace.trace/trace.network) y vídeos (reproducción en Chromium).
-3. Genera reportes/resultados.json, reportes/INFORME_QA_VISUAL_L06.{md,html,docx}.
+3. Genera reportes/resultados.json, reportes/INFORME_QA_VISUAL_<etapa>.{md,html,docx}.
 
 La clasificación de fallos y observaciones es manual: metadata/clasificacion.json (ver CLASIFICACION).
 Este script no corrige el producto ni altera los resultados PASS/FAIL/BLOCKED/NOT_RUN.
@@ -301,6 +301,7 @@ def consolidar(run: Path, saneado: dict, trazas: list[dict], videos: list[dict])
     duracion = (datetime.fromisoformat(fin.replace("Z", "+00:00")) - datetime.fromisoformat(inicio.replace("Z", "+00:00"))).total_seconds() if inicio else 0
     return {
         "run_id": run.name,
+        "etapa": run.name.split("-")[0],
         "generado": datetime.now().astimezone().isoformat(timespec="seconds"),
         "entorno": entorno,
         "periodo": {"inicio": inicio, "fin": fin, "duracion_s": round(duracion)},
@@ -321,7 +322,7 @@ def consolidar(run: Path, saneado: dict, trazas: list[dict], videos: list[dict])
 # ─── 4. Informes ───────────────────────────────────────────────────────────────────────────
 def informe_md(d: dict) -> str:
     t = d["totales"]
-    out = [f"# Informe QA visual L06 — {d['run_id']}", "",
+    out = [f"# Informe QA visual {d['etapa']} — {d['run_id']}", "",
            "> Campaña de **diagnóstico** con navegador visible y datos sintéticos. No corrige el producto ni valida "
            "científicamente el instrumento vocacional. El piloto con estudiantes sigue bloqueado.", "",
            "## Resumen", "",
@@ -349,7 +350,7 @@ def informe_md(d: dict) -> str:
         out.append("")
     out += ["## Fichas de error", ""]
     if not d["bugs"]:
-        out.append("No se registraron fichas BUG-L06.")
+        out.append(f"No se registraron fichas BUG-{d['etapa']}.")
     for b in d["bugs"]:
         out += [f"### {b['id']} — {b['titulo']}", "",
                 f"- **Estado:** {b.get('estado', 'PENDIENTE DE REVISIÓN')} · **Severidad:** {b['severidad']} · **Tipo:** {b['tipo']}",
@@ -413,14 +414,14 @@ def informe_html(d: dict) -> str:
             ("Reproducir", b["reproducir"]), ("Esperado", b["esperado"]), ("Observado", b["observado"]),
             ("Causa probable", b.get("causa", "—")), ("Recomendación", b.get("recomendacion", "—")),
             ("Evidencias", ", ".join(b.get("evidencias", [])))])
-        + "</dl></article>" for b in d["bugs"]) or "<p>No se registraron fichas BUG-L06.</p>"
+        + "</dl></article>" for b in d["bugs"]) or f"<p>No se registraron fichas BUG-{e_(d['etapa'])}.</p>"
     cobertura = "".join(
         f'<tr class="{e_(c["estado"])}"><td>{e_(c["funcionalidad"])}</td><td><code>{e_(c["ruta"])}</code></td>'
         f'<td>{c["pasos"]}</td><td>{e_(c["estado"])}</td></tr>' for c in d["cobertura"])
     v = d["validacion"]
     return f"""<!doctype html>
 <html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Informe QA visual L06 — {e_(d['run_id'])}</title>
+<title>Informe QA visual {e_(d['etapa'])} — {e_(d['run_id'])}</title>
 <style>
 body{{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0 auto;max-width:1400px;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5}}
 h1{{font-size:1.8rem}} table{{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.9rem}}
@@ -435,7 +436,7 @@ button{{font:inherit;padding:.15rem .5rem;cursor:pointer}} button:focus-visible,
 .oculto{{display:none}} pre{{white-space:pre-wrap;font-size:.8rem}} dt{{font-weight:700}} dd{{margin:0 0 .4rem 1rem}}
 .aviso{{border-left:4px solid #b45309;background:#fff7ed;padding:.5rem 1rem}}
 </style></head><body>
-<header><h1>Informe QA visual L06 — {e_(d['run_id'])}</h1>
+<header><h1>Informe QA visual {e_(d['etapa'])} — {e_(d['run_id'])}</h1>
 <p class="aviso">Campaña de diagnóstico con datos sintéticos. No corrige el producto ni constituye validación científica del instrumento; el piloto con estudiantes sigue bloqueado.</p></header>
 <main>
 <h2>Resumen</h2>
@@ -499,7 +500,7 @@ def informe_docx(d: dict, run: Path, destino: Path) -> dict:
     t = d["totales"]
     portada = doc.add_paragraph()
     portada.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r = portada.add_run("\n\nAmautaIA\nInforme de QA visual funcional — L06\n")
+    r = portada.add_run(f"\n\nAmautaIA\nInforme de QA visual funcional — {d['etapa']}\n")
     r.bold = True
     r.font.size = Pt(22)
     sub = doc.add_paragraph()
@@ -549,7 +550,7 @@ def informe_docx(d: dict, run: Path, destino: Path) -> dict:
 
     doc.add_heading("6. Fichas de error", 1)
     if not d["bugs"]:
-        doc.add_paragraph("No se registraron fichas BUG-L06.")
+        doc.add_paragraph(f"No se registraron fichas BUG-{d['etapa']}.")
     for b in d["bugs"]:
         doc.add_heading(f"{b['id']} — {b['titulo']}", 2)
         tabla(["Campo", "Valor"], [
@@ -625,9 +626,10 @@ def main() -> int:
     videos = validar_videos(run, args.node)
     datos = consolidar(run, saneado, trazas, videos)
     rep = run / "reportes"
-    (rep / "INFORME_QA_VISUAL_L06.md").write_text(informe_md(datos), encoding="utf-8")
-    (rep / "INFORME_QA_VISUAL_L06.html").write_text(informe_html(datos), encoding="utf-8")
-    datos["validacion"]["docx"] = informe_docx(datos, run, rep / "INFORME_QA_VISUAL_L06.docx")
+    nombre = f"INFORME_QA_VISUAL_{datos['etapa']}"
+    (rep / f"{nombre}.md").write_text(informe_md(datos), encoding="utf-8")
+    (rep / f"{nombre}.html").write_text(informe_html(datos), encoding="utf-8")
+    datos["validacion"]["docx"] = informe_docx(datos, run, rep / f"{nombre}.docx")
     (rep / "resultados.json").write_text(json.dumps(datos, indent=2, ensure_ascii=False), encoding="utf-8")
     json.loads((rep / "resultados.json").read_text(encoding="utf-8"))
     t = datos["totales"]

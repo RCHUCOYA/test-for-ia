@@ -242,7 +242,7 @@ test.describe("Campaña visual L06", () => {
         const texto = await page.locator("body").innerText();
         expect(texto).not.toMatch(/Traceback|Exception|stack trace/i);
         return (await error.isVisible())
-          ? "Sin proveedor de IA: se muestra «No se pudo completar el mensaje.» (error controlado, sin coste)."
+          ? `Sin proveedor de IA: se muestra «${(await error.first().innerText()).trim()}» (error controlado, sin coste).`
           : "Se obtuvo una respuesta del asistente (verificar en el vídeo).";
       });
       e.noEjecutado("Calidad de las respuestas del Orientador IA", { actor: "estudiante", accion: "conversación real con LLM", esperado: "Respuestas pertinentes y seguras" },

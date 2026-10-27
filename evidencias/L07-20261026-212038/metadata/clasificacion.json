@@ -1,0 +1,28 @@
+{
+  "bugs": [],
+  "observaciones": [
+    {"id": "OBS-L07-01", "texto": "Cada actor registra un «404 (Not Found)» al abrir el sitio: no hay favicon (ni app/icon ni public/favicon.ico). Ya ocurría en L06 (7 veces); no es una regresión. Prioridad baja."},
+    {"id": "OBS-L07-02", "texto": "Las peticiones ERR_ABORTED a /carreras/{id} son precargas de enlaces canceladas por la navegación (también en L06); no afectan al usuario."},
+    {"id": "OBS-L07-03", "texto": "Desaparecieron los errores de consola de L06 vinculados a los defectos: 26 violaciones CSP, 22 fallos de RSC y 2 bloqueos CORS (chat y subida) → 0. El chat sin proveedor responde ahora 503 controlado."}
+  ],
+  "limitaciones": [
+    "Correcciones en ramas locales prep/l07-correcciones (backend ccdad78, frontend 1562f30) sin merge, push ni despliegue.",
+    "Datos sintéticos y servidores aislados; no es un piloto ni validación científica.",
+    "Sin proveedor de IA real (NOT_RUN en la calidad del Orientador IA y del RAG; ingesta en E2E termina en ERROR por falta de embeddings).",
+    "axe-core no sustituye la revisión manual con lector de pantalla.",
+    "BUG-L06-001 no verificado detrás de un proxy ni en despliegue real."
+  ],
+  "conclusiones": [
+    "Los cinco defectos de L06 quedaron corregidos en las ramas locales: el paso equivalente de la campaña y su regresión específica pasaron.",
+    "La campaña repetida en las mismas condiciones pasó de 77 a 82 PASS y de 5 a 0 FAIL; los 2 NOT_RUN (IA real) se mantienen.",
+    "No aparecieron incidencias nuevas ni regresiones en los pasos que ya pasaban.",
+    "El resultado es técnico: no valida el instrumento vocacional y el piloto sigue bloqueado."
+  ],
+  "acciones_l07": [
+    "Revisar e integrar prep/l07-correcciones (backend y frontend) con autorización; ejecutar la CI.",
+    "Verificar BUG-L06-001 detrás del proxy del despliegue y decidir TRUST_PROXY_HEADERS.",
+    "Añadir favicon (OBS-L07-01).",
+    "Ampliar el barrido de endpoints con una sesión de administrador y cuerpos válidos.",
+    "Probar la ingesta y el chat con un proveedor de IA autorizado (sin datos reales)."
+  ]
+}

@@ -1,0 +1,17 @@
+    | TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+E       TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+    | TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+E       TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+    | TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+E       TypeError: KnowledgeBaseService.create_document() missing 1 required positional argument: 'file_bytes'
+PASSED tests/integration/test_admin_materiales.py::test_invalid_files_are_rejected_with_spanish_messages[files0-422-El archivo est\xe1 vac\xedo.]
+PASSED tests/integration/test_admin_materiales.py::test_invalid_files_are_rejected_with_spanish_messages[files1-422-Tipo de archivo no soportado]
+PASSED tests/integration/test_admin_materiales.py::test_oversized_file_is_rejected
+PASSED tests/integration/test_admin_materiales.py::test_upload_requires_admin
+FAILED tests/integration/test_admin_materiales.py::test_admin_uploads_material_that_is_stored_processed_and_listed
+FAILED tests/integration/test_admin_materiales.py::test_duplicate_content_is_rejected_without_a_second_document
+FAILED tests/integration/test_admin_materiales.py::test_corrupt_pdf_is_accepted_and_ends_in_error_state
+3 failed, 4 passed, 1 warning in 1.91s

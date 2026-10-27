@@ -1,0 +1,172 @@
+{
+  "commits": {
+    "backend": {
+      "rama": "prep/l07-correcciones (desde main 75a9e7a)",
+      "commits": [
+        "c408837 BUG-L06-002",
+        "ccdad78 OBS-L06-01"
+      ]
+    },
+    "frontend": {
+      "rama": "prep/l07-correcciones (desde prep/visual-qa-l06 4a7559c, sobre main af4e818)",
+      "commits": [
+        "74bdb4a BUG-L06-002",
+        "922dc2d BUG-L06-001",
+        "efc31d3 BUG-L06-004",
+        "e037f4b BUG-L06-005",
+        "e840c59 BUG-L06-003",
+        "00b3f61 OBS-L06-01/02/03",
+        "1562f30 herramientas L07"
+      ]
+    }
+  },
+  "bugs": [
+    {
+      "id": "BUG-L06-002",
+      "regresion": "R2-bug002",
+      "causa_confirmada": true,
+      "causa": "app/routers/admin.py llamaba a create_document() sin file_bytes (y sin comprobar duplicados), a diferencia de /kb/documentos: TypeError → 500. Además, Starlette atiende el manejador de Exception fuera de CORSMiddleware: el 500 salía sin cabeceras CORS ni de seguridad, el navegador lo bloqueaba y el cliente mostraba «Could not reach any API endpoint after 2 retries. Last error: Failed to fetch». El barrido de endpoints no lo detectaba porque solo prueba sin sesión y como estudiante.",
+      "archivos": [
+        "backend/app/routers/admin.py",
+        "backend/app/routers/knowledge_base.py",
+        "backend/app/services/knowledge_base_service.py",
+        "backend/app/core/unhandled_errors.py",
+        "backend/main.py",
+        "backend/app/services/ai/rag_service.py",
+        "frontend/lib/api.ts",
+        "frontend/app/(admin)/admin/knowledge-base/page.tsx"
+      ],
+      "correccion": "Ambos endpoints usan KnowledgeBaseService.create_from_upload (tipo, vacío, tamaño, duplicado, original). UnhandledErrorMiddleware por dentro de CORS: los 500 genéricos llevan CORS y cabeceras de seguridad sin detalles internos. Las tareas en segundo plano registran el fallo ya persistido en vez de relanzarlo. Frontend: error de conexión en español y exacto; mensajes de subida en regiones vivas (role=alert/status).",
+      "pruebas": [
+        "tests/integration/test_admin_materiales.py (8, PostgreSQL; antes de la corrección 3 de 7 fallaban con el TypeError)",
+        "tests/test_http_hardening.py: 500 con CORS y nosniff (2; antes fallaban)",
+        "frontend tests/api-retry.test.cjs: sin respuesta y 500 legible (2)",
+        "regresión grabada R2 (subida, lista, estado, duplicado 409, tipo 422)"
+      ],
+      "limite": "En E2E no hay proveedor de embeddings: el documento se guarda y queda en ERROR con «No hay servicio de embeddings disponible…». El procesamiento completo (chunks y embeddings) se verifica con vectores deterministas en la prueba de integración, no con un proveedor real.",
+      "evidencias": [
+        "metadata/verificacion-l07/bug002-antes-pytest.txt",
+        "metadata/verificacion-l07/bug002-despues-pytest.txt"
+      ]
+    },
+    {
+      "id": "BUG-L06-001",
+      "regresion": "R1-bug001",
+      "causa_confirmada": true,
+      "causa": "Next.js 15.5 (server/web/next-url.js) normaliza a «localhost» los hosts de bucle local (127.x, [::1]); el adaptador de middleware reconstruye el Location con NextURL y, al ver el mismo host normalizado, lo reescribe a http://localhost:3300/sign-in. Nuestro middleware construía bien el destino. Hallazgo adicional: redirectTo aceptaba X-Forwarded-Host de cualquier cliente (Location: http://atacante.example/sign-in).",
+      "archivos": [
+        "frontend/next.config.mjs",
+        "frontend/lib/redirect-origin.ts",
+        "frontend/middleware.ts",
+        "frontend/.env.example"
+      ],
+      "correccion": "skipMiddlewareUrlNormalize: true (opción documentada; la app es App Router y no usa /_next/data). Host de la cabecera Host validado; X-Forwarded-Host/Proto solo con TRUST_PROXY_HEADERS=true (proxy de confianza). Resultado: Location relativo /sign-in en el mismo origen.",
+      "pruebas": [
+        "frontend tests/redirect-origin.test.cjs (4)",
+        "e2e/visual/verificar-redireccion.sh: build de producción + curl, antes y después",
+        "regresión grabada R1 (host, CSP, cabeceras, destino conservado, open redirect)"
+      ],
+      "limite": "Comprobado en local (127.0.0.1 y localhost) y simulando un proxy con cabeceras; no hay un proxy ni un entorno de despliegue reales en los que verificarlo.",
+      "evidencias": [
+        "metadata/verificacion-l07/bug001-antes-curl.txt",
+        "metadata/verificacion-l07/bug001-despues-curl.txt"
+      ]
+    },
+    {
+      "id": "BUG-L06-003",
+      "regresion": "R3-bug003",
+      "causa_confirmada": true,
+      "causa": "Entre 768 y 1023 px el pie repartía cuatro columnas de enlaces en 3/5 del ancho (~77 px a 768): «Administración» con su icono sobresalía 11 px (3 px a 820, dato nuevo de L07). La barra pública mostraba el menú de escritorio desde 768 px y partía los enlaces en dos líneas.",
+      "archivos": [
+        "frontend/components/layout/footer.tsx",
+        "frontend/components/layout/navbar.tsx"
+      ],
+      "correccion": "Pie: 2 columnas en md y 3 desde lg (tras OBS-L06-03, sin la sección «Más»). Barra pública: menú de escritorio desde lg y menú compacto por debajo. Sin ocultar overflow.",
+      "pruebas": [
+        "e2e/visual/medir-desborde.cjs: 9 anchos × 3 vistas (antes 25/27, después 27/27)",
+        "regresión grabada R3 (9 anchos de la portada y acceso a 768 px)"
+      ],
+      "evidencias": [
+        "metadata/verificacion-l07/bug003-antes-desborde.json",
+        "metadata/verificacion-l07/bug003-despues-desborde.json",
+        "metadata/verificacion-l07/bug003-despues-768-cabecera.png",
+        "metadata/verificacion-l07/bug003-despues-768-pie.png"
+      ]
+    },
+    {
+      "id": "BUG-L06-004",
+      "regresion": "R4-bug004",
+      "causa_confirmada": true,
+      "causa": "app/(dashboard)/dashboard/page.tsx usaba text-slate-400 (#94a3b8, 2,56:1 sobre blanco) para las tareas completadas; la auditoría PR-07 solo cubría un panel sin tareas completadas.",
+      "archivos": [
+        "frontend/app/(dashboard)/dashboard/page.tsx"
+      ],
+      "correccion": "text-slate-600 (7,58:1) conservando tachado y marca (no cromáticos); estado «Hecho/Pendiente» para lectores de pantalla y círculo decorativo con aria-hidden.",
+      "pruebas": [
+        "regresión grabada R4: estudiante con cuestionario completado; color calculado y axe a 390 y 1366 px"
+      ],
+      "evidencias": []
+    },
+    {
+      "id": "BUG-L06-005",
+      "regresion": "R5-bug005",
+      "causa_confirmada": true,
+      "causa": "app/page.tsx: text-emerald-700 sobre #081f35 (3,04:1). El bloque usa whileInView (opacidad 0 hasta entrar en pantalla): sin desplazarse, axe lo omitía, por eso se detectó en 1 de 4 ejecuciones de L06 y no en PR-07.",
+      "archivos": [
+        "frontend/app/page.tsx"
+      ],
+      "correccion": "text-emerald-400 (8,69:1), el tono que ya usa la portada. Se conserva la animación.",
+      "pruebas": [
+        "axe con desplazamiento completo y prefers-reduced-motion, escritorio y móvil: 0 violaciones; prueba de mutación con el color antiguo: detectado en 4/4",
+        "regresión grabada R5 (4 combinaciones)"
+      ],
+      "evidencias": [
+        "metadata/verificacion-l07/bug005-axe-portada.txt"
+      ]
+    }
+  ],
+  "observaciones": [
+    "OBS-L06-01: get_provider convierte la falta de credenciales en 503 «El servicio de IA no está disponible temporalmente.» (antes ValueError → 500); el chat muestra ese motivo; la subida de material ya no depende del proveedor (backend ccdad78, frontend 00b3f61; tests/integration/test_chat_without_provider.py).",
+    "OBS-L06-02: el middleware añade ?next=<ruta> y el inicio de sesión vuelve solo a rutas internas (lib/safe-redirect; tests/safe-redirect.test.cjs; R1 pasos 5–6). El onboarding pendiente tiene prioridad.",
+    "OBS-L06-03: el pie público ya no enlaza a /admin ni /orientador; la protección por rol no cambia."
+  ],
+  "limites": [
+    "Correcciones en ramas locales prep/l07-correcciones (backend y frontend), sin merge, push ni despliegue.",
+    "Datos sintéticos, servidores aislados (8010/3300) y bases de prueba recreadas; no es un piloto ni una validación del instrumento o de las recomendaciones.",
+    "Sin proveedor de IA real: la calidad del Orientador IA y del Explorador RAG sigue NOT_RUN y la ingesta en E2E termina en ERROR por falta de embeddings.",
+    "axe-core cubre parte de WCAG; falta la revisión manual con lector de pantalla.",
+    "BUG-L06-001 no se ha verificado detrás de un proxy ni en un despliegue real.",
+    "Una ejecución oficial por campaña (retries 0): no mide intermitencias."
+  ],
+  "conclusiones": {
+    "solucionados": [
+      "BUG-L06-001 (redirección en el mismo origen; además, X-Forwarded-Host solo con proxy de confianza)",
+      "BUG-L06-002 (subida de material 201, duplicado 409, tipo 422; 500 con CORS y mensajes en español anunciados)",
+      "BUG-L06-003 (sin desborde en 9 anchos)",
+      "BUG-L06-004 (7,58:1)",
+      "BUG-L06-005 (8,69:1, con animación)"
+    ],
+    "pendientes": [
+      "Verificar BUG-L06-001 detrás de un proxy y en el despliegue real.",
+      "Ingesta con un proveedor de embeddings real (en E2E el documento queda en ERROR por falta de proveedor).",
+      "Calidad del Orientador IA y del Explorador RAG (NOT_RUN, requiere proveedor autorizado)."
+    ],
+    "regresiones": [
+      "Ninguna: ningún paso que pasaba en L06 falla en L07 y las suites E2E previas siguen verdes (roles 9/9, guardian 2/2, 36 vistas, 198/198)."
+    ],
+    "observaciones": [
+      "OBS-L06-01: get_provider convierte la falta de credenciales en 503 «El servicio de IA no está disponible temporalmente.» (antes ValueError → 500); el chat muestra ese motivo; la subida de material ya no depende del proveedor (backend ccdad78, frontend 00b3f61; tests/integration/test_chat_without_provider.py).",
+      "OBS-L06-02: el middleware añade ?next=<ruta> y el inicio de sesión vuelve solo a rutas internas (lib/safe-redirect; tests/safe-redirect.test.cjs; R1 pasos 5–6). El onboarding pendiente tiene prioridad.",
+      "OBS-L06-03: el pie público ya no enlaza a /admin ni /orientador; la protección por rol no cambia.",
+      "OBS-L07-01: falta favicon (404 al abrir el sitio; ya ocurría en L06)."
+    ]
+  },
+  "recomendaciones_l08": [
+    "Revisar e integrar prep/l07-correcciones (backend ccdad78, frontend 1562f30) con autorización y comprobar la CI de GitHub.",
+    "Definir el proxy del despliegue y probar TRUST_PROXY_HEADERS y la redirección con el host público.",
+    "Añadir una sesión de administrador con cuerpos válidos al barrido de endpoints (habría detectado BUG-L06-002).",
+    "Incluir en la auditoría axe los estados con datos (tareas completadas) y el recorrido completo de vistas con animaciones.",
+    "Añadir favicon y repetir la campaña visual tras integrar.",
+    "Mantener el piloto bloqueado hasta la revisión especializada y las autorizaciones."
+  ]
+}

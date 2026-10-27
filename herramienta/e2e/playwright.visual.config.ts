@@ -15,7 +15,8 @@ const pass = process.env.VISUAL_PASS ?? "principal";
 
 export default defineConfig({
   testDir: "./visual",
-  testMatch: "campana.spec.ts",
+  // VISUAL_SPEC=regresiones.spec.ts ejecuta las regresiones específicas (L07) en lugar de la campaña
+  testMatch: process.env.VISUAL_SPEC ?? "campana.spec.ts",
   fullyParallel: false,
   workers: 1,
   retries: 0,

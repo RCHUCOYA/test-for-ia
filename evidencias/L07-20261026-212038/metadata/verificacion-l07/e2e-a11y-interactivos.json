@@ -1,0 +1,1012 @@
+{
+  "fecha": "2026-10-27T02:18:07.927Z",
+  "etiquetas": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "total_comprobaciones": 198,
+  "fallidas": 0,
+  "hallazgos": [],
+  "no_evaluados": [
+    {
+      "componente": "diálogo de detalle de auditoría",
+      "criterio": "todos",
+      "detalle": "Sin registros de auditoría en la BD de prueba"
+    }
+  ],
+  "comprobaciones": [
+    {
+      "componente": "inicio (escritorio)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "inicio (móvil)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "menú público móvil",
+      "criterio": "el botón indica aria-expanded=true al abrir",
+      "ok": true
+    },
+    {
+      "componente": "menú público móvil",
+      "criterio": "el botón conserva el foco tras abrir",
+      "ok": true
+    },
+    {
+      "componente": "menú público móvil",
+      "criterio": "aria-controls apunta al menú desplegado",
+      "ok": true
+    },
+    {
+      "componente": "menú público móvil",
+      "criterio": "Escape cierra el menú",
+      "ok": true
+    },
+    {
+      "componente": "menú público móvil",
+      "criterio": "el foco sigue en el botón tras Escape",
+      "ok": true
+    },
+    {
+      "componente": "error de inicio de sesión",
+      "criterio": "el error se muestra",
+      "ok": true
+    },
+    {
+      "componente": "error de inicio de sesión",
+      "criterio": "el error se anuncia (role=alert/aria-live o aria-describedby)",
+      "ok": true
+    },
+    {
+      "componente": "error de registro",
+      "criterio": "el error se muestra",
+      "ok": true
+    },
+    {
+      "componente": "error de registro",
+      "criterio": "el error se anuncia (role=alert/aria-live o aria-describedby)",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "se abre con Enter y expone role=listbox",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "selector Género (onboarding)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "se abre con Enter y expone role=listbox",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "selector de grado (onboarding)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "se abre con Enter y expone role=menu",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (estudiante)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "se abre con Enter y expone role=dialog",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "notificaciones (estudiante)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "panel estudiante (escritorio)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "panel estudiante (móvil)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (estudiante)",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "estudiantes del orientador con datos (reposo)",
+      "criterio": "axe sin infracciones graves (página completa)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de reporte (orientador)",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "se abre con Enter y expone role=menu",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "menú de cuenta (orientador)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "estudiantes del orientador (escritorio)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "panel orientador (móvil)",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "menú lateral móvil (orientador)",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "admin carreras con datos cargados (reposo)",
+      "criterio": "axe sin infracciones graves (página completa)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva carrera",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Recursos de carrera",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Empleadores de carrera",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Salarios de carrera",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "se abre con Enter y expone role=listbox",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "filtro por categoría (carreras)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "admin carreras",
+      "criterio": "sin elementos enfocables ocultos o fuera de pantalla",
+      "ok": true
+    },
+    {
+      "componente": "admin base de conocimiento (reposo)",
+      "criterio": "axe sin infracciones graves (página completa)",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "se abre con Enter y expone role=listbox",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "filtro por estado (base de conocimiento)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "botón Mostrar filtros (feedback)",
+      "criterio": "indica aria-expanded=true al desplegar",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "se abre con Enter y expone role=listbox",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "el disparador indica aria-expanded=true",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "foco dentro del componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "las flechas mantienen el foco dentro",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "filtro de estado (feedback)",
+      "criterio": "el foco vuelve al disparador",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva FAQ",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "FAQ desplegable",
+      "criterio": "se despliega con teclado y anuncia aria-expanded",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar FAQ",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "FAQ desplegable",
+      "criterio": "se despliega con teclado y anuncia aria-expanded",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Eliminar FAQ",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Nueva plantilla",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Ver plantilla",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo Editar configuración",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de detalle de actividad",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "se expone como role=dialog al abrirse",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "nombre accesible del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "foco inicial dentro del diálogo",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "fondo oculto a tecnologías de apoyo (aria-modal o aria-hidden)",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "foco retenido con Tab y Shift+Tab",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "axe sin infracciones graves en el componente abierto",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "Escape cierra",
+      "ok": true
+    },
+    {
+      "componente": "diálogo de cierre de sesión (admin)",
+      "criterio": "el foco vuelve al disparador al cerrar",
+      "ok": true
+    }
+  ]
+}

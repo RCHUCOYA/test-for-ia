@@ -91,7 +91,10 @@ export class Escenario {
   /** Crea un contexto con vídeo y traza. Devuelve su página. */
   async actor(
     id: string, rol: string,
-    opciones: { viewport?: { width: number; height: number }; isMobile?: boolean; hasTouch?: boolean; dispositivo?: string } = {},
+    opciones: {
+      viewport?: { width: number; height: number }; isMobile?: boolean; hasTouch?: boolean; dispositivo?: string;
+      reducedMotion?: "reduce" | "no-preference";
+    } = {},
   ): Promise<Page> {
     const viewport = opciones.viewport ?? { width: 1366, height: 768 };
     const antesDeCrearContexto = Date.now();
@@ -100,6 +103,7 @@ export class Escenario {
       viewport,
       isMobile: opciones.isMobile,
       hasTouch: opciones.hasTouch,
+      reducedMotion: opciones.reducedMotion,
       acceptDownloads: true,
       locale: "es-PE",
       recordVideo: { dir: path.join(RUN_DIR, "videos", "_crudos"), size: viewport },
