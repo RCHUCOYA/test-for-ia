@@ -1,0 +1,537 @@
+NOTICE:  database "amauta_e2e_visual_test" does not exist, skipping
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 001, 001_initial_schema — Migración inicial completa de AmautaIA
+INFO  [alembic.runtime.migration] Running upgrade 001 -> 002, add guest role and counselor authorizations
+INFO  [alembic.runtime.migration] Running upgrade 002 -> 003, Add student profiles for onboarding
+INFO  [alembic.runtime.migration] Running upgrade 003 -> 004, Add password_hash column to users for simple auth
+INFO  [alembic.runtime.migration] Running upgrade 004 -> 005, Reconcile Supabase operational contract and authorization schema.
+INFO  [alembic.runtime.migration] Running upgrade 005 -> 006, Add missing enum values required by operational contract.
+INFO  [alembic.runtime.migration] Running upgrade 006 -> 007, Harden RLS policies and active_* views security behavior.
+INFO  [alembic.runtime.migration] Running upgrade 007 -> 008, Add dual assistant sessions and longitudinal vocational profile.
+INFO  [alembic.runtime.migration] Running upgrade 008 -> 009, Separate affinity importance, ideal score and tolerance.
+INFO  [alembic.runtime.migration] Running upgrade 009 -> 010, Record questionnaire version per evaluation.
+INFO  [alembic.runtime.migration] Running upgrade 010 -> 011, Store original KB file hash.
+INFO  [alembic.runtime.migration] Running upgrade 011 -> 012, Create operational tables and soft-delete columns missing on a fresh install.
+INFO  [alembic.runtime.migration] Running upgrade 012 -> 013, Add dimension score revision history.
+INFO  [alembic.runtime.migration] Running upgrade 013 -> 014, Persist fairness audit runs and human-in-the-loop cases.
+INFO  [alembic.runtime.migration] Running upgrade 014 -> 015, At most one pending or approved authorization per counselor-student pair.
+INFO  [alembic.runtime.migration] Running upgrade 015 -> 016, Guardian (legal representative) consent records for minor students.
+[seed] Iniciando seeds AmautaIA...
+[seed] ✓ 10 dimensiones insertadas/existentes.
+[seed] ✓ 12 categorías insertadas/existentes.
+[seed] ✓ 64 skills insertadas/existentes.
+[seed] ✓ 20 universidades/institutos insertados/existentes.
+[seed] ✓ Carreras: 36 insertadas, 0 ya existían.
+[seed] ✓ QuestionnaireVersion v1 + 40 preguntas insertadas/existentes.
+[seed] ✓ Todos los seeds completados.
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 9.0s
+   Linting and checking validity of types ...
+
+./app/(dashboard)/carreras/[id]/page.tsx
+101:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/(dashboard)/carreras/page.tsx
+162:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/page.tsx
+140:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+257:13  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/home/hero-section.tsx
+57:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/43) ...
+   Generating static pages (10/43) 
+   Generating static pages (21/43) 
+   Generating static pages (32/43) 
+ ✓ Generating static pages (43/43)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    6.63 kB         236 kB
+├ ○ /_not-found                            146 B         103 kB
+├ ○ /admin                               9.77 kB         135 kB
+├ ○ /admin/actividad                     7.83 kB         151 kB
+├ ○ /admin/auditoria                     15.1 kB         178 kB
+├ ○ /admin/carreras                      13.5 kB         188 kB
+├ ○ /admin/configuracion                 5.23 kB         179 kB
+├ ○ /admin/faqs                          6.38 kB         180 kB
+├ ○ /admin/feedback                      5.04 kB         179 kB
+├ ○ /admin/knowledge-base                13.4 kB         172 kB
+├ ○ /admin/metricas                      11.2 kB         137 kB
+├ ○ /admin/plantillas-email              6.78 kB         185 kB
+├ ○ /admin/representantes                1.94 kB         108 kB
+├ ○ /analytics                             146 B         103 kB
+├ ○ /apple-icon.png                          0 B            0 B
+├ ○ /billing                               146 B         103 kB
+├ ○ /carreras                            4.42 kB         122 kB
+├ ƒ /carreras/[id]                       7.26 kB         133 kB
+├ ○ /chat                                  169 B         106 kB
+├ ○ /consentimiento                      1.84 kB         108 kB
+├ ○ /dashboard                           7.93 kB         136 kB
+├ ○ /evaluacion                          6.84 kB         121 kB
+├ ○ /explorar-carreras                     162 B         506 kB
+├ ○ /home                                19.7 kB         185 kB
+├ ○ /home/billing                          146 B         103 kB
+├ ○ /home/settings                         146 B         103 kB
+├ ○ /icon.svg                                0 B            0 B
+├ ○ /mi-ruta                             3.88 kB         135 kB
+├ ○ /notificaciones/preferencias         9.83 kB         142 kB
+├ ○ /onboarding                          10.6 kB         178 kB
+├ ○ /orientador                          7.74 kB         174 kB
+├ ○ /orientador-ia                         162 B         506 kB
+├ ○ /orientador/estudiantes              10.6 kB         156 kB
+├ ƒ /orientador/estudiantes/[studentId]  10.4 kB         143 kB
+├ ○ /orientadores                        5.17 kB         120 kB
+├ ○ /panel                               7.07 kB         135 kB
+├ ○ /resultados                          6.43 kB         127 kB
+├ ○ /settings                            7.79 kB         178 kB
+├ ○ /sign-in                             6.45 kB         123 kB
+├ ○ /sign-up                             5.83 kB         122 kB
+├ ○ /test-integration                     2.5 kB         125 kB
+└ ○ /test-supabase                       62.1 kB         174 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/3940-aa38efdd90f78d6b.js      46.3 kB
+  ├ chunks/694bb3aa-e0edb4d3cb586314.js  54.2 kB
+  └ other shared chunks (total)          2.06 kB
+
+
+ƒ Middleware                             32.8 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[WebServer] INFO:     Started server process [19605]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] 23:27:25 | INFO     | main:lifespan:86 - ✅ Conexión a base de datos establecida correctamente
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+
+Running 7 tests using 1 worker
+
+
+══ 01-publico · Visitante sin sesión ══
+  [00:00 | vídeo 00:00] 1. Abrir la portada
+[WebServer] 23:27:27 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 23:27:28 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:04 | vídeo 00:04] 2. Recorrer la portada hasta «Cómo funciona»
+  [00:06 | vídeo 00:06] 3. CTA «Explorar carreras» sin sesión
+[WebServer] 23:27:33 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:07 | vídeo 00:07] 4. Ruta privada sin sesión
+  [00:08 | vídeo 00:08] 5. Rutas de prueba cerradas en producción
+  [00:08 | vídeo 00:08] 6. Aviso de términos sin enlace falso
+  [00:09 | vídeo 00:09] 7. Inicio de sesión con credenciales incorrectas
+[WebServer] 23:27:37 | WARNING  | app.services.simple_auth_service:login_user:149 - ❌ Intento de login fallido (cuenta inexistente)
+[WebServer] 23:27:37 | WARNING  | app.routers.auth:login:139 - ❌ Error en login: Email o contraseña incorrectos
+  [00:10 | vídeo 00:10] 8. Registro con contraseñas distintas
+  ⇒ 01-publico: PASS 8 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  1 visual/campana.spec.ts:61:7 › Campaña visual L06 › 01 Público: portada, navegación, rutas protegidas y formularios de acceso (14.1s)
+
+══ 02-estudiante · Estudiante de 5.º de secundaria (sintético) ══
+  [00:00 | vídeo 00:00] 1. Registro por la interfaz
+[WebServer] 23:27:43 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 79e369a2-45bb-4b1d-b199-2dbba5bb988c registrado
+[WebServer] 23:27:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:43 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:02 | vídeo 00:02] 2. Onboarding de tres pasos
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:08 | vídeo 00:08] 3. Panel del estudiante
+  [00:08 | vídeo 00:08] 4. Consentimiento informado
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:49 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:27:49 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 23:27:49 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 23:27:49 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 23:27:49 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | INFO     | app.services.auth_service:accept_consent:80 - ✅ Consentimiento aceptado por usuario 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:27:50 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:10 | vídeo 00:10] 5. Autoguardado del cuestionario
+[WebServer] 23:28:00 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:00 | INFO     | app.routers.evaluaciones:save_partial_answers:214 - ✅ Evaluación 34ed03fd-97f3-4581-a293-5e7489c2a67b cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 23:28:02 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 23:28:02 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:28:02 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 23:28:02 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:02 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:22 | vídeo 00:22] 6. Completar y enviar el cuestionario
+[WebServer] 23:28:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:11 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:31 | vídeo 00:31] 7. Resultados vocacionales
+[WebServer] 23:28:13 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:34 | vídeo 00:34] 8. Descargar el reporte PDF
+[WebServer] 23:28:15 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:34 | vídeo 00:34] 9. Versión accesible (HTML) del reporte
+[WebServer] 23:28:15 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:36 | vídeo 00:35] 10. Detalle de una carrera y opinión
+[WebServer] 23:28:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:18 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:37 | vídeo 00:37] 11. Ruta de crecimiento
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:38 | vídeo 00:38] 12. Catálogo y búsqueda de carreras
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:20 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:40 | vídeo 00:40] 13. Orientador IA sin proveedor configurado
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:21 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:22 | WARNING  | app.services.ai.providers.factory:get_provider:58 - llm_provider_unavailable provider=openai reason=OPENAI_API_KEY es requerido cuando LLM_PROVIDER=openai. Configura una API key válida en variables de entorno.
+  [00:42] 14. Calidad de las respuestas del Orientador IA → NOT_RUN: Requiere proveedor de IA real (OPENAI_API_KEY vacío en E2E); la campaña no consume créditos de IA.
+  [00:42] 15. Explorador de carreras con RAG real → NOT_RUN: Requiere embeddings y LLM reales; cubierto de forma determinista por tests/ai/test_rag_adversarial.py del backend.
+  [00:42 | vídeo 00:42] 16. Preferencias de notificaciones
+[WebServer] 23:28:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:23 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:43 | vídeo 00:43] 17. Configuración de la cuenta
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:24 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:44 | vídeo 00:44] 18. Código de estudiante para orientadores
+[WebServer] 23:28:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:25 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  ⇒ 02-estudiante: PASS 16 · FAIL 0 · BLOCKED 0 · NOT_RUN 2
+  ✓  2 visual/campana.spec.ts:149:7 › Campaña visual L06 › 02 Estudiante: registro, consentimiento, cuestionario, resultados y asistentes (46.1s)
+
+══ 03-orientador · Orientador con autorización del estudiante ══
+  [00:00 | vídeo 00:00] 1. Alta y acceso del orientador
+[WebServer] 23:28:27 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7 registrado
+[WebServer] 23:28:29 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:28:29 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+  [00:02 | vídeo 00:02] 2. Lista vacía de estudiantes
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:02 | vídeo 00:02] 3. Código con formato inválido
+  [00:03 | vídeo 00:03] 4. Solicitar acceso con el código real
+[WebServer] 23:28:31 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:31 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:04 | vídeo 00:04] 5. Solicitud duplicada
+[WebServer] 23:28:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:05 | vídeo 00:05] 6. Reporte cerrado sin aprobación
+[WebServer] 23:28:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:05 | vídeo 00:05] 7. El estudiante aprueba la solicitud
+[WebServer] 23:28:34 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:34 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:08 | vídeo 00:08] 8. Ver el reporte del estudiante
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:35 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:09 | vídeo 00:09] 9. Descargar el PDF del orientador
+[WebServer] 23:28:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:09 | vídeo 00:09] 10. Versión HTML para orientador
+[WebServer] 23:28:36 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:11 | vídeo 00:11] 11. Exportar analítica en CSV
+[WebServer] 23:28:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:38 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:38 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:28:38 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 23:28:39 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  [00:12 | vídeo 00:12] 12. El estudiante retira el acceso
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:28:40 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:13 | vídeo 00:13] 13. El orientador pierde el acceso
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+[WebServer] 23:28:41 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 7bc58c72-4343-4e5d-b0cb-ef27b8a471d7
+  ⇒ 03-orientador: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  3 visual/campana.spec.ts:268:7 › Campaña visual L06 › 03 Orientador: solicitud, aprobación, reporte, exportación y revocación (15.3s)
+
+══ 04-admin · Administrador institucional ══
+  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador
+[WebServer] 23:28:42 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario e480726e-48cb-41aa-8b09-77db95cae602 registrado
+[WebServer] 23:28:44 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 23:28:44 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+[WebServer] 23:28:44 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:28:44 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+  [00:02 | vídeo 00:02] 2. Panel de administración
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:44 | INFO     | app.services.evaluation_service:get_all_dimensions:26 - 10 dimensiones cargadas
+[WebServer] 23:28:44 | INFO     | app.routers.evaluaciones:list_dimensions:53 - ✅ 10 dimensiones retornadas
+[WebServer] 23:28:44 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+[WebServer] 23:28:44 | INFO     | app.routers.evaluaciones:list_questions:116 - ✅ 40 preguntas retornadas
+  [00:03 | vídeo 00:03] 3. Registro de actividad
+[WebServer] 23:28:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:45 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:03 | vídeo 00:03] 4. Auditoría exploratoria (Fairness)
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:46 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:04 | vídeo 00:04] 5. Resolver el caso HIL del estudiante
+[WebServer] 23:28:47 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:07 | vídeo 00:07] 6. Catálogo de carreras: diálogo «Nueva carrera»
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:49 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:09 | vídeo 00:09] 7. Base de conocimiento: subir material sintético
+[WebServer] 23:28:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:51 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | WARNING  | app.services.ai.providers.factory:get_provider:58 - llm_provider_unavailable provider=openai reason=OPENAI_API_KEY es requerido cuando LLM_PROVIDER=openai. Configura una API key válida en variables de entorno.
+[WebServer] 23:28:53 | WARNING  | app.services.ai.rag_service:_log_background_failure:148 - kb_processing_failed doc_id=f722d8d7-7b03-4cd9-abd6-80ee1bea3bf4 type=DocumentProcessingException
+  [00:11 | vídeo 00:11] 8. Sección Métricas
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:53 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:11 | vídeo 00:11] 9. Sección Opiniones
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:12 | vídeo 00:12] 10. Sección Preguntas frecuentes
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:54 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:12 | vídeo 00:12] 11. Sección Configuración
+[WebServer] 23:28:55 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:55 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:55 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:13 | vídeo 00:13] 12. Sección Plantillas de correo
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  [00:14 | vídeo 00:14] 13. Sección Representantes
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+[WebServer] 23:28:56 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: e480726e-48cb-41aa-8b09-77db95cae602
+  ⇒ 04-admin: PASS 13 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  4 visual/campana.spec.ts:366:7 › Campaña visual L06 › 04 Administrador: auditoría, casos HIL, catálogo y base de conocimiento (15.4s)
+  -  5 visual/campana.spec.ts:465:7 › Campaña visual L06 › 05 Representante legal: bloqueo del menor y verificación institucional
+
+══ 06-seguridad · Controles de acceso y sesión ══
+  [00:00 | vídeo 00:00] 1. API sin sesión
+  [00:00 | vídeo 00:00] 2. Cookie de sesión inválida
+[WebServer] 23:28:58 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 23:28:58 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 23:28:58 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+[WebServer] 23:28:58 | DEBUG    | app.core.security:verify_custom_jwt:114 - ❌ JWT personalizado inválido: Not enough segments
+  [00:01 | vídeo 00:01] 3. Registro con nombre que contiene HTML
+[WebServer] 23:29:01 | INFO     | app.services.simple_auth_service:register_user:129 - ✅ Usuario 85dc8410-c6c4-4922-b716-93e37f031e70 registrado
+[WebServer] 23:29:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:01 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:07 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+  [00:10 | vídeo 00:10] 4. Estudiante intenta entrar a áreas restringidas
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:08 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+  [00:11 | vídeo 00:11] 5. Estudiante llama a la API de administración
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+  [00:11 | vídeo 00:11] 6. IDOR sobre resultados de otro estudiante
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+  [00:11 | vídeo 00:11] 7. Petición con efectos sin token CSRF
+  [00:11 | vídeo 00:11] 8. El token no es accesible desde JavaScript
+  [00:11 | vídeo 00:11] 9. Cierre de sesión desde el menú de cuenta
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:09 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+[WebServer] 23:29:10 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 85dc8410-c6c4-4922-b716-93e37f031e70
+  [00:13 | vídeo 00:13] 10. Reutilizar la cookie tras cerrar sesión
+  ⇒ 06-seguridad: PASS 10 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  6 visual/campana.spec.ts:525:7 › Campaña visual L06 › 06 Seguridad: roles, IDOR, CSRF, XSS reflejado en perfil y ciclo de sesión (15.1s)
+
+══ 07-responsive-a11y · Dispositivos y accesibilidad automática ══
+  [00:00 | vídeo 00:00] 1. Portada en móvil
+[WebServer] 23:29:13 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:01 | vídeo 00:01] 2. Menú de navegación móvil
+  [00:02 | vídeo 00:02] 3. Inicio de sesión en móvil
+[WebServer] 23:29:17 | INFO     | app.services.simple_auth_service:login_user:163 - ✅ Inicio de sesión de 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:17 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:05 | vídeo 00:05] 4. Menú lateral móvil del estudiante
+  [00:06 | vídeo 00:06] 5. Resultados en móvil
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:19 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:07 | vídeo 00:07] 6. Portada en tableta
+[WebServer] 23:29:20 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:08 | vídeo 00:08] 7. Inicio de sesión en tableta
+  [00:08 | vídeo 00:08] 8. Navegación con teclado en /sign-in
+  [00:11 | vídeo 00:10] 9. axe-core: portada
+[WebServer] 23:29:24 | INFO     | app.services.evaluation_service:get_all_questions:31 - 40 preguntas cargadas
+  [00:13 | vídeo 00:12] 10. axe-core: inicio de sesión
+  [00:14 | vídeo 00:14] 11. axe-core: registro
+  [00:16 | vídeo 00:16] 12. axe-core (móvil): panel del estudiante
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:29 | INFO     | app.routers.evaluaciones:list_evaluations:140 - ✅ Página 1 de evaluaciones cargada para 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:17 | vídeo 00:17] 13. axe-core (móvil): catálogo de carreras
+[WebServer] 23:29:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:30 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  [00:19 | vídeo 00:19] 14. axe-core (móvil): orientadores
+[WebServer] 23:29:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+[WebServer] 23:29:32 | DEBUG    | app.core.security:get_current_user:195 - ✅ Usuario autenticado con JWT personalizado: 79e369a2-45bb-4b1d-b199-2dbba5bb988c
+  ⇒ 07-responsive-a11y: PASS 14 · FAIL 0 · BLOCKED 0 · NOT_RUN 0
+  ✓  7 visual/campana.spec.ts:611:7 › Campaña visual L06 › 07 Responsive y accesibilidad: móvil, tableta, teclado y axe-core (22.8s)
+
+  1 skipped
+  6 passed (2.2m)

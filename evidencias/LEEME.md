@@ -13,9 +13,17 @@ Node 24, pnpm 11 y las dependencias instaladas en `frontend/` y `frontend/e2e/`.
 ```bash
 cd frontend/e2e
 VISUAL_EVIDENCE_ROOT=../../docs/evidencias/playwright-visual ./visual/run-visual.sh   # visible, slowMo 400 ms
-# Opciones: --headless  --slowmo 0  --solo principal|representante
+# Opciones: --headless  --slowmo 0  --solo principal|representante|regresiones|proxy  --prefijo L08  --con-regresiones  --con-proxy
 ../../backend/.venv/bin/python visual/generar_informe.py "$(cat ../../docs/evidencias/playwright-visual/ULTIMA_EJECUCION.txt)"
+# Comparativo entre dos ejecuciones (requiere <RUN_NUEVO>/metadata/correcciones.json):
+../../backend/.venv/bin/python visual/comparar_l06_l07.py <RUN_L06> <RUN_L07>      # L06 → L07 (defectos de L06)
+../../backend/.venv/bin/python visual/comparar_ejecuciones.py <RUN_A> <RUN_B>       # genérico (L07 → L08)
 ```
+
+Ejecuciones: `L06-20261026-164147` (oficial L06), `L06-20261026-163441` (descartada) y `L07-20261026-212038`
+(correcciones de L07: regresiones R1–R5 más la campaña repetida; comparativo en `reportes/comparativo/`) y
+`L08-20261026-232410` (regresiones R1–R8, campaña, representante y pasada `proxy` con `visual/proxy-local.cjs`;
+comparativo L07 → L08 en `reportes/comparativo/`).
 
 `run-visual.sh` ejecuta dos pasadas en serie, cada una con su BD (`run-local.sh` la recrea):
 

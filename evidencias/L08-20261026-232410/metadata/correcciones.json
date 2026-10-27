@@ -1,0 +1,117 @@
+{
+  "commits": {
+    "backend": {"rama": "prep/l08 (sobre prep/l07-correcciones ccdad78)", "commits": ["afccb22 BUG-L08-001/002/003", "aba6c48 BUG-L08-004", "d5c4d12 auditoría API admin", "c7a6db6 estados de ingesta"]},
+    "frontend": {"rama": "prep/l08 (sobre prep/l07-correcciones 62dc8f3)", "commits": ["a446d43 OBS-L07-01 favicon", "e6a82dd BUG-L08-005", "ec3a86b proxy local, R6–R8, comparativo"]},
+    "integracion": {"rama": "int/l08-integracion (backend ccdad78, frontend 62dc8f3)", "commits": ["main + merge --ff-only prep/l07-correcciones (worktrees /tmp, sin tocar main)"]}
+  },
+  "integracion": {
+    "estado": "PREPARADA Y VERIFICADA EN LOCAL — NO fusionada en main ni publicada (sin autorización explícita).",
+    "detalle": [
+      "main = origin/main en ambos repositorios (backend 75a9e7a, frontend af4e818) tras git fetch; las ramas L07 y L08 se integran por avance rápido (sin conflictos).",
+      "L07 sin cambios de dependencias, migraciones ni flujos de CI; L08 cambia el contrato OpenAPI de forma aditiva (id en CareerSalaryPublic) y añade passive_deletes (sin migración: la BD ya tenía ON DELETE CASCADE).",
+      "CI local equivalente sobre int/l08-integracion (L07): 20/20 pasos (backend 542 + 33 integración, OpenAPI sin deriva, verify_database; frontend 255/255, build, bundle, smoke; E2E 9/9, 2/2, 36 vistas, 198/198). docs/evidencias/L08-integracion/ci-local/",
+      "CI local equivalente sobre prep/l08: 17/17 pasos (backend 542 + 38 integración = 580; frontend 255/255; E2E 9/9, 2/2, 36 vistas, 198/198). docs/evidencias/L08-integracion/ci-local-prep-l08/",
+      "CI de GitHub NO ejecutada: requiere push, que no está autorizado."
+    ],
+    "comandos": [
+      "git -C backend merge --ff-only prep/l08 && git -C backend push origin main      # backend: L07 + L08",
+      "git -C frontend merge --ff-only prep/l08 && git -C frontend push origin main    # frontend: L06 recorder + L07 + L08",
+      "gh run list -R RCHUCOYA/amautaia-backend -L 1 && gh run list -R RCHUCOYA/amautaia-frontend -L 1"
+    ]
+  },
+  "defectos": [
+    {
+      "id": "BUG-L08-001", "titulo": "Crear o editar una carrera desde la administración respondía 500", "severidad": "Alta",
+      "causa_confirmada": true,
+      "causa": "create_career/update_career devolvían la carrera tras refresh(), que no recarga la relación `category` (lazy=select); al serializarla en el contexto asíncrono se lanzaba MissingGreenlet. Presente desde 1c69ba3; ninguna prueba creaba carreras (L06/L07 solo abrían el diálogo).",
+      "archivos": ["backend/app/services/career_catalog.py"],
+      "correccion": "Recarga con get_career (selectinload, populate_existing) tras el commit.",
+      "pruebas": ["tests/integration/test_admin_carreras.py (antes 500 → después 201/200)", "auditoría de API como administrador", "R8 «Crear carrera»"],
+      "antes": {"descripcion": "POST /admin/carreras con datos válidos → 500 (MissingGreenlet).", "evidencias": ["metadata/verificacion-l08/bug-l08-001-antes-pytest.txt", "metadata/verificacion-l08/bug-l08-001-despues-pytest.txt"]},
+      "despues": {"escenario": "R8-carreras", "paso_contiene": "Crear carrera"}
+    },
+    {
+      "id": "BUG-L08-002", "titulo": "El salario de una carrera no devolvía su id: no se podía editar ni borrar", "severidad": "Media",
+      "causa_confirmada": true,
+      "causa": "CareerSalaryPublic no declaraba id (recursos y empleadores sí); la interfaz llamaba a PUT/DELETE /admin/carreras/salarios/undefined → 422.",
+      "archivos": ["backend/app/schemas/career.py", "backend/docs/openapi.json"],
+      "correccion": "id en CareerSalaryPublic (cambio aditivo del contrato).",
+      "pruebas": ["tests/integration/test_admin_carreras.py (ciclo del salario)", "auditoría de API como administrador", "R8 «Editar salario»"],
+      "antes": {"descripcion": "Salario creado sin id; edición y borrado imposibles desde la API y la interfaz.", "evidencias": ["metadata/verificacion-l08/bug-l08-002-antes-pytest.txt", "metadata/verificacion-l08/bug-l08-002-despues-pytest.txt"]},
+      "despues": {"escenario": "R8-carreras", "paso_contiene": "Editar salario"}
+    },
+    {
+      "id": "BUG-L08-003", "titulo": "Borrar una carrera con salarios, recursos o empleadores respondía 500", "severidad": "Media",
+      "causa_confirmada": true,
+      "causa": "Las relaciones de Career con tablas operativas no tenían passive_deletes: SQLAlchemy anulaba career_id (NOT NULL) en lugar de dejar el ON DELETE CASCADE de la BD (migración 012).",
+      "archivos": ["backend/app/models/career.py"],
+      "correccion": "passive_deletes=\"all\" en salaries, resources, employers, analytics y feedback_summaries.",
+      "pruebas": ["tests/integration/test_admin_carreras.py", "auditoría de API como administrador", "R8 «Eliminar la carrera»"],
+      "antes": {"descripcion": "DELETE /admin/carreras/{id} → 500 (NotNullViolationError en career_salaries.career_id).", "evidencias": ["metadata/verificacion-l08/bug-l08-003-antes.txt"]},
+      "despues": {"escenario": "R8-carreras", "paso_contiene": "Eliminar la carrera"}
+    },
+    {
+      "id": "BUG-L08-004", "titulo": "Borrar un documento procesado de la base de conocimiento respondía 500", "severidad": "Alta",
+      "causa_confirmada": true,
+      "causa": "Al borrar los chunks, SQLAlchemy anulaba chunk_embeddings.chunk_id y message_sources.chunk_id (NOT NULL). Solo ocurre con embeddings: invisible en E2E (sin proveedor) y en pruebas con dobles.",
+      "archivos": ["backend/app/models/chunk.py"],
+      "correccion": "passive_deletes=\"all\" en Chunk.embedding y Chunk.message_sources (la BD tiene ON DELETE CASCADE).",
+      "pruebas": ["tests/integration/test_admin_materiales.py::test_processed_document_can_be_deleted_with_its_chunks_and_embeddings (antes 500)", "auditoría de API como administrador (DELETE /kb/documentos con documento procesado)"],
+      "limite": "No reproducible en el navegador de E2E (sin proveedor de embeddings, los documentos no llegan a PROCESSED); verificado con PostgreSQL y embeddings deterministas.",
+      "solo_pruebas_automatizadas": true,
+      "antes": {"descripcion": "DELETE /kb/documentos/{id} de un documento procesado → 500 (NotNullViolationError en chunk_embeddings.chunk_id).", "evidencias": ["metadata/verificacion-l08/bug-l08-004-antes-pytest.txt", "metadata/verificacion-l08/bug-l08-004-despues-pytest.txt"]},
+      "despues": {}
+    },
+    {
+      "id": "BUG-L08-005", "titulo": "Botones de icono sin nombre accesible en recursos, salarios y empleadores", "severidad": "Media (WCAG 4.1.2)",
+      "causa_confirmada": true,
+      "causa": "Editar/Eliminar de cada registro eran botones de solo icono sin aria-label (axe button-name, crítica). PR-07 no los veía: ninguna carrera tenía registros.",
+      "archivos": ["frontend/app/(admin)/admin/carreras/page.tsx"],
+      "correccion": "aria-label con el registro (p. ej., «Editar salario de Lima (junior)»).",
+      "pruebas": ["R8 «axe: diálogo de salarios con un registro» (antes: button-name crítica en 2 nodos)"],
+      "antes": {"descripcion": "Ejecución de prueba sin la corrección (sin ventana): axe button-name (critical, 2 nodos) en el diálogo de salarios.", "video": "metadata/verificacion-l08/antes-R8/R8-carreras-admin-antes.webm", "marca_s": 3.3, "captura": "metadata/verificacion-l08/antes-R8/R8-axe-dialogo-salarios-antes.png", "evidencias": ["metadata/verificacion-l08/antes-R8/pasos-R8-antes.jsonl"]},
+      "despues": {"escenario": "R8-carreras", "paso_contiene": "axe: diálogo de salarios"}
+    },
+    {
+      "id": "OBS-L07-01", "titulo": "Favicon ausente (404 en cada carga)", "severidad": "Baja",
+      "causa_confirmada": true,
+      "causa": "No existía app/icon ni favicon.ico.",
+      "archivos": ["frontend/app/icon.svg", "frontend/app/favicon.ico", "frontend/app/apple-icon.png"],
+      "correccion": "Iconos con la marca de la barra pública (cuadrado #03ef62 con Sparkles de lucide, ISC); Next.js genera los metadatos.",
+      "pruebas": ["build de producción: 200 image/x-icon, image/svg+xml, image/png", "R6 favicon"],
+      "antes": {"descripcion": "L07: un 404 al abrir el sitio por cada actor (OBS-L07-01)."},
+      "despues": {"escenario": "R6-favicon", "paso_contiene": "Archivos de icono"}
+    }
+  ],
+  "observaciones": [
+    "La auditoría de API como administrador (45 operaciones, 158 llamadas) encontró BUG-L08-001 a 004; la mutación que reintroduce BUG-L06-002 la hace fallar.",
+    "Proxy local: con TRUST_PROXY_HEADERS=true el frontend acepta X-Forwarded-Host de cualquiera que llegue directamente (paso P1 «Riesgo documentado»): en despliegue el puerto del frontend debe quedar accesible solo desde el proxy.",
+    "Handler de reproceso en la base de conocimiento sin manejo de errores: corregido (mensaje anunciado)."
+  ],
+  "limites": [
+    "Ramas locales prep/l08 (sobre prep/l07-correcciones) sin merge, push ni despliegue; CI de GitHub no ejecutada.",
+    "Proxy local en loopback con dominio .test simulado: la validación con el proxy y el dominio reales del despliegue sigue pendiente.",
+    "Sin proveedor de IA: embeddings deterministas en integración; en E2E la ingesta termina en ERROR; calidad del Orientador IA y del RAG NOT_RUN.",
+    "axe-core no sustituye la revisión manual con lector de pantalla.",
+    "Datos sintéticos; no es piloto ni validación científica."
+  ],
+  "conclusiones": {
+    "implementado": ["Integración L07 preparada (int/l08-integracion) con CI local", "Auditoría de API como administrador e inventario anti-vacío", "Correcciones BUG-L08-001 a 005 y favicon", "Proxy local y pasada visual con proxy", "Prueba de estados de ingesta y recuperación", "Comparativo genérico entre ejecuciones"],
+    "verificado": ["CI local 20/20 (integración L07) y 17/17 (prep/l08)", "Auditoría 45/45 operaciones, 158 llamadas, 0 fallos; mutación detectada", "Campaña visual L08 (ver totales)", "Favicon en producción local"],
+    "pendiente_autorizacion": ["Merge --ff-only en main y push de backend y frontend (prep/l08)", "Ejecución de la CI de GitHub tras el push"],
+    "bloqueado_externo": ["Proxy y dominio reales del despliegue", "Proveedor de IA autorizado (embeddings y LLM)"],
+    "validaciones_pendientes": ["Revisión especializada del instrumento y de D05/D06/D07/D09/D10", "Aprobación institucional de consentimiento y términos", "Revisión manual con lector de pantalla", "Piloto con estudiantes (bloqueado)"]
+  },
+  "recomendaciones": [
+    "Autorizar la integración de prep/l08 en ambos repositorios y comprobar la CI de GitHub.",
+    "Definir el proxy del despliegue: cerrar el puerto del frontend al exterior antes de activar TRUST_PROXY_HEADERS.",
+    "Probar la ingesta y el RAG con el proveedor de IA autorizado y documentos aprobados (IA-01).",
+    "Extender la auditoría por rol a orientador y estudiante con datos válidos."
+  ],
+  "reproduccion": [
+    "docs/scripts/ci_local_integracion.sh <worktree_backend> <worktree_frontend> <carpeta>   # CI local equivalente",
+    "cd frontend/e2e && E2E_BACKEND_DIR=<backend> VISUAL_EVIDENCE_ROOT=../../docs/evidencias/playwright-visual ./visual/run-visual.sh --prefijo L08 --con-regresiones --con-proxy",
+    "backend/.venv/bin/python e2e/visual/generar_informe.py <RUN_L08> && backend/.venv/bin/python e2e/visual/comparar_ejecuciones.py <RUN_L07> <RUN_L08>",
+    "AMAUTA_INTEGRATION_DATABASE_URL=<bd_test> AMAUTA_ADMIN_AUDIT_REPORT=<json> backend/.venv/bin/python -m pytest tests/integration/test_admin_api_audit.py"
+  ]
+}

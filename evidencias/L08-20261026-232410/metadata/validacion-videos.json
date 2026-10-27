@@ -1,0 +1,262 @@
+[
+  {
+    "video": "videos/01-publico-visitante.webm",
+    "bytes": 1508069,
+    "ok": true,
+    "duracion_s": 14.1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante-emergente-1.webm",
+    "bytes": 91267,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/02-estudiante-estudiante.webm",
+    "bytes": 4479323,
+    "ok": true,
+    "duracion_s": 45.9,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-estudiante.webm",
+    "bytes": 812189,
+    "ok": true,
+    "duracion_s": 16.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador-emergente-1.webm",
+    "bytes": 3368,
+    "ok": true,
+    "duracion_s": 1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/03-orientador-orientador.webm",
+    "bytes": 1760503,
+    "ok": true,
+    "duracion_s": 15.2,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/04-admin-admin.webm",
+    "bytes": 1804952,
+    "ok": true,
+    "duracion_s": 15.7,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-admin.webm",
+    "bytes": 658371,
+    "ok": true,
+    "duracion_s": 17.3,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/05-representante-menor.webm",
+    "bytes": 1628769,
+    "ok": true,
+    "duracion_s": 17.5,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-anonimo.webm",
+    "bytes": 956637,
+    "ok": true,
+    "duracion_s": 15.7,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/06-seguridad-estudiante2.webm",
+    "bytes": 1758790,
+    "ok": true,
+    "duracion_s": 15.8,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-escritorio.webm",
+    "bytes": 1694580,
+    "ok": true,
+    "duracion_s": 24,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-movil.webm",
+    "bytes": 1105350,
+    "ok": true,
+    "duracion_s": 22.5,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/07-responsive-a11y-tableta.webm",
+    "bytes": 534943,
+    "ok": true,
+    "duracion_s": 23.5,
+    "ancho": 768,
+    "alto": 1024,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/P1-proxy-visitante.webm",
+    "bytes": 1964757,
+    "ok": true,
+    "duracion_s": 18.2,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R1-bug001-visitante.webm",
+    "bytes": 1979134,
+    "ok": true,
+    "duracion_s": 17.6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R2-bug002-admin.webm",
+    "bytes": 908006,
+    "ok": true,
+    "duracion_s": 8.2,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R3-bug003-visitante.webm",
+    "bytes": 4081893,
+    "ok": true,
+    "duracion_s": 33.8,
+    "ancho": 1366,
+    "alto": 1024,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R4-bug004-estudiante.webm",
+    "bytes": 2458792,
+    "ok": true,
+    "duracion_s": 35,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-escritorio-reducido.webm",
+    "bytes": 1228448,
+    "ok": true,
+    "duracion_s": 14.2,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-escritorio.webm",
+    "bytes": 1607133,
+    "ok": true,
+    "duracion_s": 16.8,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-movil-reducido.webm",
+    "bytes": 652527,
+    "ok": true,
+    "duracion_s": 7.4,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R5-bug005-movil.webm",
+    "bytes": 914276,
+    "ok": true,
+    "duracion_s": 11.4,
+    "ancho": 390,
+    "alto": 844,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R6-favicon-visitante.webm",
+    "bytes": 279571,
+    "ok": true,
+    "duracion_s": 6,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R7-ingesta-admin.webm",
+    "bytes": 1161602,
+    "ok": true,
+    "duracion_s": 10.1,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  },
+  {
+    "video": "videos/R8-carreras-admin.webm",
+    "bytes": 2573452,
+    "ok": true,
+    "duracion_s": 26.8,
+    "ancho": 1366,
+    "alto": 768,
+    "avanza_s": 0.7,
+    "error": null
+  }
+]

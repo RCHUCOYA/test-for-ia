@@ -1,0 +1,208 @@
+{
+  "config": {
+    "argv": [
+      "/Users/rafael/.cache/amautaia-tools/node-v24.22.1-darwin-arm64/bin/node",
+      "/private/tmp/amauta-fe-l08/e2e/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.visual.config.ts"
+    ],
+    "configFile": "/private/tmp/amauta-fe-l08/e2e/playwright.visual.config.ts",
+    "rootDir": "/private/tmp/amauta-fe-l08/e2e/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/metadata/playwright-proxy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/private/tmp/amauta-fe-l08/e2e/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "proxy.spec.ts"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/reportes/playwright-proxy.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/reportes/playwright-html-proxy"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "proxy.spec.ts",
+      "file": "proxy.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Proxy local",
+          "file": "proxy.spec.ts",
+          "line": 18,
+          "column": 6,
+          "specs": [
+            {
+              "title": "P1 BUG-L06-001 detrás de un proxy de confianza",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18521,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ P1-proxy · Redirecciones, destino y CSP detrás de un proxy local ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Ruta privada vía proxy (reescribe Host)\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 2. Ruta privada vía proxy (conserva Host)\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 3. Cabeceras forjadas por el cliente\n"
+                        },
+                        {
+                          "text": "  [00:01 | vídeo 00:01] 4. Portada vía proxy sin bloqueos CSP\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 5. Registro y onboarding vía proxy\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 6. Destino conservado tras iniciar sesión\n"
+                        },
+                        {
+                          "text": "  [00:15 | vídeo 00:15] 7. Open redirect bloqueado\n"
+                        },
+                        {
+                          "text": "  [00:17 | vídeo 00:17] 8. Riesgo documentado: acceso directo sin proxy\n"
+                        },
+                        {
+                          "text": "  ⇒ P1-proxy: PASS 8 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Ruta privada vía proxy (reescribe Host)",
+                          "duration": 549
+                        },
+                        {
+                          "title": "2. Ruta privada vía proxy (conserva Host)",
+                          "duration": 461
+                        },
+                        {
+                          "title": "3. Cabeceras forjadas por el cliente",
+                          "duration": 10
+                        },
+                        {
+                          "title": "4. Portada vía proxy sin bloqueos CSP",
+                          "duration": 3531
+                        },
+                        {
+                          "title": "5. Registro y onboarding vía proxy",
+                          "duration": 8443
+                        },
+                        {
+                          "title": "6. Destino conservado tras iniciar sesión",
+                          "duration": 1689
+                        },
+                        {
+                          "title": "7. Open redirect bloqueado",
+                          "duration": 1694
+                        },
+                        {
+                          "title": "8. Riesgo documentado: acceso directo sin proxy",
+                          "duration": 8
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:30:35.911Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia P1-proxy-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9QMS1wcm94eS12aXNpdGFudGUud2VibSIsInRyYXphIjoidHJhY2VzL1AxLXByb3h5LXZpc2l0YW50ZS56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa8610ca4b4f3785ac1e-6a373df437a56bd89cd0",
+              "file": "proxy.spec.ts",
+              "line": 19,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T04:30:33.052Z",
+    "duration": 21839.223,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

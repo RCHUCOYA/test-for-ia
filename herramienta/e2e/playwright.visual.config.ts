@@ -12,6 +12,7 @@ if (!runDir) {
 const slowMo = Number(process.env.VISUAL_SLOWMO ?? "400");
 const headless = process.env.VISUAL_HEADLESS === "1";
 const pass = process.env.VISUAL_PASS ?? "principal";
+const proxy = process.env.VISUAL_PROXY === "1";
 
 export default defineConfig({
   testDir: "./visual",
@@ -35,7 +36,14 @@ export default defineConfig({
     baseURL: "http://127.0.0.1:3300",
     headless,
     viewport: { width: 1366, height: 768 },
-    launchOptions: { slowMo, args: ["--window-size=1400,900", "--window-position=40,40"] },
+    launchOptions: {
+      slowMo,
+      args: [
+        "--window-size=1400,900", "--window-position=40,40",
+        // Pasada «proxy»: el host público simulado se resuelve a loopback solo en este navegador
+        ...(proxy ? ["--host-resolver-rules=MAP app.amautaia.test 127.0.0.1"] : []),
+      ],
+    },
     // El Recorder crea los contextos y graba vídeo y traza por actor (inicio exacto de cada vídeo);
     // los adjunta al reporte HTML nativo. Se desactiva la grabación del runner para no duplicarla.
     video: "off",
@@ -43,5 +51,10 @@ export default defineConfig({
     screenshot: "off",
     acceptDownloads: true,
   },
-  webServer: baseConfig.webServer,
+  webServer: [
+    ...(Array.isArray(baseConfig.webServer) ? baseConfig.webServer : baseConfig.webServer ? [baseConfig.webServer] : []),
+    ...(proxy
+      ? [{ command: "node visual/proxy-local.cjs", url: "http://127.0.0.1:3400/sign-in", timeout: 90_000, reuseExistingServer: false }]
+      : []),
+  ],
 });

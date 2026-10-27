@@ -276,4 +276,204 @@ test.describe("Regresiones L07", () => {
       await e.cerrar();
     }
   });
+
+  test("R6 OBS-L07-01: favicon y metadatos de iconos", async ({ browser }) => {
+    const e = new Escenario("R6-favicon", "Favicon con la marca actual", browser);
+    try {
+      const page = await e.actor("visitante", "anónimo");
+      const S = (n: string, a: string, x: string, f: () => Promise<string | void>) => e.paso(n, { actor: "visitante", accion: a, esperado: x }, f);
+      const errores: string[] = [];
+      // Solo recursos del frontend: el 401 de /auth/me en la API sin sesión es el comportamiento esperado
+      page.on("response", (r) => { if (r.status() >= 400 && r.url().startsWith(ORIGEN)) errores.push(`${r.status()} ${r.url()}`); });
+      await S("Portada sin respuestas 4xx del frontend", "abrir / y esperar la carga", "Ninguna respuesta 4xx del frontend (L07: 404 de /favicon.ico en cada carga)", async () => {
+        await page.goto("/");
+        await reposo(page);
+        await page.waitForTimeout(1500);
+        expect(errores).toEqual([]);
+      });
+      await S("Metadatos de iconos", "leer <link rel=icon> y apple-touch-icon", "favicon.ico, icon.svg y apple-icon.png declarados", async () => {
+        const enlaces = await page.locator('link[rel="icon"], link[rel="apple-touch-icon"]').evaluateAll((ls) =>
+          ls.map((l) => `${l.getAttribute("rel")} ${l.getAttribute("type")} ${(l.getAttribute("href") ?? "").split("?")[0]}`));
+        expect(enlaces.join(" | ")).toContain("/favicon.ico");
+        expect(enlaces.join(" | ")).toContain("/icon.svg");
+        expect(enlaces.join(" | ")).toContain("/apple-icon.png");
+        return enlaces.join(" | ");
+      });
+      await S("Archivos de icono", "GET /favicon.ico, /icon.svg y /apple-icon.png", "HTTP 200 con tipo de imagen", async () => {
+        const res = [];
+        for (const [ruta, tipo] of [["/favicon.ico", "image/x-icon"], ["/icon.svg", "image/svg+xml"], ["/apple-icon.png", "image/png"]]) {
+          const r = await page.request.get(ruta);
+          expect(r.status(), ruta).toBe(200);
+          expect(r.headers()["content-type"]).toContain(tipo);
+          res.push(`${ruta} ${r.status()} ${r.headers()["content-type"]}`);
+        }
+        await page.goto("/icon.svg");
+        await page.waitForTimeout(1200);
+        return res.join(" · ");
+      });
+    } finally {
+      await e.cerrar();
+    }
+  });
+
+  test("R7 Ingesta: estados de error y recuperación en la base de conocimiento", async ({ browser }) => {
+    const e = new Escenario("R7-ingesta", "Estado de error visible, reproceso y borrado", browser);
+    try {
+      const page = await e.actor("admin", "admin");
+      const S = (n: string, a: string, x: string, f: () => Promise<string | void>) => e.paso(n, { actor: "admin", accion: a, esperado: x }, f);
+      const titulo = `Material sintético R7 ${credenciales().run}`;
+      const fila = () => page.locator("div", { has: page.getByText(titulo, { exact: true }) }).filter({ has: page.getByRole("button", { name: /Eliminar/ }) }).last();
+      await S("Alta y acceso del administrador", "alta sintética con rol admin", "Entra al área privada", async () => {
+        await registrarConRol(page, "Admin R7", email("admin-r7"), "admin");
+        await iniciarSesion(page, email("admin-r7"));
+      });
+      await S("Subir material", "formulario «Subir material» con .txt sintético", "HTTP 201 y aviso «subido»", async () => {
+        await page.goto("/admin/knowledge-base");
+        const form = page.locator("form").filter({ has: page.locator("#title") });
+        await form.locator("#title").fill(titulo);
+        await form.locator("#file").setInputFiles({ name: "r7.txt", mimeType: "text/plain", buffer: Buffer.from(`Texto sintético R7 ${credenciales().run}.\n`) });
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => x.url().includes("/admin/materiales") && x.request().method() === "POST"),
+          form.locator("button[type=submit]").click(),
+        ]);
+        expect(r.status()).toBe(201);
+        await expect(form.getByRole("status").filter({ hasText: "subido" })).toBeVisible();
+      });
+      await S("Estado de error visible", "«Actualizar» y abrir «Ver detalle»", "Estado «Error» y «Detalle del error» con el motivo (entorno sin embeddings)", async () => {
+        await expect.poll(async () => {
+          await page.getByRole("button", { name: "Actualizar" }).click();
+          await page.waitForTimeout(800);
+          return fila().getByText("Error", { exact: true }).count();
+        }, { timeout: 20_000 }).toBeGreaterThan(0);
+        await fila().getByRole("button", { name: /Ver detalle/ }).click();
+        const detalle = page.getByText("No hay servicio de embeddings disponible; reprocesa el documento cuando lo esté.");
+        await expect(detalle).toBeVisible();
+        return `Motivo mostrado: «${(await detalle.innerText()).trim()}».`;
+      });
+      await S("Reprocesar", "«Reprocesar» en el documento", "Petición aceptada (202); sin proveedor vuelve a ERROR con el mismo motivo", async () => {
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => /\/kb\/documentos\/[^/]+\/procesar/.test(x.url())),
+          fila().getByRole("button", { name: /Reprocesar/ }).click(),
+        ]);
+        expect(r.status()).toBe(202);
+        await page.waitForTimeout(1500);
+        await page.getByRole("button", { name: "Actualizar" }).click();
+        await expect(fila().getByText("Error", { exact: true })).toBeVisible();
+        return `POST …/procesar → ${r.status()}; estado final Error (recuperación completa verificada con embeddings deterministas en test_admin_materiales.py).`;
+      });
+      await S("Eliminar el documento", "«Eliminar» → confirmar", "HTTP 204 y el documento desaparece", async () => {
+        await fila().getByRole("button", { name: /Eliminar/ }).click();
+        const dialog = page.getByRole("dialog");
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => x.url().includes("/kb/documentos/") && x.request().method() === "DELETE"),
+          dialog.getByRole("button", { name: /Eliminar documento/ }).click(),
+        ]);
+        expect(r.status()).toBe(204);
+        await expect(page.getByText(titulo, { exact: true })).toHaveCount(0);
+      });
+    } finally {
+      await e.cerrar();
+    }
+  });
+
+  test("R8 BUG-L08-001/002/003: catálogo de carreras desde la administración", async ({ browser }) => {
+    const e = new Escenario("R8-carreras", "Crear carrera, gestionar salario y borrar", browser);
+    try {
+      const page = await e.actor("admin", "admin");
+      const S = (n: string, a: string, x: string, f: () => Promise<string | void>) => e.paso(n, { actor: "admin", accion: a, esperado: x }, f);
+      const nombre = `Carrera sintética R8 ${credenciales().run}`;
+      const fila = () => page.locator("div.rounded-2xl", { has: page.getByText(nombre, { exact: true }) });
+      const salarios = () => page.getByRole("dialog").filter({ hasText: `Salarios de ${nombre}` });
+      const icono = (nombreIcono: string) => salarios().locator("button").filter({ has: page.locator(`svg.lucide-${nombreIcono}`) }).first();
+      await S("Alta y acceso del administrador", "alta sintética con rol admin", "Entra al área privada", async () => {
+        await registrarConRol(page, "Admin R8", email("admin-r8"), "admin");
+        await iniciarSesion(page, email("admin-r8"));
+      });
+      await S("Crear carrera", "«Nueva carrera» con nombre, categoría y 30 parámetros (D01–D10)", "«Carrera creada.» y la carrera aparece (L07: POST /admin/carreras → 500)", async () => {
+        await page.goto("/admin/carreras");
+        await page.getByRole("button", { name: "Nueva carrera" }).click();
+        const d = page.getByRole("dialog");
+        await d.locator("#create-name").fill(nombre);
+        await d.locator("#create-category").click();
+        await page.getByRole("option").first().click();
+        for (let i = 1; i <= 10; i++) {
+          const dim = `D${String(i).padStart(2, "0")}`;
+          await d.getByLabel(`Importancia de ${dim}`).fill("0.1");
+          await d.getByLabel(`Nivel ideal de ${dim}`).fill("0.6");
+          await d.getByLabel(`Tolerancia de ${dim}`).fill("0.25");
+        }
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => x.url().endsWith("/admin/carreras") && x.request().method() === "POST"),
+          d.getByRole("button", { name: "Crear carrera" }).click(),
+        ]);
+        expect(r.status()).toBe(201);
+        await expect(page.getByText("Carrera creada.")).toBeVisible();
+        await page.getByLabel("Buscar carreras").fill(nombre);
+        await expect(fila()).toBeVisible();
+        return `POST /admin/carreras → ${r.status()}.`;
+      });
+      await S("Agregar salario", "«Salarios» → «Agregar salario» (Lima, junior, 1500–2500)", "Registro creado y listado", async () => {
+        await fila().getByRole("button", { name: "Salarios" }).click();
+        await salarios().getByRole("button", { name: "Agregar salario" }).click();
+        const f = page.getByRole("dialog").last();
+        await f.locator("#salary-region").fill("Lima");
+        await f.locator("#salary-experience").click();
+        await page.getByRole("option").first().click();
+        await f.locator("#salary-min").fill("1500");
+        await f.locator("#salary-max").fill("2500");
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => /\/admin\/carreras\/[^/]+\/salarios$/.test(x.url()) && x.request().method() === "POST"),
+          f.getByRole("button", { name: /Crear registro/ }).click(),
+        ]);
+        expect(r.status()).toBe(201);
+        await expect(salarios().getByText("1 registros salariales")).toBeVisible();
+        return `POST …/salarios → ${r.status()}; id devuelto: ${Boolean((await r.json()).id)}.`;
+      });
+      await S("axe: diálogo de salarios con un registro", "axe con el diálogo abierto", "0 violaciones serias o críticas (botones de icono con nombre accesible)", async () => {
+        const r = await axe(page);
+        expect(r.graves, "violaciones serias/críticas en el diálogo de salarios").toEqual([]);
+        return `axe: 0 serias/críticas; menores: ${r.menores.length ? r.menores.join(", ") : "ninguna"}.`;
+      });
+      e.grupo();
+      await S("Editar salario", "botón de lápiz → máximo 3000 → «Actualizar registro»", "PUT /admin/carreras/salarios/{id} → 200 (L07: …/salarios/undefined → 422)", async () => {
+        await icono("pencil").click();
+        const f = page.getByRole("dialog").last();
+        await f.locator("#salary-max").fill("3000");
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => /\/admin\/carreras\/salarios\//.test(x.url()) && x.request().method() === "PUT"),
+          f.getByRole("button", { name: /Actualizar registro/ }).click(),
+        ]);
+        const url = new URL(r.url()).pathname;
+        expect(url).not.toContain("undefined");
+        expect(r.status()).toBe(200);
+        return `PUT ${url} → ${r.status()}.`;
+      });
+      await S("Eliminar salario", "botón de papelera → confirmar", "DELETE → 2xx y el listado queda vacío", async () => {
+        await icono("trash2").click();
+        const confirmar = page.getByRole("dialog").last();
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => /\/admin\/carreras\/salarios\//.test(x.url()) && x.request().method() === "DELETE"),
+          confirmar.getByRole("button", { name: /^Eliminar/ }).click(),
+        ]);
+        expect(new URL(r.url()).pathname).not.toContain("undefined");
+        expect(r.status()).toBeLessThan(300);
+        await expect(salarios().getByText("0 registros salariales")).toBeVisible();
+      });
+      e.grupo();
+      await S("Eliminar la carrera", "cerrar el diálogo → «Eliminar» → confirmar", "DELETE /admin/carreras/{id} → 2xx y desaparece (L07: 500 con salarios)", async () => {
+        await page.keyboard.press("Escape");
+        await expect(page.getByRole("dialog")).toHaveCount(0);
+        await fila().getByRole("button", { name: "Eliminar" }).click();
+        const [r] = await Promise.all([
+          page.waitForResponse((x) => /\/admin\/carreras\/[^/]+$/.test(x.url()) && x.request().method() === "DELETE"),
+          page.getByRole("dialog").getByRole("button", { name: /^Eliminar/ }).click(),
+        ]);
+        expect(r.status()).toBeLessThan(300);
+        await expect(fila()).toHaveCount(0);
+        return `DELETE /admin/carreras/{id} → ${r.status()}.`;
+      });
+    } finally {
+      await e.cerrar();
+    }
+  });
 });

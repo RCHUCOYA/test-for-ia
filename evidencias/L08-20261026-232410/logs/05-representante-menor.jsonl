@@ -1,0 +1,6 @@
+{"fecha":"2026-10-27T04:30:06.015Z","escenario":"05-representante","actor":"menor","tipo":"http","estado":403,"metodo":"POST","url":"http://127.0.0.1:8010/api/v1/evaluaciones"}
+{"fecha":"2026-10-27T04:30:06.015Z","escenario":"05-representante","actor":"menor","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 403 (Forbidden)"}
+{"fecha":"2026-10-27T04:30:06.763Z","escenario":"05-representante","actor":"menor","tipo":"http","estado":403,"metodo":"POST","url":"http://127.0.0.1:8010/api/v1/evaluaciones"}
+{"fecha":"2026-10-27T04:30:06.763Z","escenario":"05-representante","actor":"menor","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 403 (Forbidden)"}
+{"fecha":"2026-10-27T04:30:09.050Z","escenario":"05-representante","actor":"menor","tipo":"http","estado":403,"metodo":"POST","url":"http://127.0.0.1:8010/api/v1/evaluaciones"}
+{"fecha":"2026-10-27T04:30:09.050Z","escenario":"05-representante","actor":"menor","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 403 (Forbidden)"}

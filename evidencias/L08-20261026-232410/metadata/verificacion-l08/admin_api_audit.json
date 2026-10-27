@@ -1,0 +1,2422 @@
+{
+  "operaciones_inventario": 45,
+  "operaciones_con_caso_valido": 45,
+  "sin_caso_valido": [],
+  "llamadas": 158,
+  "fallos": 0,
+  "registros": [
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/actividad/logs",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "page",
+        "page_size"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"items\":[{\"id\":\"8785b9c8-149c-4c60-92f9-dcbb8f6da2fa\",\"user_id\":\"5ce6cc38-a2d4-4648-aba8-f2e0a480889c\",\"session_id\":null,\"action\":\"access_resource\",\"resource\":"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/logs",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "page",
+        "page_size"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"items\":[],\"total\":0,\"page\":1,\"page_size\":5}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/historial",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 8.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"total_users\":3,\"active_evaluations\":0,\"completed_evaluations\":1,\"total_careers\":36,\"total_kb_documents\":0,\"total_chunks\":0,\"rag_avg_faithfulness\":null,\"avg_af"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/latencia",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "period"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"period\":\"last_24h\",\"from\":\"2026-10-27\",\"to\":\"2026-10-27\",\"data\":[],\"count\":0,\"message\":\"No hay métricas de latencia para el período solicitado.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/vistas-activas",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 3.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"active_careers\":36,\"active_evaluations\":0,\"active_notifications\":0,\"source\":\"tables_fallback\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "include_inactive"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "include_inactive"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 3.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/stats",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"total_documents\":0,\"total_chunks\":0,\"total_embeddings\":0,\"by_status\":{},\"by_category\":{}}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/representantes",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "estado"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 3.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[{\"id\":\"8cbb8b9c-7c23-4ea1-a930-be75a6eee784\",\"student_id\":\"5ce6cc38-a2d4-4648-aba8-f2e0a480889c\",\"guardian_name\":\"Representante Auditoría\",\"relationship\":\"madr"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/actividad/logs",
+      "rol": "admin",
+      "caso": "negativo: paginación inválida",
+      "tipo": "—",
+      "parametros": [
+        "page"
+      ],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 1.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"greater_than_equal\",\"loc\":[\"query\",\"page\"],\"msg\":\"Input should be greater than or equal to 1\",\"input\":\"0\",\"ctx\":{\"ge\":1}}]}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/auditoria/ejecutar",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"audit_id\":\"69225e86-3ec1-44dd-8148-96900a3b70c7\",\"executed_at\":\"2026-10-27T04:20:22.004415Z\",\"total_results_analyzed\":1,\"bias_detected\":false,\"bias_dimensions"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/casos-hil",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 16.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[{\"id\":\"da09ce5e-b1c0-47c4-8abe-7641dc9eafb0\",\"result_id\":\"7458da39-1259-46d6-941d-a2ba47329b42\",\"career_name\":\"Derecho con especialización en Tecnología\",\"affi"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/auditoria/casos-hil/{case_id}",
+      "rol": "admin",
+      "caso": "negativo: acción inválida",
+      "tipo": "json",
+      "parametros": [
+        "case_id"
+      ],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"body\",\"action\"],\"msg\":\"String should match pattern '^(approve|reject|adjust)$'\",\"input\":\"borrar\",\"ctx\":{\"pa"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/auditoria/casos-hil/{case_id}",
+      "rol": "admin",
+      "caso": "negativo: caso inexistente",
+      "tipo": "json",
+      "parametros": [
+        "case_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 4.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"error\":\"NotFoundException\",\"detail\":\"Caso HiL no encontrado.\",\"path\":\"/api/v1/admin/auditoria/casos-hil/a782a35d-eeba-4f81-ae79-816a336a9963\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/auditoria/casos-hil/{case_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "case_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 10.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"da09ce5e-b1c0-47c4-8abe-7641dc9eafb0\",\"result_id\":\"7458da39-1259-46d6-941d-a2ba47329b42\",\"career_name\":\"Derecho con especialización en Tecnología\",\"affin"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/feedback/recomendaciones",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "page",
+        "page_size"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"items\":[{\"id\":\"c82424ed-93e1-4a7c-8a68-4b182970c068\",\"recommendation_id\":\"7458da39-1259-46d6-941d-a2ba47329b42\",\"user_id\":\"754adaf6-f3df-4b8b-81a3-1a5a9e1bdfa"
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/admin/feedback/recomendaciones/{feedback_id}/revisar",
+      "rol": "admin",
+      "caso": "negativo: estado inválido",
+      "tipo": "json",
+      "parametros": [
+        "feedback_id"
+      ],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 3.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"body\",\"status\"],\"msg\":\"String should match pattern '^(reviewed|resolved)$'\",\"input\":\"borrado\",\"ctx\":{\"patte"
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/admin/feedback/recomendaciones/{feedback_id}/revisar",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "feedback_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"c82424ed-93e1-4a7c-8a68-4b182970c068\",\"recommendation_id\":\"7458da39-1259-46d6-941d-a2ba47329b42\",\"user_id\":\"754adaf6-f3df-4b8b-81a3-1a5a9e1bdfa2\",\"rating"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/configuracion",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/configuracion/{key}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "key"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 6.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"key\":\"auditoria_l08_68d10c01\",\"value\":\"1\",\"type\":\"integer\",\"description\":null,\"category\":\"auditoria\",\"is_public\":false,\"validation_rules\":null,\"updated_by\":\"8"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/configuracion/{key}",
+      "rol": "admin",
+      "caso": "negativo: sin valor",
+      "tipo": "json",
+      "parametros": [
+        "key"
+      ],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 3.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"value\"],\"msg\":\"Field required\",\"input\":{}}]}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "admin",
+      "caso": "negativo: categoría inválida",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 2.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"body\",\"category\"],\"msg\":\"String should match pattern '^(general|technical|account|career)$'\",\"input\":\"x\",\"c"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 5.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"ec3c0687-0ff2-47d6-975d-be644d5fc42f\",\"question\":\"¿Pregunta sintética de auditoría fb2e6c?\",\"answer\":\"Respuesta sintética.\",\"category\":\"general\",\"display"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"ec3c0687-0ff2-47d6-975d-be644d5fc42f\",\"question\":\"¿Pregunta sintética de auditoría fb2e6c?\",\"answer\":\"Respuesta editada.\",\"category\":\"general\",\"display_o"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"FAQ no encontrada.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 3.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "admin",
+      "caso": "negativo: tipo inválido",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 2.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"body\",\"template_type\"],\"msg\":\"String should match pattern '^(welcome|reset_password|recommendation|notifica"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 5.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"25e53fc9-77a8-47f7-825c-aa5ad2915027\",\"name\":\"Plantilla auditoría 06df63\",\"template_type\":\"notification\",\"subject\":\"Asunto sintético\",\"body\":\"Cuerpo sint"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"25e53fc9-77a8-47f7-825c-aa5ad2915027\",\"name\":\"Plantilla auditoría 06df63\",\"template_type\":\"notification\",\"subject\":\"Asunto editado\",\"body\":\"Cuerpo sintét"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 3.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "admin",
+      "caso": "negativo: ya borrada",
+      "tipo": "—",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 1.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Plantilla no encontrada.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras",
+      "rol": "admin",
+      "caso": "negativo: sin pesos",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 2.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"dimension_weights\"],\"msg\":\"Field required\",\"input\":{\"name\":\"Carrera sintética auditoría 2fd30c\",\"category_id\":\"CAT-0"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 20.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"78eff186-17c9-482b-8269-25431056c118\",\"name\":\"Carrera sintética auditoría 2fd30c\",\"category\":{\"id\":\"CAT-01\",\"name\":\"Inteligencia Artificial y Datos\"},\"em"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 15.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"78eff186-17c9-482b-8269-25431056c118\",\"name\":\"Carrera sintética auditoría 2fd30c\",\"category\":{\"id\":\"CAT-01\",\"name\":\"Inteligencia Artificial y Datos\"},\"em"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 3.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"error\":\"CareerNotFoundException\",\"detail\":\"Carrera no encontrada en el catálogo.\",\"path\":\"/api/v1/admin/carreras/a782a35d-eeba-4f81-ae79-816a336a9963\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 5.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"a20b9d91-34c2-43e5-8871-b0c242dcc29a\",\"title\":\"Recurso sintético\",\"description\":null,\"url\":null,\"resource_type\":\"article\",\"is_featured\":false,\"author\":nu"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"a20b9d91-34c2-43e5-8871-b0c242dcc29a\",\"title\":\"Recurso sintético\",\"description\":null,\"url\":null,\"resource_type\":\"article\",\"is_featured\":false,\"author\":nu"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 4.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "—",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 2.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Recurso no encontrado.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 2.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 6.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"1e056fdb-f323-4ad4-9758-b01f1463c2f6\",\"company_name\":\"Empresa sintética\",\"company_size\":null,\"industry\":null,\"location\":null,\"hiring_frequency\":\"occasion"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 5.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"1e056fdb-f323-4ad4-9758-b01f1463c2f6\",\"company_name\":\"Empresa sintética\",\"company_size\":null,\"industry\":null,\"location\":null,\"hiring_frequency\":\"occasion"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 3.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "—",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 2.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Empleador no encontrado.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 3.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "[]"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 4.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"47c980df-fc52-41ad-8e50-d00f9192d948\",\"region\":\"Lima\",\"country\":\"Perú\",\"experience_level\":\"junior\",\"min_salary\":\"1500\",\"max_salary\":\"2500\",\"average_salar"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"47c980df-fc52-41ad-8e50-d00f9192d948\",\"region\":\"Lima\",\"country\":\"Perú\",\"experience_level\":\"junior\",\"min_salary\":\"1500\",\"max_salary\":\"2500\",\"average_salar"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 4.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "—",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 3.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Salario no encontrado.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 10.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/materiales",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "multipart",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 690.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"1acf0a66-4de3-4e87-972c-35638e406a76\",\"title\":\"Material auditoría\",\"source_url\":null,\"doc_type\":\"text\",\"career_category_id\":null,\"status\":\"pending\",\"uplo"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/materiales",
+      "rol": "admin",
+      "caso": "negativo: duplicado",
+      "tipo": "multipart",
+      "parametros": [],
+      "esperado": 409,
+      "recibido": 409,
+      "duracion_ms": 5.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Ya existe un documento con el mismo contenido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/materiales",
+      "rol": "admin",
+      "caso": "negativo: tipo no admitido",
+      "tipo": "multipart",
+      "parametros": [],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 4.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Tipo de archivo no soportado: application/x-msdownload. Permitidos: PDF, TXT, MD\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "multipart",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 11.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"d401d155-e86d-4931-a478-fb81a738b8ce\",\"title\":\"Documento auditoría\",\"source_url\":null,\"doc_type\":\"text\",\"career_category_id\":null,\"status\":\"pending\",\"upl"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "multipart",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 14.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"d401d155-e86d-4931-a478-fb81a738b8ce\",\"title\":\"Documento auditoría\",\"source_url\":null,\"doc_type\":\"text\",\"career_category_id\":null,\"status\":\"processed\",\"u"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos/{doc_id}/procesar",
+      "rol": "admin",
+      "caso": "negativo: ya procesado",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 409,
+      "recibido": 409,
+      "duracion_ms": 4.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"El documento no está en estado de error o pendiente.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "multipart",
+      "parametros": [],
+      "esperado": 201,
+      "recibido": 201,
+      "duracion_ms": 31.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"6723add7-ae72-47bd-bc8e-58bdef78cbc4\",\"title\":\"PDF dañado auditoría\",\"source_url\":null,\"doc_type\":\"pdf\",\"career_category_id\":null,\"status\":\"pending\",\"upl"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos/{doc_id}/procesar",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 202,
+      "recibido": 202,
+      "duracion_ms": 10.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"message\":\"Re-procesamiento iniciado.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos/{doc_id}/procesar",
+      "rol": "admin",
+      "caso": "negativo: inexistente",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 404,
+      "recibido": 404,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"error\":\"KnowledgeDocNotFoundException\",\"detail\":\"Documento de Knowledge Base no encontrado.\",\"path\":\"/api/v1/kb/documentos/a782a35d-eeba-4f81-ae79-816a336a996"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 5.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 5.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "—",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 204,
+      "recibido": 204,
+      "duracion_ms": 4.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": ""
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/representantes/{consent_id}",
+      "rol": "admin",
+      "caso": "negativo: verificar sin método",
+      "tipo": "json",
+      "parametros": [
+        "consent_id"
+      ],
+      "esperado": 422,
+      "recibido": 422,
+      "duracion_ms": 3.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"error\":\"ValidationException\",\"detail\":\"Indica cómo verificó la institución la autorización.\",\"path\":\"/api/v1/representantes/8cbb8b9c-7c23-4ea1-a930-be75a6eee7"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/representantes/{consent_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "consent_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"8cbb8b9c-7c23-4ea1-a930-be75a6eee784\",\"student_id\":\"5ce6cc38-a2d4-4648-aba8-f2e0a480889c\",\"guardian_name\":\"Representante Auditoría\",\"relationship\":\"madre"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/representantes/{consent_id}",
+      "rol": "admin",
+      "caso": "válido",
+      "tipo": "json",
+      "parametros": [
+        "consent_id"
+      ],
+      "esperado": 200,
+      "recibido": 200,
+      "duracion_ms": 4.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"id\":\"8cbb8b9c-7c23-4ea1-a930-be75a6eee784\",\"student_id\":\"5ce6cc38-a2d4-4648-aba8-f2e0a480889c\",\"guardian_name\":\"Representante Auditoría\",\"relationship\":\"madre"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/actividad/logs",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/actividad/logs",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/casos-hil",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/casos-hil",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/historial",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/historial",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/logs",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/auditoria/logs",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/configuracion",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/configuracion",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/feedback/recomendaciones",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/feedback/recomendaciones",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/latencia",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/latencia",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/vistas-activas",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/metricas/vistas-activas",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/stats",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/kb/stats",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/representantes",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/representantes",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.8,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/admin/feedback/recomendaciones/{feedback_id}/revisar",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "feedback_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/admin/feedback/recomendaciones/{feedback_id}/revisar",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "feedback_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/auditoria/ejecutar",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/auditoria/ejecutar",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/empleadores",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/recursos",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/carreras/{career_id}/salarios",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.6,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/faqs",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/materiales",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/materiales",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/admin/plantillas-email",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos/{doc_id}/procesar",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/kb/documentos/{doc_id}/procesar",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.0,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/auditoria/casos-hil/{case_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "case_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/auditoria/casos-hil/{case_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "case_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.1,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/empleadores/{employer_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "employer_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 3.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/recursos/{resource_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "resource_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/salarios/{salary_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "salary_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 3.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/carreras/{career_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "career_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.4,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/configuracion/{key}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "key"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/configuracion/{key}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "key"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 3.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.2,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/faqs/{faq_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "faq_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.7,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.5,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/admin/plantillas-email/{template_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "template_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 0.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/kb/documentos/{doc_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "doc_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 1.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/representantes/{consent_id}",
+      "rol": "anónimo",
+      "caso": "negativo: sin sesión",
+      "tipo": "json",
+      "parametros": [
+        "consent_id"
+      ],
+      "esperado": 401,
+      "recibido": 401,
+      "duracion_ms": 1.3,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Token de autenticación requerido.\"}"
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/representantes/{consent_id}",
+      "rol": "estudiante",
+      "caso": "negativo: estudiante",
+      "tipo": "json",
+      "parametros": [
+        "consent_id"
+      ],
+      "esperado": 403,
+      "recibido": 403,
+      "duracion_ms": 2.9,
+      "resultado": "OK",
+      "error": null,
+      "evidencia": "{\"detail\":\"Acceso restringido a administradores.\"}"
+    }
+  ]
+}

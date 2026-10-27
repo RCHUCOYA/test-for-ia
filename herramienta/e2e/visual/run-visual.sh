@@ -5,6 +5,7 @@
 #
 # Uso: e2e/visual/run-visual.sh [--headless] [--slowmo MS] [--solo principal|representante|regresiones]
 #        [--prefijo L07] [--con-regresiones]   (regresiones.spec.ts antes de la campaña)
+#        [--con-proxy]   (proxy.spec.ts tras un proxy local aislado; build con la API en el host público)
 # Evidencias: <repo-docs>/playwright-visual/L06-YYYYMMDD-HHMMSS/{videos,traces,screenshots,logs,reportes,metadata}
 set -uo pipefail
 
@@ -13,6 +14,7 @@ E2E_DIR="$(cd "$VISUAL_DIR/.." && pwd)"
 SOLO=""
 PREFIJO="L06"
 REGRESIONES=0
+PROXY=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --headless) export VISUAL_HEADLESS=1 ;;
@@ -20,6 +22,7 @@ while [ $# -gt 0 ]; do
     --solo) shift; SOLO="$1" ;;
     --prefijo) shift; PREFIJO="$1" ;;
     --con-regresiones) REGRESIONES=1 ;;
+    --con-proxy) PROXY=1 ;;
     *) echo "Opción desconocida: $1" >&2; exit 2 ;;
   esac
   shift
@@ -63,6 +66,14 @@ if [ -z "$SOLO" ] || [ "$SOLO" = "representante" ]; then
   echo "── Pasada representante ──"
   VISUAL_PASS=representante E2E_GUARDIAN_CONSENT_REQUIRED=1 E2E_DB_NAME=amauta_e2e_visual_rep_test \
     "$E2E_DIR/run-local.sh" --config playwright.visual.config.ts 2>&1 | tee "$VISUAL_RUN_DIR/logs/consola-representante.log"
+  [ "${PIPESTATUS[0]}" -eq 0 ] || estado=1
+fi
+if [ "$PROXY" = 1 ] || [ "$SOLO" = "proxy" ]; then
+  echo "── Pasada proxy ──"
+  VISUAL_PASS=proxy VISUAL_SPEC=proxy.spec.ts VISUAL_PROXY=1 E2E_DB_NAME=amauta_e2e_visual_proxy_test \
+    E2E_API_BASE_URL=http://app.amautaia.test:3400/api/v1 E2E_TRUST_PROXY_HEADERS=1 \
+    E2E_PROXY_ORIGINS=http://app.amautaia.test:3400,http://app.amautaia.test:3401 \
+    "$E2E_DIR/run-local.sh" --config playwright.visual.config.ts 2>&1 | tee "$VISUAL_RUN_DIR/logs/consola-proxy.log"
   [ "${PIPESTATUS[0]}" -eq 0 ] || estado=1
 fi
 rmdir "$VISUAL_RUN_DIR/videos/_crudos" 2>/dev/null || true

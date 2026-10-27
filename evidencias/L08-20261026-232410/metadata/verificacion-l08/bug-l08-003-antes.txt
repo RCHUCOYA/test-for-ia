@@ -1,0 +1,3 @@
+BUG-L08-003 · antes de la corrección (backend prep/l08 sobre ccdad78, 26/10/2026 ~23:03)
+DELETE /api/v1/admin/carreras/{id} de una carrera sin resultados y con un salario (borrado lógico) → HTTP 500
+asyncpg.exceptions.NotNullViolationError: null value in column \"career_id\" of relation \"career_salaries\" violates not-null constraint

@@ -1,0 +1,27 @@
+{
+  "bugs": [],
+  "observaciones": [
+    {"id": "OBS-L08-01", "texto": "Peticiones DELETE con respuesta 2xx ya recibida (204) aparecen después como net::ERR_ABORTED en el registro del navegador (R7, R8; en L07 ocurría con POST /auth/logout, también 204). Sin efecto funcional: el servidor borra y la interfaz se actualiza. Hipótesis no confirmada: Chromium cancela la lectura del cuerpo vacío no consumido."},
+    {"id": "OBS-L08-02", "texto": "Desaparecen los 404 del favicon (L07: 3 en la pasada principal); el único 404 restante es /test-supabase, esperado en producción."},
+    {"id": "OBS-L08-03", "texto": "Con TRUST_PROXY_HEADERS=true el frontend acepta X-Forwarded-Host de quien llegue directamente (P1, paso 8): requisito de despliegue cerrar su puerto al exterior."}
+  ],
+  "limitaciones": [
+    "Ramas locales prep/l08 sin merge, push ni despliegue; CI de GitHub no ejecutada.",
+    "Proxy local en loopback con dominio .test simulado; falta el proxy y el dominio reales.",
+    "Sin proveedor de IA real (NOT_RUN en la calidad del Orientador IA y del RAG).",
+    "axe-core no sustituye la revisión manual con lector de pantalla.",
+    "Datos sintéticos; no es piloto ni validación científica."
+  ],
+  "conclusiones": [
+    "La campaña L08 (139 pasos en cuatro pasadas) terminó sin FAIL ni BLOCKED; los 2 NOT_RUN son de IA real.",
+    "La auditoría de API como administrador detectó cuatro defectos de backend que ninguna prueba previa cubría; con la regresión R8 se añadió uno de accesibilidad. Los cinco están corregidos en prep/l08.",
+    "La redirección detrás de un proxy funciona en local en los dos modos de proxy, con destino conservado y sin open redirect.",
+    "El resultado es técnico: el piloto sigue bloqueado."
+  ],
+  "acciones_l07": [
+    "Autorizar la integración de prep/l08 y comprobar la CI de GitHub.",
+    "Validar con el proxy y el dominio reales; cerrar el puerto del frontend.",
+    "Probar ingesta y RAG con el proveedor de IA autorizado y corpus aprobado.",
+    "Extender la auditoría por rol a orientador y estudiante con datos válidos."
+  ]
+}

@@ -1,0 +1,3 @@
+E       AssertionError: El salario creado no devuelve id: {"region":"Lima","country":"Perú","experience_level":"junior","min_salary":"1500","max_salary":"2500","average_salary":null,"currency":"PEN","source":null,"confidence_score":null,"sample_size":null}
+E       assert None
+1 failed, 1 warning in 0.42s

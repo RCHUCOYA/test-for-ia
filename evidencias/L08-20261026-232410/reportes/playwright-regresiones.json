@@ -1,0 +1,839 @@
+{
+  "config": {
+    "argv": [
+      "/Users/rafael/.cache/amautaia-tools/node-v24.22.1-darwin-arm64/bin/node",
+      "/private/tmp/amauta-fe-l08/e2e/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.visual.config.ts"
+    ],
+    "configFile": "/private/tmp/amauta-fe-l08/e2e/playwright.visual.config.ts",
+    "rootDir": "/private/tmp/amauta-fe-l08/e2e/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/metadata/playwright-regresiones",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/private/tmp/amauta-fe-l08/e2e/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "regresiones.spec.ts"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/reportes/playwright-regresiones.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/Users/rafael/Downloads/PT2 1/Amauta/docs/evidencias/playwright-visual/L08-20261026-232410/reportes/playwright-html-regresiones"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "regresiones.spec.ts",
+      "file": "regresiones.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Regresiones L07",
+          "file": "regresiones.spec.ts",
+          "line": 30,
+          "column": 6,
+          "specs": [
+            {
+              "title": "R1 BUG-L06-001: redirección en el mismo origen, sin bloqueos CSP y destino conservado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17678,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R1-bug001 · Redirección del middleware, host y CSP ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Ruta privada sin sesión por 127.0.0.1\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 2. Portada sin violaciones CSP\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 3. Cabeceras de redirección\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 4. Estudiante con perfil completo\n"
+                        },
+                        {
+                          "text": "  [00:13 | vídeo 00:13] 5. Volver al destino tras iniciar sesión\n"
+                        },
+                        {
+                          "text": "  [00:15 | vídeo 00:15] 6. Destino externo rechazado\n"
+                        },
+                        {
+                          "text": "  ⇒ R1-bug001: PASS 6 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Ruta privada sin sesión por 127.0.0.1",
+                          "duration": 510
+                        },
+                        {
+                          "title": "2. Portada sin violaciones CSP",
+                          "duration": 3541
+                        },
+                        {
+                          "title": "3. Cabeceras de redirección",
+                          "duration": 10
+                        },
+                        {
+                          "title": "4. Estudiante con perfil completo",
+                          "duration": 8512
+                        },
+                        {
+                          "title": "5. Volver al destino tras iniciar sesión",
+                          "duration": 1695
+                        },
+                        {
+                          "title": "6. Destino externo rechazado",
+                          "duration": 1702
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:24:31.075Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R1-bug001-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SMS1idWcwMDEtdmlzaXRhbnRlLndlYm0iLCJ0cmF6YSI6InRyYWNlcy9SMS1idWcwMDEtdmlzaXRhbnRlLnppcCJ9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-45601b1a2c6baea6f569",
+              "file": "regresiones.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "R2 BUG-L06-002: subida de material desde la administración",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7734,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R2-bug002 · Subida de material a la base de conocimiento ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Subir un .txt sintético\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 3. El documento aparece en la base de conocimiento\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 4. Estado de procesamiento sin proveedor de IA\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 5. Archivo duplicado\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 6. Tipo no admitido\n"
+                        },
+                        {
+                          "text": "  ⇒ R2-bug002: PASS 6 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del administrador",
+                          "duration": 2211
+                        },
+                        {
+                          "title": "2. Subir un .txt sintético",
+                          "duration": 1700
+                        },
+                        {
+                          "title": "3. El documento aparece en la base de conocimiento",
+                          "duration": 435
+                        },
+                        {
+                          "title": "4. Estado de procesamiento sin proveedor de IA",
+                          "duration": 11
+                        },
+                        {
+                          "title": "5. Archivo duplicado",
+                          "duration": 1274
+                        },
+                        {
+                          "title": "6. Tipo no admitido",
+                          "duration": 1265
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:24:50.682Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R2-bug002-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SMi1idWcwMDItYWRtaW4ud2VibSIsInRyYXphIjoidHJhY2VzL1IyLWJ1ZzAwMi1hZG1pbi56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-eef36f9feef8b943fa6f",
+              "file": "regresiones.spec.ts",
+              "line": 101,
+              "column": 7
+            },
+            {
+              "title": "R3 BUG-L06-003: sin desborde horizontal en nueve anchos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 34223,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R3-bug003 · Diseño adaptable de la portada y el acceso ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Portada a 320 px\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:03] 2. Portada a 360 px\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:07] 3. Portada a 390 px\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:11] 4. Portada a 640 px\n"
+                        },
+                        {
+                          "text": "  [00:14 | vídeo 00:14] 5. Portada a 768 px\n"
+                        },
+                        {
+                          "text": "  [00:17 | vídeo 00:17] 6. Portada a 820 px\n"
+                        },
+                        {
+                          "text": "  [00:21 | vídeo 00:21] 7. Portada a 1024 px\n"
+                        },
+                        {
+                          "text": "  [00:24 | vídeo 00:24] 8. Portada a 1280 px\n"
+                        },
+                        {
+                          "text": "  [00:27 | vídeo 00:27] 9. Portada a 1366 px\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:30] 10. /sign-in a 768 px\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:31] 11. /sign-up a 768 px\n"
+                        },
+                        {
+                          "text": "  ⇒ R3-bug003: PASS 11 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Portada a 320 px",
+                          "duration": 3745
+                        },
+                        {
+                          "title": "2. Portada a 360 px",
+                          "duration": 3745
+                        },
+                        {
+                          "title": "3. Portada a 390 px",
+                          "duration": 3530
+                        },
+                        {
+                          "title": "4. Portada a 640 px",
+                          "duration": 3229
+                        },
+                        {
+                          "title": "5. Portada a 768 px",
+                          "duration": 3224
+                        },
+                        {
+                          "title": "6. Portada a 820 px",
+                          "duration": 3231
+                        },
+                        {
+                          "title": "7. Portada a 1024 px",
+                          "duration": 3094
+                        },
+                        {
+                          "title": "8. Portada a 1280 px",
+                          "duration": 3095
+                        },
+                        {
+                          "title": "9. Portada a 1366 px",
+                          "duration": 3076
+                        },
+                        {
+                          "title": "10. /sign-in a 768 px",
+                          "duration": 566
+                        },
+                        {
+                          "title": "11. /sign-up a 768 px",
+                          "duration": 545
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:24:58.422Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R3-bug003-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SMy1idWcwMDMtdmlzaXRhbnRlLndlYm0iLCJ0cmF6YSI6InRyYWNlcy9SMy1idWcwMDMtdmlzaXRhbnRlLnppcCJ9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-995a06be0bbcdaa0f4bb",
+              "file": "regresiones.spec.ts",
+              "line": 172,
+              "column": 7
+            },
+            {
+              "title": "R4 BUG-L06-004: panel con tareas completadas (contraste)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 34199,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R4-bug004 · Panel del estudiante con tareas completadas ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Registro y onboarding\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 2. Completar el cuestionario\n"
+                        },
+                        {
+                          "text": "  [00:27 | vídeo 00:27] 3. Tarea completada en el panel\n"
+                        },
+                        {
+                          "text": "  [00:28 | vídeo 00:28] 4. axe-core: panel con tareas completadas (móvil 390 px)\n"
+                        },
+                        {
+                          "text": "  [00:31 | vídeo 00:31] 5. axe-core: panel con tareas completadas (escritorio 1366 px)\n"
+                        },
+                        {
+                          "text": "  ⇒ R4-bug004: PASS 5 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Registro y onboarding",
+                          "duration": 8510
+                        },
+                        {
+                          "title": "2. Completar el cuestionario",
+                          "duration": 18901
+                        },
+                        {
+                          "title": "3. Tarea completada en el panel",
+                          "duration": 1126
+                        },
+                        {
+                          "title": "4. axe-core: panel con tareas completadas (móvil 390 px)",
+                          "duration": 2621
+                        },
+                        {
+                          "title": "5. axe-core: panel con tareas completadas (escritorio 1366 px)",
+                          "duration": 2280
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:25:32.649Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R4-bug004-estudiante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNC1idWcwMDQtZXN0dWRpYW50ZS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvUjQtYnVnMDA0LWVzdHVkaWFudGUuemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-7deb34827c78d66e260e",
+              "file": "regresiones.spec.ts",
+              "line": 205,
+              "column": 7
+            },
+            {
+              "title": "R5 BUG-L06-005: contraste de la portada con animaciones",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17673,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R5-bug005 · Portada recorrida completa (whileInView) con y sin movimiento reducido ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. axe-core: portada completa (escritorio)\n"
+                        },
+                        {
+                          "text": "  [00:03 | vídeo 00:00] 2. axe-core: portada completa (escritorio-reducido)\n"
+                        },
+                        {
+                          "text": "  [00:07 | vídeo 00:00] 3. axe-core: portada completa (movil)\n"
+                        },
+                        {
+                          "text": "  [00:11 | vídeo 00:00] 4. axe-core: portada completa (movil-reducido)\n"
+                        },
+                        {
+                          "text": "  ⇒ R5-bug005: PASS 4 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. axe-core: portada completa (escritorio)",
+                          "duration": 3348
+                        },
+                        {
+                          "title": "2. axe-core: portada completa (escritorio-reducido)",
+                          "duration": 3313
+                        },
+                        {
+                          "title": "3. axe-core: portada completa (movil)",
+                          "duration": 3949
+                        },
+                        {
+                          "title": "4. axe-core: portada completa (movil-reducido)",
+                          "duration": 3957
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:26:06.852Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R5-bug005-escritorio",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNS1idWcwMDUtZXNjcml0b3Jpby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvUjUtYnVnMDA1LWVzY3JpdG9yaW8uemlwIn0="
+                        },
+                        {
+                          "name": "evidencia R5-bug005-escritorio-reducido",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNS1idWcwMDUtZXNjcml0b3Jpby1yZWR1Y2lkby53ZWJtIiwidHJhemEiOiJ0cmFjZXMvUjUtYnVnMDA1LWVzY3JpdG9yaW8tcmVkdWNpZG8uemlwIn0="
+                        },
+                        {
+                          "name": "evidencia R5-bug005-movil",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNS1idWcwMDUtbW92aWwud2VibSIsInRyYXphIjoidHJhY2VzL1I1LWJ1ZzAwNS1tb3ZpbC56aXAifQ=="
+                        },
+                        {
+                          "name": "evidencia R5-bug005-movil-reducido",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNS1idWcwMDUtbW92aWwtcmVkdWNpZG8ud2VibSIsInRyYXphIjoidHJhY2VzL1I1LWJ1ZzAwNS1tb3ZpbC1yZWR1Y2lkby56aXAifQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-bd9c4e10e3c20e46edd2",
+              "file": "regresiones.spec.ts",
+              "line": 248,
+              "column": 7
+            },
+            {
+              "title": "R6 OBS-L07-01: favicon y metadatos de iconos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4476,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R6-favicon · Favicon con la marca actual ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Portada sin respuestas 4xx del frontend\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Metadatos de iconos\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 3. Archivos de icono\n"
+                        },
+                        {
+                          "text": "  ⇒ R6-favicon: PASS 3 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Portada sin respuestas 4xx del frontend",
+                          "duration": 2129
+                        },
+                        {
+                          "title": "2. Metadatos de iconos",
+                          "duration": 11
+                        },
+                        {
+                          "title": "3. Archivos de icono",
+                          "duration": 1636
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:26:24.529Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R6-favicon-visitante",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNi1mYXZpY29uLXZpc2l0YW50ZS53ZWJtIiwidHJhemEiOiJ0cmFjZXMvUjYtZmF2aWNvbi12aXNpdGFudGUuemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-76ee620398c39834b325",
+              "file": "regresiones.spec.ts",
+              "line": 280,
+              "column": 7
+            },
+            {
+              "title": "R7 Ingesta: estados de error y recuperación en la base de conocimiento",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9814,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R7-ingesta · Estado de error visible, reproceso y borrado ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Subir material\n"
+                        },
+                        {
+                          "text": "  [00:04 | vídeo 00:04] 3. Estado de error visible\n"
+                        },
+                        {
+                          "text": "  [00:05 | vídeo 00:05] 4. Reprocesar\n"
+                        },
+                        {
+                          "text": "  [00:08 | vídeo 00:08] 5. Eliminar el documento\n"
+                        },
+                        {
+                          "text": "  ⇒ R7-ingesta: PASS 5 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del administrador",
+                          "duration": 2234
+                        },
+                        {
+                          "title": "2. Subir material",
+                          "duration": 1694
+                        },
+                        {
+                          "title": "3. Estado de error visible",
+                          "duration": 1672
+                        },
+                        {
+                          "title": "4. Reprocesar",
+                          "duration": 2362
+                        },
+                        {
+                          "title": "5. Eliminar el documento",
+                          "duration": 865
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:26:29.010Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R7-ingesta-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SNy1pbmdlc3RhLWFkbWluLndlYm0iLCJ0cmF6YSI6InRyYWNlcy9SNy1pbmdlc3RhLWFkbWluLnppcCJ9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-789bb1b30bb5da582d39",
+              "file": "regresiones.spec.ts",
+              "line": 319,
+              "column": 7
+            },
+            {
+              "title": "R8 BUG-L08-001/002/003: catálogo de carreras desde la administración",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 26849,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n══ R8-carreras · Crear carrera, gestionar salario y borrar ══\n"
+                        },
+                        {
+                          "text": "  [00:00 | vídeo 00:00] 1. Alta y acceso del administrador\n"
+                        },
+                        {
+                          "text": "  [00:02 | vídeo 00:02] 2. Crear carrera\n"
+                        },
+                        {
+                          "text": "  [00:18 | vídeo 00:18] 3. Agregar salario\n"
+                        },
+                        {
+                          "text": "  [00:21 | vídeo 00:21] 4. axe: diálogo de salarios con un registro\n"
+                        },
+                        {
+                          "text": "  [00:22 | vídeo 00:22] 5. Editar salario\n"
+                        },
+                        {
+                          "text": "  [00:23 | vídeo 00:23] 6. Eliminar salario\n"
+                        },
+                        {
+                          "text": "  [00:24 | vídeo 00:24] 7. Eliminar la carrera\n"
+                        },
+                        {
+                          "text": "  ⇒ R8-carreras: PASS 7 · FAIL 0 · BLOCKED 0 · NOT_RUN 0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Alta y acceso del administrador",
+                          "duration": 2168
+                        },
+                        {
+                          "title": "2. Crear carrera",
+                          "duration": 15691
+                        },
+                        {
+                          "title": "3. Agregar salario",
+                          "duration": 3401
+                        },
+                        {
+                          "title": "4. axe: diálogo de salarios con un registro",
+                          "duration": 854
+                        },
+                        {
+                          "title": "5. Editar salario",
+                          "duration": 1262
+                        },
+                        {
+                          "title": "6. Eliminar salario",
+                          "duration": 851
+                        },
+                        {
+                          "title": "7. Eliminar la carrera",
+                          "duration": 1258
+                        }
+                      ],
+                      "startTime": "2026-10-27T04:26:38.828Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "evidencia R8-carreras-admin",
+                          "contentType": "application/json",
+                          "body": "eyJ2aWRlbyI6InZpZGVvcy9SOC1jYXJyZXJhcy1hZG1pbi53ZWJtIiwidHJhemEiOiJ0cmFjZXMvUjgtY2FycmVyYXMtYWRtaW4uemlwIn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "098f6fd83aa9045b09df-c09ab10375eb1daffaa7",
+              "file": "regresiones.spec.ts",
+              "line": 379,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T04:24:28.362Z",
+    "duration": 157685.531,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

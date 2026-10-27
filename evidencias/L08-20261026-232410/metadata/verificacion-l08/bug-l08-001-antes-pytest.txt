@@ -1,0 +1,4 @@
+E       AssertionError: {"detail":"Error interno del servidor. Por favor intenta de nuevo."}
+E       assert 500 == 201
+    │       │            │    │       └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=1>
+    └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=1>

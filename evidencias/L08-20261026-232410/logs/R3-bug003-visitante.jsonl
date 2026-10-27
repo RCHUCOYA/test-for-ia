@@ -1,0 +1,18 @@
+{"fecha":"2026-10-27T04:24:58.687Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:24:58.688Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:02.440Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:02.441Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:06.219Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:06.219Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:09.816Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:09.816Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:13.129Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:13.129Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:16.440Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:16.440Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:19.771Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:19.772Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:22.993Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:22.995Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:25:26.243Z","escenario":"R3-bug003","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:25:26.244Z","escenario":"R3-bug003","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}

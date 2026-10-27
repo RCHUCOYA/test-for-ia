@@ -94,12 +94,13 @@ export class Escenario {
     opciones: {
       viewport?: { width: number; height: number }; isMobile?: boolean; hasTouch?: boolean; dispositivo?: string;
       reducedMotion?: "reduce" | "no-preference";
+      baseURL?: string;
     } = {},
   ): Promise<Page> {
     const viewport = opciones.viewport ?? { width: 1366, height: 768 };
     const antesDeCrearContexto = Date.now();
     const context = await this.browser.newContext({
-      baseURL: "http://127.0.0.1:3300",
+      baseURL: opciones.baseURL ?? "http://127.0.0.1:3300",
       viewport,
       isMobile: opciones.isMobile,
       hasTouch: opciones.hasTouch,

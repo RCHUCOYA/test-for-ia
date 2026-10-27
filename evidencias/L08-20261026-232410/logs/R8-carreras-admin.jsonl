@@ -1,0 +1,2 @@
+{"fecha":"2026-10-27T04:27:03.045Z","escenario":"R8-carreras","actor":"admin","tipo":"peticion_fallida","metodo":"DELETE","url":"http://127.0.0.1:8010/api/v1/admin/carreras/salarios/ca0d3daa-befe-4683-aacf-97bab2b8fa3a","error":"net::ERR_ABORTED"}
+{"fecha":"2026-10-27T04:27:04.444Z","escenario":"R8-carreras","actor":"admin","tipo":"peticion_fallida","metodo":"DELETE","url":"http://127.0.0.1:8010/api/v1/admin/carreras/506d8006-ba55-41ef-a409-0e30dd54e3de","error":"net::ERR_ABORTED"}

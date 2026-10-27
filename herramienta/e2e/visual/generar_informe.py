@@ -272,7 +272,7 @@ def consolidar(run: Path, saneado: dict, trazas: list[dict], videos: list[dict])
     logs = []
     for f in sorted((run / "logs").glob("*.jsonl")):
         registros = leer_jsonl(f)
-        logs.append({"archivo": f"logs/{f.name}", "total": len(registros), "por_tipo": dict(Counter(r["tipo"] for r in registros))})
+        logs.append({"archivo": f"logs/{f.name}", "total": len(registros), "por_tipo": dict(Counter(r.get("tipo", "proxy") for r in registros))})
 
     cobertura = []
     for funcion, ruta, patron in INVENTARIO:

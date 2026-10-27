@@ -1,0 +1,8 @@
+{"fecha":"2026-10-27T04:24:33.962Z","escenario":"R1-bug001","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:24:33.962Z","escenario":"R1-bug001","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:24:34.522Z","escenario":"R1-bug001","actor":"visitante","tipo":"http","estado":401,"metodo":"GET","url":"http://127.0.0.1:8010/api/v1/auth/me"}
+{"fecha":"2026-10-27T04:24:34.522Z","escenario":"R1-bug001","actor":"visitante","tipo":"consola.error","texto":"Failed to load resource: the server responded with a status of 401 (Unauthorized)"}
+{"fecha":"2026-10-27T04:24:47.896Z","escenario":"R1-bug001","actor":"visitante","tipo":"peticion_fallida","metodo":"GET","url":"http://127.0.0.1:3300/carreras/67028bdc-1dcd-4ada-8159-a9b444ab37e3","error":"net::ERR_ABORTED"}
+{"fecha":"2026-10-27T04:24:47.896Z","escenario":"R1-bug001","actor":"visitante","tipo":"peticion_fallida","metodo":"GET","url":"http://127.0.0.1:3300/carreras/da4d5d7d-df67-4a17-83be-6ee26ffc8edb","error":"net::ERR_ABORTED"}
+{"fecha":"2026-10-27T04:24:47.896Z","escenario":"R1-bug001","actor":"visitante","tipo":"peticion_fallida","metodo":"GET","url":"http://127.0.0.1:3300/carreras/15217d42-e694-4188-8cfe-41a06814ef02","error":"net::ERR_ABORTED"}
+{"fecha":"2026-10-27T04:24:47.897Z","escenario":"R1-bug001","actor":"visitante","tipo":"peticion_fallida","metodo":"GET","url":"http://127.0.0.1:3300/carreras/46605aee-f90c-4357-8257-41c6f025300c","error":"net::ERR_ABORTED"}

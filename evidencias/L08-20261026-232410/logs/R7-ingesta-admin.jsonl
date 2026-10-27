@@ -1,0 +1,1 @@
+{"fecha":"2026-10-27T04:26:37.761Z","escenario":"R7-ingesta","actor":"admin","tipo":"peticion_fallida","metodo":"DELETE","url":"http://127.0.0.1:8010/api/v1/kb/documentos/69fb550f-26f6-4661-97ff-67a9d1812718","error":"net::ERR_ABORTED"}
